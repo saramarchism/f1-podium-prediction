@@ -1,0 +1,14 @@
+{
+  "policy_version": "2026-12-01-v3",
+  "approved_by": "Sara, in chat on 1 December 2026",
+  "approval_text": "Sì: prima finale FIA, sempre prima della gara",
+  "ordinary_cutoff": "End of actual qualifying day, circuit local time, when the first final FIA classification is already available",
+  "late_first_final": "If the first final FIA qualifying classification is published after that midnight, use its publication instant, provided it is demonstrably before the actual race start",
+  "same_day_qualifying_and_race": "First final FIA qualifying publication before actual race start, as previously approved",
+  "version_selection": "For late and same-day cases select the first final, not a later retrospective amendment; for ordinary cases select the cutoff-valid classification",
+  "allowed_decisions": "Only official decisions published at or before the event cutoff",
+  "before_start_evidence": "An exact actual-start timestamp or a documented lower bound established by an official event demonstrably preceding the start; never replace actual start with scheduled start without disclosure",
+  "audit_only_post_event_sources": "May establish chronology or final targets; their outcomes, penalties or other contents cannot enter predictors of the same GP",
+  "unverifiable_case": "Keep unresolved/excluded with reason; no performance-based selection",
+  "previous_policy_preserved": "data/cutoff_policy.json"
+}

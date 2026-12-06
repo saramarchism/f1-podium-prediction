@@ -1,0 +1,4556 @@
+[
+  {
+    "race_id": "1096",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Abu%20Dhabi%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:34.822Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "25",
+    "printed_time": "21:40",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "5",
+        "name": "Sebastian VETTEL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "47",
+        "name": "Mick SCHUMACHER",
+        "team": "Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "6",
+        "name": "Nicholas LATIFI",
+        "team": "Williams Racing",
+        "status": "ranked"
+      }
+    ]
+  },
+  {
+    "race_id": "1144",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Abu%20Dhabi%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:34.906Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "39",
+    "printed_time": "22:05",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "43",
+        "name": "Franco COLAPINTO",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "61",
+        "name": "Jack DOOHAN",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      }
+    ]
+  },
+  {
+    "race_id": "1148",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/system/files/decision-document/2025_bahrain_grand_prix_-_final_qualifying_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:34.899Z",
+    "status": "No complete exact indexed result"
+  },
+  {
+    "race_id": "1168",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/system/files/decision-document/2025_abu_dhabi_grand_prix_-_final_qualifying_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:36.713Z",
+    "status": "No complete exact indexed result"
+  },
+  {
+    "race_id": "1165",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/system/files/decision-document/2025_sao_paulo_grand_prix_-_final_qualifying_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:35.479Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "48",
+    "printed_time": "18:30",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "12",
+        "name": "Kimi ANTONELLI",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "6",
+        "name": "Isack HADJAR",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "87",
+        "name": "Oliver BEARMAN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "43",
+        "name": "Franco COLAPINTO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": null,
+        "car": "5",
+        "name": "Gabriel Bortoleto",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "no_time",
+        "detail": "No lap in Q1. FIA permission to start.",
+        "source": "https://www.fia.com/system/files/decision-document/2025_sao_paulo_grand_prix_-_decision_-_car_5_-_failing_to_set_a_lap_time_within_107.pdf#page=1",
+        "source_access_utc": "2026-12-02T11:25:40.445Z",
+        "source_version": "FIA document 46"
+      }
+    ]
+  },
+  {
+    "race_id": "1120",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Abu%20Dhabi%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:25:01.258Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "44",
+    "printed_time": "21:30",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team Stake",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team Stake",
+        "status": "ranked"
+      },
+      {
+        "rank": null,
+        "car": "2",
+        "name": "Logan SARGEANT",
+        "team": "Williams Racing",
+        "status": "unclassified",
+        "detail": "DNF in qualifying timing table"
+      }
+    ]
+  },
+  {
+    "race_id": "1074",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Bahrain%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:57.706Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2022 Bahrain Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1078",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Miami%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:57.820Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2022 Miami Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1082",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Canadian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:58.218Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "59",
+    "printed_time": "21:00",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "47",
+        "name": "Mick SCHUMACHER",
+        "team": "Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "5",
+        "name": "Sebastian VETTEL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "6",
+        "name": "Nicholas LATIFI",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      }
+    ],
+    "query": "site:www.fia.com 2022 Canadian Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1086",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Hungarian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:59.835Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "30",
+    "printed_time": "19:28",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "47",
+        "name": "Mick SCHUMACHER",
+        "team": "Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "5",
+        "name": "Sebastian VETTEL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "6",
+        "name": "Nicholas LATIFI",
+        "team": "Williams Racing",
+        "status": "ranked"
+      }
+    ],
+    "query": "site:www.fia.com 2022 Hungarian Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1091",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Singapore%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:00.262Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2022 Singapore Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1095",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Brazilian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:21:59.717Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2022 Brazilian Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1098",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Bahrain%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:02.106Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2023 Bahrain Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1102",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Miami%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:02.163Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "33",
+    "printed_time": "19:30",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes AMG-PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team Stake",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes AMG-PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team Stake",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "21",
+        "name": "Nyck DE VRIES",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "2",
+        "name": "Logan SARGEANT",
+        "team": "Williams Racing",
+        "status": "ranked"
+      }
+    ],
+    "query": "site:www.fia.com 2023 Miami Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1107",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Austrian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:01.699Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2023 Austrian Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1111",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Dutch%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:03.643Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2023 Dutch Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1115",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Qatar%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:04.079Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2023 Qatar Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1119",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Las%20Vegas%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:03.950Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2023 Las Vegas Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1121",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Bahrain%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:06.573Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "23",
+    "printed_time": "22:45",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "2",
+        "name": "Logan SARGEANT",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      }
+    ],
+    "query": "site:www.fia.com 2024 Bahrain Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1125",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Chinese%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:06.009Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "53",
+    "printed_time": "21:20",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "2",
+        "name": "Logan SARGEANT",
+        "team": "Williams Racing",
+        "status": "ranked"
+      }
+    ],
+    "query": "site:www.fia.com 2024 Chinese Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1129",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Canadian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:05.565Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "37",
+    "printed_time": "19:25",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "2",
+        "name": "Logan SARGEANT",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      }
+    ],
+    "query": "site:www.fia.com 2024 Canadian Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1133",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Hungarian%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:08.353Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2024 Hungarian Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1137",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Azerbaijan%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:08.646Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "44",
+    "printed_time": "21:25",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "43",
+        "name": "Franco COLAPINTO",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "50",
+        "name": "Oliver BEARMAN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": null,
+        "car": "10",
+        "name": "Pierre Gasly",
+        "team": "BWT Alpine F1 Team",
+        "status": "disqualified",
+        "detail": "Technical nonconformity. Document 42, as cited on the classification."
+      }
+    ],
+    "query": "site:www.fia.com 2024 Azerbaijan Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1141",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20S%C3%A3o%20Paulo%20Grand%20Prix%20-%20Final%20Qualifying%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:08.353Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "57",
+    "printed_time": "10:30",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "50",
+        "name": "Oliver BEARMAN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "43",
+        "name": "Franco COLAPINTO",
+        "team": "Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked"
+      }
+    ],
+    "query": "site:www.fia.com 2024 São Paulo Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1145",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/system/files/decision-document/2025_australian_grand_prix_-_final_qualifying_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:10.087Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "26",
+    "printed_time": "20:05",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "6",
+        "name": "Isack HADJAR",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "7",
+        "name": "Jack DOOHAN",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "5",
+        "name": "Gabriel BORTOLETO",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "12",
+        "name": "Andrea Kimi ANTONELLI",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": null,
+        "car": "87",
+        "name": "Oliver BEARMAN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "no_time",
+        "detail": "DNS 1"
+      }
+    ],
+    "query": "site:www.fia.com 2025 Australian Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1149",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/system/files/decision-document/2025_saudi_arabian_grand_prix_-_final_qualifying_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:10.328Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2025 Saudi Arabian Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1153",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/system/files/decision-document/2025_spanish_grand_prix_-_final_qualifying_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:10.810Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "23",
+    "printed_time": "19:35",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "12",
+        "name": "Kimi ANTONELLI",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "6",
+        "name": "Isack HADJAR",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "5",
+        "name": "Gabriel BORTOLETO",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "87",
+        "name": "Oliver BEARMAN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "43",
+        "name": "Franco COLAPINTO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      }
+    ],
+    "query": "site:www.fia.com 2025 Spanish Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1157",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/system/files/decision-document/2025_belgian_grand_prix_-_final_qualifying_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:12.589Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "51",
+    "printed_time": "19:37",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 2,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 3,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked"
+      },
+      {
+        "rank": 4,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 5,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 6,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 7,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 8,
+        "car": "6",
+        "name": "Isack HADJAR",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 9,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 10,
+        "car": "5",
+        "name": "Gabriel BORTOLETO",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 11,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 12,
+        "car": "87",
+        "name": "Oliver BEARMAN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 13,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 14,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 15,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked"
+      },
+      {
+        "rank": 16,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked"
+      },
+      {
+        "rank": 17,
+        "car": "43",
+        "name": "Franco COLAPINTO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 18,
+        "car": "12",
+        "name": "Kimi ANTONELLI",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 19,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      },
+      {
+        "rank": 20,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked"
+      }
+    ],
+    "query": "site:www.fia.com 2025 Belgian Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1161",
+    "kind": "qualifying",
+    "url": "https://www.fia.com/system/files/decision-document/2025_azerbaijan_grand_prix_-_final_qualifying_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:22:12.344Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2025 Azerbaijan Grand Prix Final Qualifying Classification \"Qualifying Session Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1082",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Canadian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:36.711Z",
+    "status": "Indexed table failed extraction completeness or identity checks",
+    "document_number": "76",
+    "printed_time": "19:10",
+    "query": "site:www.fia.com 2022 Canadian Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1081",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Azerbaijan%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:37.029Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "47",
+    "printed_time": "19:35",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 2,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 3,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 4,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 5,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 6,
+        "car": "5",
+        "name": "Sebastian VETTEL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 7,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 8,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "McLaren F1 Team",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 9,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren F1 Team",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 10,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 51
+      },
+      {
+        "rank": 11,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 12,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 13,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 14,
+        "car": "47",
+        "name": "Mick SCHUMACHER",
+        "team": "Haas F1 Team",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 15,
+        "car": "6",
+        "name": "Nicholas LATIFI *",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 16,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 46
+      },
+      {
+        "rank": null,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "Haas F1 Team",
+        "status": "unclassified",
+        "laps": 31
+      },
+      {
+        "rank": null,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "unclassified",
+        "laps": 23
+      },
+      {
+        "rank": null,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "unclassified",
+        "laps": 21
+      },
+      {
+        "rank": null,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "unclassified",
+        "laps": 8
+      }
+    ],
+    "query": "site:www.fia.com 2022 Azerbaijan Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1086",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Hungarian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:36.797Z",
+    "status": "Indexed table failed extraction completeness or identity checks",
+    "document_number": "45",
+    "printed_time": "19:30",
+    "query": "site:www.fia.com 2022 Hungarian Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1085",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20French%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:38.585Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2022 French Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1096",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Abu%20Dhabi%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:39.331Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "37",
+    "printed_time": "20:45",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 2,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 3,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 4,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 5,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 6,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 7,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 8,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 9,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "McLaren F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 10,
+        "car": "5",
+        "name": "Sebastian VETTEL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 11,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 12,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 13,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 14,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 15,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked",
+        "laps": 57
+      }
+    ],
+    "query": "site:www.fia.com 2022 Abu Dhabi Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1095",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2022%20Brazilian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:38.805Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "61",
+    "printed_time": "18:50",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 2,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG Petronas F1 Team",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 3,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 4,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 5,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 6,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 7,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 8,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 9,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 10,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 11,
+        "car": "5",
+        "name": "Sebastian VETTEL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 12,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team ORLEN",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 13,
+        "car": "47",
+        "name": "Mick SCHUMACHER",
+        "team": "Haas F1 Team",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 14,
+        "car": "10",
+        "name": "Pierre GASLY *",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 15,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 16,
+        "car": "6",
+        "name": "Nicholas LATIFI",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 71
+      },
+      {
+        "rank": 17,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 70
+      },
+      {
+        "rank": null,
+        "car": "4",
+        "name": "Lando Norris",
+        "team": "McLaren",
+        "status": "unclassified",
+        "laps": 50,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "20",
+        "name": "Kevin Magnussen",
+        "team": "Haas",
+        "status": "unclassified",
+        "laps": 0,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "3",
+        "name": "Daniel Ricciardo",
+        "team": "McLaren",
+        "status": "unclassified",
+        "laps": 0,
+        "retired": true
+      }
+    ],
+    "query": "site:www.fia.com 2022 Brazilian Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1102",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Miami%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:40.994Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2023 Miami Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1101",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Azerbaijan%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:40.924Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2023 Azerbaijan Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1120",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Abu%20Dhabi%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:41.741Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "63",
+    "printed_time": "21:45",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 2,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 3,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 4,
+        "car": "11",
+        "name": "Sergio PEREZ *",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 5,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 6,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 7,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 8,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 9,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 10,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 11,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 12,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 13,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 14,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 15,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 16,
+        "car": "2",
+        "name": "Logan SARGEANT",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 17,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team Stake",
+        "status": "ranked",
+        "laps": 58
+      },
+      {
+        "rank": 18,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 19,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team Stake",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 20,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 57
+      }
+    ],
+    "query": "site:www.fia.com 2023 Abu Dhabi Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1119",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023%20Las%20Vegas%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:43.277Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "59",
+    "printed_time": "01:35",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 2,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 3,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 4,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 5,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 6,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 7,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 8,
+        "car": "63",
+        "name": "George RUSSELL *",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 9,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco Cognizant F1 Team",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 10,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren F1 Team",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 11,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 12,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 13,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 14,
+        "car": "3",
+        "name": "Daniel RICCIARDO",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 15,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Alfa Romeo F1 Team Stake",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 16,
+        "car": "2",
+        "name": "Logan SARGEANT",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 17,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Alfa Romeo F1 Team Stake",
+        "status": "ranked",
+        "laps": 50
+      },
+      {
+        "rank": 18,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Scuderia AlphaTauri",
+        "status": "ranked",
+        "laps": 46
+      },
+      {
+        "rank": 19,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 45
+      },
+      {
+        "rank": null,
+        "car": "4",
+        "name": "Lando Norris",
+        "team": "McLaren",
+        "status": "unclassified",
+        "laps": 2,
+        "retired": true
+      }
+    ],
+    "query": "site:www.fia.com 2023 Las Vegas Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1121",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Bahrain%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:43.791Z",
+    "status": "Indexed table failed extraction completeness or identity checks",
+    "document_number": "32",
+    "printed_time": "22:15",
+    "query": "site:www.fia.com 2024 Bahrain Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1125",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Chinese%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:43.408Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2024 Chinese Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1124",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Japanese%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:46.039Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "54",
+    "printed_time": "18:25",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 2,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 3,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 4,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 5,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 6,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 7,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 8,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 9,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 10,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 11,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 12,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 13,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 14,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 15,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 16,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 17,
+        "car": "2",
+        "name": "Logan SARGEANT",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": null,
+        "car": "24",
+        "name": "Zhou Guanyu",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "unclassified",
+        "laps": 12,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "3",
+        "name": "Daniel Ricciardo",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "unclassified",
+        "laps": 0,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "23",
+        "name": "Alexander Albon",
+        "team": "Williams Racing",
+        "status": "unclassified",
+        "laps": 0,
+        "retired": true
+      }
+    ],
+    "query": "site:www.fia.com 2024 Japanese Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1129",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Canadian%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:45.323Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2024 Canadian Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1128",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:45.790Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2024 Monaco Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1137",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Azerbaijan%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:47.848Z",
+    "status": "Indexed table failed extraction completeness or identity checks",
+    "document_number": "70",
+    "printed_time": "19:50",
+    "query": "site:www.fia.com 2024 Azerbaijan Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1136",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Italian%20Grand%20Prix%20-%20Final%20Race%20Classification%20.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:47.918Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "63",
+    "printed_time": "19:05",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 2,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 3,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 4,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 5,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 6,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 7,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 8,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 9,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 10,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN *",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 11,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 12,
+        "car": "43",
+        "name": "Franco COLAPINTO",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 13,
+        "car": "3",
+        "name": "Daniel RICCIARDO *",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked",
+        "laps": 53
+      },
+      {
+        "rank": 14,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 15,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 16,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 17,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 18,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": 19,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked",
+        "laps": 52
+      },
+      {
+        "rank": null,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "unclassified",
+        "laps": 7
+      }
+    ],
+    "query": "site:www.fia.com 2024 Italian Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1141",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20S%C3%A3o%20Paulo%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:47.719Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "90",
+    "printed_time": "19:55",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 2,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 3,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 4,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 5,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 6,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 7,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 8,
+        "car": "81",
+        "name": "Oscar PIASTRI *",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 9,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 10,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 11,
+        "car": "11",
+        "name": "Sergio PEREZ",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 12,
+        "car": "50",
+        "name": "Oliver BEARMAN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 13,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 14,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": 15,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked",
+        "laps": 69
+      },
+      {
+        "rank": null,
+        "car": "55",
+        "name": "Carlos Sainz",
+        "team": "Scuderia Ferrari",
+        "status": "unclassified",
+        "laps": 38,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "43",
+        "name": "Franco Colapinto",
+        "team": "Williams Racing",
+        "status": "unclassified",
+        "laps": 30,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "23",
+        "name": "Alexander Albon",
+        "team": "Williams Racing",
+        "status": "did_not_start",
+        "laps": 0
+      },
+      {
+        "rank": null,
+        "car": "18",
+        "name": "Lance Stroll",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "did_not_start",
+        "laps": 0
+      },
+      {
+        "rank": null,
+        "car": "27",
+        "name": "Nico Hulkenberg",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "disqualified"
+      }
+    ],
+    "query": "site:www.fia.com 2024 São Paulo Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1144",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Abu%20Dhabi%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:49.823Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2024 Abu Dhabi Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1143",
+    "kind": "race",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Qatar%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:49.600Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "70",
+    "printed_time": "23:15",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 2,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 3,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 4,
+        "car": "63",
+        "name": "George RUSSELL *",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 5,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 6,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Scuderia Ferrari",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 7,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 8,
+        "car": "24",
+        "name": "ZHOU Guanyu",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 9,
+        "car": "20",
+        "name": "Kevin MAGNUSSEN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 10,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 11,
+        "car": "77",
+        "name": "Valtteri BOTTAS",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 12,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 13,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 14,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Visa Cash App RB F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 15,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Williams Racing",
+        "status": "ranked",
+        "laps": 56
+      },
+      {
+        "rank": null,
+        "car": "27",
+        "name": "Nico Hulkenberg",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "unclassified",
+        "laps": 39,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "11",
+        "name": "Sergio Perez",
+        "team": "Oracle Red Bull Racing",
+        "status": "unclassified",
+        "laps": 38,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "18",
+        "name": "Lance Stroll",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "unclassified",
+        "laps": 8,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "43",
+        "name": "Franco Colapinto",
+        "team": "Williams Racing",
+        "status": "unclassified",
+        "laps": 0,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "31",
+        "name": "Esteban Ocon",
+        "team": "BWT Alpine F1 Team",
+        "status": "unclassified",
+        "laps": 0,
+        "retired": true
+      }
+    ],
+    "query": "site:www.fia.com 2024 Qatar Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1145",
+    "kind": "race",
+    "url": "https://www.fia.com/system/files/decision-document/2025_australian_grand_prix_-_final_race_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:49.380Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "48",
+    "printed_time": "20:05",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 2,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 3,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 4,
+        "car": "12",
+        "name": "Andrea Kimi ANTONELLI",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 5,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 6,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 7,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 8,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 9,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 10,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 11,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 12,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 13,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": 14,
+        "car": "87",
+        "name": "Oliver BEARMAN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 57
+      },
+      {
+        "rank": null,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Oracle Red Bull Racing",
+        "status": "unclassified",
+        "laps": 46
+      },
+      {
+        "rank": null,
+        "car": "5",
+        "name": "Gabriel BORTOLETO",
+        "team": "Kick Sauber F1 Team",
+        "status": "unclassified",
+        "laps": 45
+      },
+      {
+        "rank": null,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "unclassified",
+        "laps": 32
+      },
+      {
+        "rank": null,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Atlassian Williams Racing",
+        "status": "unclassified",
+        "laps": 0
+      },
+      {
+        "rank": null,
+        "car": "7",
+        "name": "Jack DOOHAN",
+        "team": "BWT Alpine F1 Team",
+        "status": "unclassified",
+        "laps": 0
+      },
+      {
+        "rank": null,
+        "car": "6",
+        "name": "Isack HADJAR",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "unclassified",
+        "laps": 0
+      }
+    ],
+    "query": "site:www.fia.com 2025 Australian Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1153",
+    "kind": "race",
+    "url": "https://www.fia.com/system/files/decision-document/2025_spanish_grand_prix_-_final_race_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:51.543Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "47",
+    "printed_time": "19:15",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 2,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 3,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 4,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 5,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 6,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 7,
+        "car": "6",
+        "name": "Isack HADJAR",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 8,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 9,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 10,
+        "car": "1",
+        "name": "Max VERSTAPPEN *",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 11,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 12,
+        "car": "5",
+        "name": "Gabriel BORTOLETO",
+        "team": "Kick Sauber F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 13,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 14,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 15,
+        "car": "43",
+        "name": "Franco COLAPINTO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 16,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": 17,
+        "car": "87",
+        "name": "Oliver BEARMAN *",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 66
+      },
+      {
+        "rank": null,
+        "car": "12",
+        "name": "Kimi Antonelli",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "unclassified",
+        "laps": 53,
+        "retired": true
+      },
+      {
+        "rank": null,
+        "car": "23",
+        "name": "Alexander Albon",
+        "team": "Atlassian Williams Racing",
+        "status": "unclassified",
+        "laps": 27,
+        "retired": true
+      }
+    ],
+    "query": "site:www.fia.com 2025 Spanish Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1152",
+    "kind": "race",
+    "url": "https://www.fia.com/system/files/decision-document/2025_monaco_grand_prix_-_final_race_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:51.726Z",
+    "status": "Indexed classification table extracted",
+    "document_number": "57",
+    "printed_time": "19:10",
+    "rows": [
+      {
+        "rank": 1,
+        "car": "4",
+        "name": "Lando NORRIS",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 78
+      },
+      {
+        "rank": 2,
+        "car": "16",
+        "name": "Charles LECLERC",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked",
+        "laps": 78
+      },
+      {
+        "rank": 3,
+        "car": "81",
+        "name": "Oscar PIASTRI",
+        "team": "McLaren Formula 1 Team",
+        "status": "ranked",
+        "laps": 78
+      },
+      {
+        "rank": 4,
+        "car": "1",
+        "name": "Max VERSTAPPEN",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 78
+      },
+      {
+        "rank": 5,
+        "car": "44",
+        "name": "Lewis HAMILTON",
+        "team": "Scuderia Ferrari HP",
+        "status": "ranked",
+        "laps": 78
+      },
+      {
+        "rank": 6,
+        "car": "6",
+        "name": "Isack HADJAR",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked",
+        "laps": 77
+      },
+      {
+        "rank": 7,
+        "car": "31",
+        "name": "Esteban OCON",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 77
+      },
+      {
+        "rank": 8,
+        "car": "30",
+        "name": "Liam LAWSON",
+        "team": "Visa Cash App Racing Bulls F1 Team",
+        "status": "ranked",
+        "laps": 77
+      },
+      {
+        "rank": 9,
+        "car": "23",
+        "name": "Alexander ALBON",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked",
+        "laps": 76
+      },
+      {
+        "rank": 10,
+        "car": "55",
+        "name": "Carlos SAINZ",
+        "team": "Atlassian Williams Racing",
+        "status": "ranked",
+        "laps": 76
+      },
+      {
+        "rank": 11,
+        "car": "63",
+        "name": "George RUSSELL",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 76
+      },
+      {
+        "rank": 12,
+        "car": "87",
+        "name": "Oliver BEARMAN",
+        "team": "MoneyGram Haas F1 Team",
+        "status": "ranked",
+        "laps": 76
+      },
+      {
+        "rank": 13,
+        "car": "43",
+        "name": "Franco COLAPINTO",
+        "team": "BWT Alpine F1 Team",
+        "status": "ranked",
+        "laps": 76
+      },
+      {
+        "rank": 14,
+        "car": "5",
+        "name": "Gabriel BORTOLETO",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked",
+        "laps": 76
+      },
+      {
+        "rank": 15,
+        "car": "18",
+        "name": "Lance STROLL",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "ranked",
+        "laps": 76
+      },
+      {
+        "rank": 16,
+        "car": "27",
+        "name": "Nico HULKENBERG",
+        "team": "Stake F1 Team Kick Sauber",
+        "status": "ranked",
+        "laps": 76
+      },
+      {
+        "rank": 17,
+        "car": "22",
+        "name": "Yuki TSUNODA",
+        "team": "Oracle Red Bull Racing",
+        "status": "ranked",
+        "laps": 76
+      },
+      {
+        "rank": 18,
+        "car": "12",
+        "name": "Kimi ANTONELLI",
+        "team": "Mercedes-AMG PETRONAS F1 Team",
+        "status": "ranked",
+        "laps": 75
+      },
+      {
+        "rank": null,
+        "car": "14",
+        "name": "Fernando ALONSO",
+        "team": "Aston Martin Aramco F1 Team",
+        "status": "unclassified",
+        "laps": 36
+      },
+      {
+        "rank": null,
+        "car": "10",
+        "name": "Pierre GASLY",
+        "team": "BWT Alpine F1 Team",
+        "status": "unclassified",
+        "laps": 7
+      }
+    ],
+    "query": "site:www.fia.com 2025 Monaco Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1157",
+    "kind": "race",
+    "url": "https://www.fia.com/system/files/decision-document/2025_belgian_grand_prix_-_final_race_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:51.272Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2025 Belgian Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1156",
+    "kind": "race",
+    "url": "https://www.fia.com/system/files/decision-document/2025_british_grand_prix_-_final_race_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:53.523Z",
+    "status": "Indexed table failed extraction completeness or identity checks",
+    "document_number": "51",
+    "printed_time": "19:45",
+    "query": "site:www.fia.com 2025 British Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1165",
+    "kind": "race",
+    "url": "https://www.fia.com/system/files/decision-document/2025_sao_paulo_grand_prix_-_final_race_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:53.167Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2025 São Paulo Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  },
+  {
+    "race_id": "1164",
+    "kind": "race",
+    "url": "https://www.fia.com/system/files/decision-document/2025_mexico_city_grand_prix_-_final_race_classification.pdf#page=2",
+    "access_utc": "2026-12-02T11:23:53.611Z",
+    "status": "No complete exact indexed result",
+    "query": "site:www.fia.com 2025 Mexico City Grand Prix Final Race Classification \"Race Final Classification\" filetype:pdf"
+  }
+]

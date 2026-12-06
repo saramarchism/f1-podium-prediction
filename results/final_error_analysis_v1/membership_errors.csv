@@ -1,0 +1,87 @@
+raceId,driverId,year,race,driver,error_type,probability,reference_probability,reference_pick,podium
+1121,815,2024,Bahrain Grand Prix,Sergio Pérez,missed_podium,0.3105345862527605,0.2655015328064394,0,1
+1121,832,2024,Bahrain Grand Prix,Carlos Sainz,missed_podium,0.26047890872522045,0.3729048914521947,0,1
+1121,844,2024,Bahrain Grand Prix,Charles Leclerc,false_positive,0.6234637050620575,0.6167580159660058,1,0
+1121,847,2024,Bahrain Grand Prix,George Russell,false_positive,0.4004887300533439,0.4945046384994239,1,0
+1123,815,2024,Australian Grand Prix,Sergio Pérez,false_positive,0.8323781285617613,0.4945046384994239,1,0
+1123,830,2024,Australian Grand Prix,Max Verstappen,false_positive,0.933913420871919,0.7258369961775636,1,0
+1123,844,2024,Australian Grand Prix,Charles Leclerc,missed_podium,0.5580052270948838,0.2655015328064394,0,1
+1123,846,2024,Australian Grand Prix,Lando Norris,missed_podium,0.3430588558909731,0.3729048914521947,0,1
+1125,844,2024,Chinese Grand Prix,Charles Leclerc,false_positive,0.47389984238308724,0.1801458324839273,0,0
+1125,846,2024,Chinese Grand Prix,Lando Norris,missed_podium,0.3453580577017168,0.3729048914521947,0,1
+1126,815,2024,Miami Grand Prix,Sergio Pérez,false_positive,0.653456618881669,0.3729048914521947,0,0
+1126,846,2024,Miami Grand Prix,Lando Norris,missed_podium,0.30982560099888,0.2655015328064394,0,1
+1128,830,2024,Monaco Grand Prix,Max Verstappen,false_positive,0.5478493923780101,0.1801458324839273,0,0
+1128,857,2024,Monaco Grand Prix,Oscar Piastri,missed_podium,0.4405072239685076,0.6167580159660058,1,1
+1130,1,2024,Spanish Grand Prix,Lewis Hamilton,missed_podium,0.3311031903199188,0.4945046384994239,1,1
+1130,844,2024,Spanish Grand Prix,Charles Leclerc,false_positive,0.364436236704744,0.2655015328064394,0,0
+1131,830,2024,Austrian Grand Prix,Max Verstappen,false_positive,0.8038439877239527,0.7258369961775636,1,0
+1131,832,2024,Austrian Grand Prix,Carlos Sainz,missed_podium,0.3273303061472547,0.3729048914521947,0,1
+1131,846,2024,Austrian Grand Prix,Lando Norris,false_positive,0.6861725174744343,0.6167580159660058,1,0
+1131,857,2024,Austrian Grand Prix,Oscar Piastri,missed_podium,0.16715860672764324,0.11782892052854498,0,1
+1132,846,2024,British Grand Prix,Lando Norris,missed_podium,0.4649561878097222,0.4945046384994239,1,1
+1132,847,2024,British Grand Prix,George Russell,false_positive,0.606449899372717,0.7258369961775636,1,0
+1133,1,2024,Hungarian Grand Prix,Lewis Hamilton,missed_podium,0.2568012249853643,0.2655015328064394,0,1
+1133,830,2024,Hungarian Grand Prix,Max Verstappen,false_positive,0.6307070556217125,0.4945046384994239,1,0
+1134,1,2024,Belgian Grand Prix,Lewis Hamilton,missed_podium,0.3561866517187354,0.3729048914521947,0,1
+1134,815,2024,Belgian Grand Prix,Sergio Pérez,false_positive,0.3749283845142439,0.4945046384994239,1,0
+1134,830,2024,Belgian Grand Prix,Max Verstappen,false_positive,0.789541152085481,0.7258369961775636,1,0
+1134,857,2024,Belgian Grand Prix,Oscar Piastri,missed_podium,0.3157509525766884,0.1801458324839273,0,1
+1135,844,2024,Dutch Grand Prix,Charles Leclerc,missed_podium,0.2492618166599077,0.1801458324839273,0,1
+1135,857,2024,Dutch Grand Prix,Oscar Piastri,false_positive,0.5908057071536231,0.4945046384994239,1,0
+1137,832,2024,Azerbaijan Grand Prix,Carlos Sainz,false_positive,0.5378800052153668,0.4945046384994239,1,0
+1137,847,2024,Azerbaijan Grand Prix,George Russell,missed_podium,0.15435238847791755,0.2655015328064394,0,1
+1139,832,2024,United States Grand Prix,Carlos Sainz,missed_podium,0.40091819271941076,0.4945046384994239,1,1
+1139,846,2024,United States Grand Prix,Lando Norris,false_positive,0.7663037490985078,0.7258369961775636,1,0
+1140,830,2024,Mexico City Grand Prix,Max Verstappen,false_positive,0.7065050753235805,0.6167580159660058,1,0
+1140,844,2024,Mexico City Grand Prix,Charles Leclerc,missed_podium,0.567067791674732,0.3729048914521947,0,1
+1141,830,2024,São Paulo Grand Prix,Max Verstappen,missed_podium,0.07106693327081566,0.010963987913531172,0,1
+1141,839,2024,São Paulo Grand Prix,Esteban Ocon,missed_podium,0.08819045917758364,0.3729048914521947,0,1
+1141,842,2024,São Paulo Grand Prix,Pierre Gasly,missed_podium,0.003092076231957594,0.0024837668760900786,0,1
+1141,844,2024,São Paulo Grand Prix,Charles Leclerc,false_positive,0.39934972120507395,0.1801458324839273,0,0
+1141,846,2024,São Paulo Grand Prix,Lando Norris,false_positive,0.7712890265078888,0.7258369961775636,1,0
+1141,847,2024,São Paulo Grand Prix,George Russell,false_positive,0.499072236828068,0.6167580159660058,1,0
+1142,1,2024,Las Vegas Grand Prix,Lewis Hamilton,missed_podium,0.04519094308779837,0.029127010853284816,0,1
+1142,844,2024,Las Vegas Grand Prix,Charles Leclerc,false_positive,0.4861955811374956,0.3729048914521947,0,0
+1143,844,2024,Qatar Grand Prix,Charles Leclerc,missed_podium,0.38350065161553226,0.2655015328064394,0,1
+1143,846,2024,Qatar Grand Prix,Lando Norris,false_positive,0.625191648995553,0.4945046384994239,1,0
+1143,847,2024,Qatar Grand Prix,George Russell,false_positive,0.5352478048398301,0.6167580159660058,1,0
+1143,857,2024,Qatar Grand Prix,Oscar Piastri,missed_podium,0.4433051990830326,0.3729048914521947,0,1
+1144,844,2024,Abu Dhabi Grand Prix,Charles Leclerc,missed_podium,0.031929075542494134,0.00407947307177344,0,1
+1144,857,2024,Abu Dhabi Grand Prix,Oscar Piastri,false_positive,0.6291383922129709,0.6167580159660058,1,0
+1145,847,2025,Australian Grand Prix,George Russell,missed_podium,0.38064413153841764,0.3729048914521947,0,1
+1145,857,2025,Australian Grand Prix,Oscar Piastri,false_positive,0.41392535640513617,0.6167580159660058,1,0
+1149,844,2025,Saudi Arabian Grand Prix,Charles Leclerc,missed_podium,0.18610846051561375,0.3729048914521947,0,1
+1149,847,2025,Saudi Arabian Grand Prix,George Russell,false_positive,0.6037431858813741,0.4945046384994239,1,0
+1150,830,2025,Miami Grand Prix,Max Verstappen,false_positive,0.6503009465979975,0.7258369961775636,1,0
+1150,847,2025,Miami Grand Prix,George Russell,missed_podium,0.3945843849465633,0.2655015328064394,0,1
+1153,830,2025,Spanish Grand Prix,Max Verstappen,false_positive,0.5039005564569607,0.4945046384994239,1,0
+1153,844,2025,Spanish Grand Prix,Charles Leclerc,missed_podium,0.17172657354829754,0.11782892052854498,0,1
+1154,857,2025,Canadian Grand Prix,Oscar Piastri,false_positive,0.8141185835458439,0.4945046384994239,1,0
+1154,863,2025,Canadian Grand Prix,Andrea Kimi Antonelli,missed_podium,0.17528310920362355,0.3729048914521947,0,1
+1156,807,2025,British Grand Prix,Nico Hülkenberg,missed_podium,0.0013237940880153985,0.0003398514493639358,0,1
+1156,830,2025,British Grand Prix,Max Verstappen,false_positive,0.625326433896664,0.7258369961775636,1,0
+1158,844,2025,Hungarian Grand Prix,Charles Leclerc,false_positive,0.5878085066466764,0.7258369961775636,1,0
+1158,847,2025,Hungarian Grand Prix,George Russell,missed_podium,0.2671366103093622,0.3729048914521947,0,1
+1159,846,2025,Dutch Grand Prix,Lando Norris,false_positive,0.7954255461803404,0.6167580159660058,1,0
+1159,865,2025,Dutch Grand Prix,Isack Hadjar,missed_podium,0.03879539954141508,0.3729048914521947,0,1
+1161,832,2025,Azerbaijan Grand Prix,Carlos Sainz,missed_podium,0.17922359410208835,0.6167580159660058,1,1
+1161,846,2025,Azerbaijan Grand Prix,Lando Norris,false_positive,0.39035797389182364,0.11782892052854498,0,0
+1161,847,2025,Azerbaijan Grand Prix,George Russell,missed_podium,0.274725943995786,0.2655015328064394,0,1
+1161,857,2025,Azerbaijan Grand Prix,Oscar Piastri,false_positive,0.3518725526509385,0.04703271182496014,0,0
+1162,846,2025,Singapore Grand Prix,Lando Norris,missed_podium,0.4655692865131829,0.2655015328064394,0,1
+1162,857,2025,Singapore Grand Prix,Oscar Piastri,false_positive,0.7744796917401192,0.4945046384994239,1,0
+1163,844,2025,United States Grand Prix,Charles Leclerc,missed_podium,0.27660261731344726,0.4945046384994239,1,1
+1163,857,2025,United States Grand Prix,Oscar Piastri,false_positive,0.5328032833467738,0.1801458324839273,0,0
+1164,844,2025,Mexico City Grand Prix,Charles Leclerc,missed_podium,0.35654776556123546,0.6167580159660058,1,1
+1164,847,2025,Mexico City Grand Prix,George Russell,false_positive,0.45748786067159664,0.3729048914521947,0,0
+1165,830,2025,São Paulo Grand Prix,Max Verstappen,missed_podium,0.019832307884825436,0.0015112819423559241,0,1
+1165,844,2025,São Paulo Grand Prix,Charles Leclerc,false_positive,0.4585894149802589,0.4945046384994239,1,0
+1165,857,2025,São Paulo Grand Prix,Oscar Piastri,false_positive,0.616974435709083,0.3729048914521947,0,0
+1165,863,2025,São Paulo Grand Prix,Andrea Kimi Antonelli,missed_podium,0.45257538485153065,0.6167580159660058,1,1
+1166,846,2025,Las Vegas Grand Prix,Lando Norris,false_positive,0.864043193643624,0.7258369961775636,1,0
+1166,847,2025,Las Vegas Grand Prix,George Russell,missed_podium,0.42369590120514505,0.3729048914521947,0,1
+1166,857,2025,Las Vegas Grand Prix,Oscar Piastri,false_positive,0.5220983731297033,0.2655015328064394,0,0
+1166,863,2025,Las Vegas Grand Prix,Andrea Kimi Antonelli,missed_podium,0.006868406713252686,0.000919209304904311,0,1
+1167,832,2025,Qatar Grand Prix,Carlos Sainz,missed_podium,0.04245623539722695,0.11782892052854498,0,1
+1167,846,2025,Qatar Grand Prix,Lando Norris,false_positive,0.7569974720834103,0.6167580159660058,1,0

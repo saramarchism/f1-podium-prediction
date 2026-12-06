@@ -1,0 +1,4492 @@
+[
+  {
+    "raceId": 1121,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "815",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1030",
+      "1035",
+      "1041",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2019-12-01",
+      "2020-08-09",
+      "2020-10-11",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1047",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2020-12-13",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "817",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "858",
+    "prior_driver_races": [
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "825",
+    "prior_driver_races": [
+      "1047",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2020-12-13",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "855",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "822",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "839",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1121,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1066",
+      "1081",
+      "1095",
+      "1119",
+      "1120"
+    ],
+    "prior_driver_dates": [
+      "2021-09-26",
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1125,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "815",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1035",
+      "1041",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2020-08-09",
+      "2020-10-11",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "822",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "817",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "839",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "855",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "825",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "858",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1125,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 4
+  },
+  {
+    "raceId": 1129,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "815",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "817",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "858",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "825",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "822",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "839",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1035",
+      "1041",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2020-08-09",
+      "2020-10-11",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1129,
+    "driverId": "855",
+    "prior_driver_races": [
+      "1081",
+      "1095",
+      "1119",
+      "1120",
+      "1124"
+    ],
+    "prior_driver_dates": [
+      "2022-06-12",
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07"
+    ],
+    "team_season_races": [
+      "1124"
+    ],
+    "observed_team_season_gp": 1,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1137,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "815",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "861",
+    "prior_driver_races": [
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "860",
+    "prior_driver_races": [],
+    "prior_driver_dates": [],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1041",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2020-10-11",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "817",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "822",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "855",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "839",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1137,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 16
+  },
+  {
+    "raceId": 1141,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "815",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "859",
+    "prior_driver_races": [],
+    "prior_driver_dates": [],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "839",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "860",
+    "prior_driver_races": [],
+    "prior_driver_dates": [],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "822",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "861",
+    "prior_driver_races": [
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1041",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2020-10-11",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1141,
+    "driverId": "855",
+    "prior_driver_races": [
+      "1095",
+      "1119",
+      "1120",
+      "1124",
+      "1136"
+    ],
+    "prior_driver_dates": [
+      "2022-11-13",
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1144,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "815",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124",
+      "1136",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "862",
+    "prior_driver_races": [],
+    "prior_driver_dates": [],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "822",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "859",
+    "prior_driver_races": [
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124",
+      "1136",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "825",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124",
+      "1136",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124",
+      "1136",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "861",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "855",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1144,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "observed_team_season_gp": 4,
+    "elapsed_calendar_rounds": 23
+  },
+  {
+    "raceId": 1145,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124",
+      "1136",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "865",
+    "prior_driver_races": [],
+    "prior_driver_dates": [],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "862",
+    "prior_driver_races": [],
+    "prior_driver_dates": [],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "864",
+    "prior_driver_races": [],
+    "prior_driver_dates": [],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "863",
+    "prior_driver_races": [],
+    "prior_driver_dates": [],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "839",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1120",
+      "1124",
+      "1136",
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124",
+      "1136",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "859",
+    "prior_driver_races": [
+      "1141",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1119",
+      "1120",
+      "1124",
+      "1136",
+      "1143"
+    ],
+    "prior_driver_dates": [
+      "2023-11-18",
+      "2023-11-26",
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1145,
+    "driverId": "860",
+    "prior_driver_races": [
+      "1141"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03"
+    ],
+    "team_season_races": [],
+    "observed_team_season_gp": 0,
+    "elapsed_calendar_rounds": 0
+  },
+  {
+    "raceId": 1153,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "863",
+    "prior_driver_races": [
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "865",
+    "prior_driver_races": [
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "839",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "864",
+    "prior_driver_races": [
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1124",
+      "1136",
+      "1141",
+      "1143",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-04-07",
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1124",
+      "1136",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "859",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "860",
+    "prior_driver_races": [
+      "1141",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1124",
+      "1136",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1124",
+      "1136",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1153,
+    "driverId": "861",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152"
+    ],
+    "observed_team_season_gp": 2,
+    "elapsed_calendar_rounds": 8
+  },
+  {
+    "raceId": 1157,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1136",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "865",
+    "prior_driver_races": [
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "839",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "864",
+    "prior_driver_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "859",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "863",
+    "prior_driver_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "860",
+    "prior_driver_races": [
+      "1141",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1136",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "861",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1157,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1124",
+      "1136",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 12
+  },
+  {
+    "raceId": 1165,
+    "driverId": "846",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "857",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "844",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "863",
+    "prior_driver_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "830",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "847",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "865",
+    "prior_driver_races": [
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "842",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "1",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "859",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "860",
+    "prior_driver_races": [
+      "1141",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "839",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "807",
+    "prior_driver_races": [
+      "1136",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "4",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "848",
+    "prior_driver_races": [
+      "1136",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "852",
+    "prior_driver_races": [
+      "1141",
+      "1143",
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-11-03",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "840",
+    "prior_driver_races": [
+      "1124",
+      "1136",
+      "1143",
+      "1145",
+      "1152"
+    ],
+    "prior_driver_dates": [
+      "2024-04-07",
+      "2024-09-01",
+      "2024-12-01",
+      "2025-03-16",
+      "2025-05-25"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "832",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "861",
+    "prior_driver_races": [
+      "1136",
+      "1141",
+      "1143",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2024-09-01",
+      "2024-11-03",
+      "2024-12-01",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  },
+  {
+    "raceId": 1165,
+    "driverId": "864",
+    "prior_driver_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "prior_driver_dates": [
+      "2025-03-16",
+      "2025-05-25",
+      "2025-06-01"
+    ],
+    "team_season_races": [
+      "1145",
+      "1152",
+      "1153"
+    ],
+    "observed_team_season_gp": 3,
+    "elapsed_calendar_rounds": 20
+  }
+]

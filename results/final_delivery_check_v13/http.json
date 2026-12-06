@@ -1,0 +1,32 @@
+{
+  "all_passed": true,
+  "routes": [
+    "/",
+    "/experimental",
+    "/audit",
+    "/app.js",
+    "/trial.js",
+    "/lab.js",
+    "/api/experimental/saved-trial",
+    "/audit/file?id=scope",
+    "/audit/file?id=decisions",
+    "/audit/file?id=sources",
+    "/audit/file?id=lineage",
+    "/audit/file?id=errors",
+    "/audit/file?id=development",
+    "/audit/file?id=manual",
+    "/audit/file?id=comparison",
+    "/audit/file?id=case",
+    "/audit/file?id=search",
+    "/audit/file?id=test",
+    "/audit/file?id=notices",
+    "/audit/file?id=independent_review",
+    "/audit/file?id=cache_fix",
+    "/audit/file?id=verification",
+    "/audit/file?id=data_dictionary",
+    "/audit/file?id=research_plan",
+    "/audit/file?id=instructions",
+    "/audit/file?id=support",
+    "/audit/file?id=prospective_trial"
+  ]
+}

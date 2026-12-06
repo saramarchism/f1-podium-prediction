@@ -1,0 +1,233 @@
+{
+  "status": "selected",
+  "frozen_at_utc": "2026-12-02T11:30:02+00:00",
+  "features": [
+    "qualifying_quality",
+    "has_classification_rank",
+    "driver_recent_rate",
+    "driver_history_fraction",
+    "team_season_rate",
+    "team_history_fraction"
+  ],
+  "trained_through": "2021-09-26",
+  "train_years": [
+    2019,
+    2021
+  ],
+  "validation_years": [
+    2022,
+    2023
+  ],
+  "train_races": 41,
+  "train_rows": 817,
+  "validation_races": 5,
+  "selected": {
+    "name": "history_high_penalty",
+    "columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "penalty": 0.05,
+    "mean": [
+      0.3783989733794634,
+      0.9914320685434517,
+      0.16169047530736638,
+      0.8996328029375765,
+      0.15735551508195328,
+      0.23432068543451653
+    ],
+    "scale": [
+      0.19167702349174986,
+      0.09216573119714419,
+      0.12015566201807373,
+      0.2474098128052218,
+      0.15922195329062214,
+      0.15227064732649256
+    ],
+    "intercept": -2.3097262324130847,
+    "coefficients": [
+      0.7631338682281453,
+      0.021882160222771174,
+      0.4172234907284748,
+      -0.0027192212129082817,
+      0.3891742165816032,
+      -0.032910787209306
+    ]
+  },
+  "inputs": {
+    "reports/pre_test_spec.md": "4c787aba77b629cdd34d25269430e50f346b3f0a030c5ca78225c2ded617acac",
+    "evidence/event_facts.json": "1119702502a8af2c7bbc3eb5fbe5d1d369a38a2a4165d4df630e3bbbc5ff43c6",
+    "evidence/history.json": "4c8d3c501dac832f895a0b12706a61709cb018a0ef29240f2edbfed9126fae46",
+    "evidence/document_index.json": "7d6e7a05571bdd137c01c37df1dcf85397950c7d2e3d6171239edb651172b730",
+    "evidence/indexed_classifications.json": "cd1f4485eb778aa8eaf7ccf345d5123dbaae4626a8f494a250a8a1b64a601e42",
+    "evidence/race_start_evidence.json": "1f77fff67648ce43227bbd68c259187423847d7a03f03b8ae89830a3dc526317",
+    "evidence/local_race_dates.json": "bc84a2d928f77f0f6276e175fef31996adf7b08a97aceba06090e8dff2829083",
+    "evidence/access_log.json": "5aa1c5694ae76030c7a571b98d07cff72fb13610b3c2a1e887be0d9951fcb27c",
+    "input_manifest.json": "9edf0d79e12d836150f42f1cad5202b92ab214d9b32688c35201219cc52932d0",
+    "src/project.py": "234b1d91b919174f2a63e2fdbec9d346c27a907da7577e7854827307542a9dc2",
+    "src/run.py": "13ad659844512f9e4b5632a9e620b74a6c698f8a595c596fb1ab3827294ea287",
+    "src/reconcile.py": "f81fcffb560d0c8b273725863f194d9af9ebd26f1a2a582b47d3d1240cfbe454",
+    "src/predict.py": "626f003219c579c4c6b915dbb28fd17e04634faebb7db064ee3bcbd81c9f7e84"
+  },
+  "candidates": [
+    {
+      "model": {
+        "name": "qualifying",
+        "columns": [
+          0,
+          1
+        ],
+        "penalty": 0.02,
+        "mean": [
+          0.3783989733794634,
+          0.9914320685434517
+        ],
+        "scale": [
+          0.19167702349174986,
+          0.09216573119714419
+        ],
+        "intercept": -2.2238447602736993,
+        "coefficients": [
+          1.4046954003311918,
+          0.02411213309857348
+        ]
+      },
+      "metrics": {
+        "races": 5,
+        "candidate_driver_rows": 100,
+        "model": {
+          "total_hits": 10,
+          "mean_hits": 2.0,
+          "perfect_races": 1,
+          "perfect_share": 0.2
+        },
+        "reference": {
+          "total_hits": 10,
+          "mean_hits": 2.0,
+          "perfect_races": 1,
+          "perfect_share": 0.2
+        },
+        "brier": 0.06812186050724313,
+        "log_loss": 0.2388701428492038
+      }
+    },
+    {
+      "model": {
+        "name": "history_low_penalty",
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "penalty": 0.005,
+        "mean": [
+          0.3783989733794634,
+          0.9914320685434517,
+          0.16169047530736638,
+          0.8996328029375765,
+          0.15735551508195328,
+          0.23432068543451653
+        ],
+        "scale": [
+          0.19167702349174986,
+          0.09216573119714419,
+          0.12015566201807373,
+          0.2474098128052218,
+          0.15922195329062214,
+          0.15227064732649256
+        ],
+        "intercept": -2.5356639715285403,
+        "coefficients": [
+          1.138832298178081,
+          0.05699333907888604,
+          0.40516874992627416,
+          -0.01576635413137249,
+          0.41010397717731745,
+          -0.05703486070922863
+        ]
+      },
+      "metrics": {
+        "races": 5,
+        "candidate_driver_rows": 100,
+        "model": {
+          "total_hits": 10,
+          "mean_hits": 2.0,
+          "perfect_races": 0,
+          "perfect_share": 0.0
+        },
+        "reference": {
+          "total_hits": 10,
+          "mean_hits": 2.0,
+          "perfect_races": 1,
+          "perfect_share": 0.2
+        },
+        "brier": 0.06443076985893063,
+        "log_loss": 0.2131695404679527
+      }
+    },
+    {
+      "model": {
+        "name": "history_high_penalty",
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "penalty": 0.05,
+        "mean": [
+          0.3783989733794634,
+          0.9914320685434517,
+          0.16169047530736638,
+          0.8996328029375765,
+          0.15735551508195328,
+          0.23432068543451653
+        ],
+        "scale": [
+          0.19167702349174986,
+          0.09216573119714419,
+          0.12015566201807373,
+          0.2474098128052218,
+          0.15922195329062214,
+          0.15227064732649256
+        ],
+        "intercept": -2.3097262324130847,
+        "coefficients": [
+          0.7631338682281453,
+          0.021882160222771174,
+          0.4172234907284748,
+          -0.0027192212129082817,
+          0.3891742165816032,
+          -0.032910787209306
+        ]
+      },
+      "metrics": {
+        "races": 5,
+        "candidate_driver_rows": 100,
+        "model": {
+          "total_hits": 11,
+          "mean_hits": 2.2,
+          "perfect_races": 1,
+          "perfect_share": 0.2
+        },
+        "reference": {
+          "total_hits": 10,
+          "mean_hits": 2.0,
+          "perfect_races": 1,
+          "perfect_share": 0.2
+        },
+        "brier": 0.07074184491697957,
+        "log_loss": 0.23818222796829322
+      }
+    }
+  ]
+}

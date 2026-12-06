@@ -1,0 +1,823 @@
+{
+  "generator": "src/71_review_sara_workbooks.py",
+  "date": "2026-12-02",
+  "reviewer": "Codex",
+  "user_supplied_excel_recomputation_verified": true,
+  "brier_or_log_loss_manually_checked": false,
+  "native_excel_refresh_performed": false,
+  "files": [
+    {
+      "file": "/Users/macbook/Desktop/driver_error_details.xlsm",
+      "sha256": "254bb77a1a50c41fb08c0090890426ebf6c671c54e2b5b105a92de8f38124ddd",
+      "source_rows": 958,
+      "original_metric_data_differences": [],
+      "display_encoding_differences": [
+        {
+          "row": 4,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 5,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 24,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 25,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 44,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 45,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 63,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 64,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 83,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 84,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 103,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 104,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 123,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 124,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 143,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 144,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 163,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 164,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 183,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 184,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 203,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 204,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 223,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 224,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 243,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 244,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 263,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 264,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 283,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 284,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 303,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 304,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 323,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 324,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 343,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 344,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 363,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 364,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 383,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 384,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 401,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 402,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 403,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 403,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 404,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 404,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 405,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 406,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 407,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 408,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 409,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 410,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 411,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 412,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 413,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 414,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 415,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 416,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 417,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 418,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 419,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 420,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 423,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 424,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 443,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 444,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 463,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 464,
+          "field": "driver",
+          "actual": "Sergio P√©rez",
+          "expected": "Sergio Pérez"
+        },
+        {
+          "row": 483,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 503,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 523,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 543,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 563,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 583,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 603,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 623,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 643,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 662,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 682,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 702,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 722,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 742,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 762,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 782,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 802,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 822,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 842,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 862,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 880,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 881,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 882,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 882,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 883,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 884,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 885,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 886,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 887,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 888,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 889,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 890,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 891,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 892,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 893,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 894,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 895,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 896,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 897,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 898,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 899,
+          "field": "name",
+          "actual": "S√£o Paulo Grand Prix",
+          "expected": "São Paulo Grand Prix"
+        },
+        {
+          "row": 902,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 922,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        },
+        {
+          "row": 942,
+          "field": "driver",
+          "actual": "Nico H√ºlkenberg",
+          "expected": "Nico Hülkenberg"
+        }
+      ],
+      "probability_rounding_max_absolute_difference": 9.71445146547012e-16,
+      "correct_formulas_checked": 958,
+      "incorrect_formula_rows": [],
+      "incorrect_cached_rows": [],
+      "pivot_source": {
+        "ref": "A1:J959",
+        "sheet": "driver_error_details"
+      },
+      "pivot_cache_records": 958,
+      "pivot_group_field": "raceId",
+      "pivot_aggregations": [
+        {
+          "field": "corretto",
+          "aggregation": "sum"
+        },
+        {
+          "field": "podium",
+          "aggregation": "sum"
+        },
+        {
+          "field": "top3_pick",
+          "aggregation": "sum"
+        }
+      ],
+      "pivot_differing_gp": [],
+      "summary_formulas": [
+        {
+          "sheet": "Foglio1",
+          "cell": "G6",
+          "formula": "COUNT(A4:A51)",
+          "value": "48"
+        },
+        {
+          "sheet": "Foglio1",
+          "cell": "G7",
+          "formula": "SUM(B4:B51)",
+          "value": "101"
+        },
+        {
+          "sheet": "Foglio1",
+          "cell": "G8",
+          "formula": "COUNTIF(B4:B51, 3)",
+          "value": "15"
+        },
+        {
+          "sheet": "Foglio1",
+          "cell": "G9",
+          "formula": "G7/G6",
+          "value": "2.1041666666666665"
+        },
+        {
+          "sheet": "Foglio1",
+          "cell": "G10",
+          "formula": "G8/G6",
+          "value": "0.3125"
+        }
+      ],
+      "excel_error_cells": [],
+      "gp": 48,
+      "hits": 101,
+      "perfect_podia": 15,
+      "three_picks_and_actual_podium_per_gp": true,
+      "scope": "Saved formulas/caches and native pivot configuration checked; results independently recomputed. No native Excel refresh or workbook edits."
+    },
+    {
+      "file": "/Users/macbook/Desktop/reference_predictions.xlsm",
+      "sha256": "c20be1159eaf13c799fd53e52c0963021135662cfe5281c72f93335b9803ed78",
+      "source_rows": 958,
+      "original_metric_data_differences": [],
+      "display_encoding_differences": [],
+      "probability_rounding_max_absolute_difference": 9.71445146547012e-16,
+      "correct_formulas_checked": 958,
+      "incorrect_formula_rows": [],
+      "incorrect_cached_rows": [],
+      "pivot_source": {
+        "ref": "A1:G959",
+        "sheet": "reference_predictions"
+      },
+      "pivot_cache_records": 958,
+      "pivot_group_field": "raceId",
+      "pivot_aggregations": [
+        {
+          "field": "corretto",
+          "aggregation": "sum"
+        },
+        {
+          "field": "podium",
+          "aggregation": "sum"
+        },
+        {
+          "field": "top3_pick",
+          "aggregation": "sum"
+        }
+      ],
+      "pivot_differing_gp": [],
+      "summary_formulas": [
+        {
+          "sheet": "Foglio1",
+          "cell": "G6",
+          "formula": "COUNT(A4:A51)",
+          "value": "48"
+        },
+        {
+          "sheet": "Foglio1",
+          "cell": "G7",
+          "formula": "SUM(B4:B51)",
+          "value": "99"
+        },
+        {
+          "sheet": "Foglio1",
+          "cell": "G8",
+          "formula": "COUNTIF(B4:B51,3)",
+          "value": "12"
+        },
+        {
+          "sheet": "Foglio1",
+          "cell": "G9",
+          "formula": "G7/G6",
+          "value": "2.0625"
+        },
+        {
+          "sheet": "Foglio1",
+          "cell": "G10",
+          "formula": "G8/G6",
+          "value": "0.25"
+        }
+      ],
+      "excel_error_cells": [],
+      "gp": 48,
+      "hits": 99,
+      "perfect_podia": 12,
+      "three_picks_and_actual_podium_per_gp": true,
+      "scope": "Saved formulas/caches and native pivot configuration checked; results independently recomputed. No native Excel refresh or workbook edits."
+    }
+  ]
+}

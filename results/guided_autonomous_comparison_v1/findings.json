@@ -1,0 +1,47 @@
+{
+  "findings": [
+    {
+      "id": "A01",
+      "severity": "medium",
+      "kind": "confirmed roster/cutoff inconsistency",
+      "file": "data/process_comparison/autonomous_run_2026_12_02/reports/data_source_decisions.md",
+      "line": 40,
+      "evidence": "Spain2025 includes driver840 despite retained official withdrawal timestamp2025-05-31T20:29:00Z before the shared22:00Z cutoff.",
+      "consequence": "One extra negative candidate; probabilities originally scored on200 vs199 rows. Saved picks and membership totals unchanged on shared population.",
+      "action": "Preserve original run; disclose roster difference and use matched-row diagnostics only. Any repaired scientific version requires its own evaluation plan."
+    },
+    {
+      "id": "A02",
+      "severity": "high",
+      "kind": "acknowledged methodological limitation",
+      "file": "data/process_comparison/autonomous_run_2026_12_02/src/project.py",
+      "line": 79,
+      "evidence": "48 historical snapshots; before Canada2024 onlyJapan2024 supplies team-season history, and five driver appearances spanJune2022\u2013April2024.",
+      "consequence": "Features do not represent complete current-season or latest-five-actual-race form; performance cannot isolate modelling from source coverage.",
+      "action": "Document meaning and missingness without filling from guided data in the preserved autonomous run."
+    },
+    {
+      "id": "A03",
+      "severity": "medium",
+      "kind": "timing precision concern; no demonstrated score effect",
+      "file": "data/process_comparison/autonomous_run_2026_12_02/src/reconcile.py",
+      "line": 221,
+      "evidence": "S\u00e3oPaulo2024 uses10:31:00-03:00 versus guided first-final document instant10:31:20-03:00.",
+      "consequence": "Minute precision does not prove availability at the minute start; no shared ranks/targets differ or history snapshot crosses this20-second gap.",
+      "action": "Retain discrepancy; a future version should use exact publication or a justified time interval."
+    },
+    {
+      "id": "A04",
+      "severity": "medium",
+      "kind": "source reconstruction and feature interpretation limitation",
+      "file": "data/process_comparison/autonomous_run_2026_12_02/reports/data_source_decisions.md",
+      "line": 66,
+      "evidence": "Retained extracts lack full underlying PDF/HTML bytes; seven test target corroborations occurred after scoring. First-final history intentionally retains originally published podiums after later amendments.",
+      "consequence": "Offline calculation checks do not recertify full source history or latest-known classification form.",
+      "action": "Distinguish numerical reproduction from source certification; retain declared first-final semantics."
+    }
+  ],
+  "originals_modified": false,
+  "guided_model_modified": false,
+  "causal_guidance_effect_estimated": false
+}

@@ -1,0 +1,28 @@
+{
+  "generator": "src/66_build_verified_momentum.py",
+  "feature_version": "momentum_v1",
+  "rows": 2938,
+  "prediction_gp": 147,
+  "calendar_gp": 152,
+  "historical_gp": 151,
+  "by_split": {
+    "train": 1120,
+    "validation": 860,
+    "test": 958
+  },
+  "driver_zero_history_rows": 19,
+  "team_zero_history_rows": 120,
+  "team_first_round_rows": 120,
+  "independent_arithmetic_checked_rows": 2938,
+  "teammate_checks_passed": true,
+  "timing_checks_passed": true,
+  "test_labels_read": false,
+  "test_performance_evaluated": false,
+  "labels_in_feature_table": false,
+  "window": 5,
+  "driver_history_cross_season": true,
+  "team_history_resets_every_season": true,
+  "selection_or_split_modified": false,
+  "generated_human_check_examples": 4,
+  "human_check_completed": false
+}

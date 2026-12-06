@@ -1,0 +1,523 @@
+{
+  "event": {
+    "year": 2026,
+    "round": 23
+  },
+  "document_number": 43,
+  "publication_display": "05.12.26 19:35 CET",
+  "publication_upper_bound": "2026-12-05T19:35:59.999999+01:00",
+  "publication_precision": "Minute; published_at is a conservative minute-end availability bound, not an exact observed second",
+  "classification_sha256": "511df179cf4c4621fea83f6aa0362491eadc14642495673d14f883358e3b77d6",
+  "entry_list_sha256": "07feff9fa990b6cd299434a0da8783b6f3abcfecc617e511c8eaa102259c5ba0",
+  "qualifying_rows": [
+    {
+      "position": "1",
+      "native_name": "Isack HADJAR",
+      "Driver": {
+        "driverId": "hadjar",
+        "givenName": "Isack",
+        "familyName": "Hadjar"
+      },
+      "Constructor": {
+        "constructorId": "red_bull",
+        "name": "Red Bull"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "2",
+      "native_name": "Kimi ANTONELLI",
+      "Driver": {
+        "driverId": "antonelli",
+        "givenName": "Andrea Kimi",
+        "familyName": "Antonelli"
+      },
+      "Constructor": {
+        "constructorId": "mercedes",
+        "name": "Mercedes"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "3",
+      "native_name": "George RUSSELL",
+      "Driver": {
+        "driverId": "russell",
+        "givenName": "George",
+        "familyName": "Russell"
+      },
+      "Constructor": {
+        "constructorId": "mercedes",
+        "name": "Mercedes"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "4",
+      "native_name": "Max VERSTAPPEN",
+      "Driver": {
+        "driverId": "max_verstappen",
+        "givenName": "Max",
+        "familyName": "Verstappen"
+      },
+      "Constructor": {
+        "constructorId": "red_bull",
+        "name": "Red Bull"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "5",
+      "native_name": "Oscar PIASTRI",
+      "Driver": {
+        "driverId": "piastri",
+        "givenName": "Oscar",
+        "familyName": "Piastri"
+      },
+      "Constructor": {
+        "constructorId": "mclaren",
+        "name": "McLaren"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "6",
+      "native_name": "Lewis HAMILTON",
+      "Driver": {
+        "driverId": "hamilton",
+        "givenName": "Lewis",
+        "familyName": "Hamilton"
+      },
+      "Constructor": {
+        "constructorId": "ferrari",
+        "name": "Ferrari"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "7",
+      "native_name": "Lando NORRIS",
+      "Driver": {
+        "driverId": "norris",
+        "givenName": "Lando",
+        "familyName": "Norris"
+      },
+      "Constructor": {
+        "constructorId": "mclaren",
+        "name": "McLaren"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "8",
+      "native_name": "Charles LECLERC",
+      "Driver": {
+        "driverId": "leclerc",
+        "givenName": "Charles",
+        "familyName": "Leclerc"
+      },
+      "Constructor": {
+        "constructorId": "ferrari",
+        "name": "Ferrari"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "9",
+      "native_name": "Arvid LINDBLAD",
+      "Driver": {
+        "driverId": "arvid_lindblad",
+        "givenName": "Arvid",
+        "familyName": "Lindblad"
+      },
+      "Constructor": {
+        "constructorId": "rb",
+        "name": "RB F1 Team"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "10",
+      "native_name": "Liam LAWSON",
+      "Driver": {
+        "driverId": "lawson",
+        "givenName": "Liam",
+        "familyName": "Lawson"
+      },
+      "Constructor": {
+        "constructorId": "rb",
+        "name": "RB F1 Team"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "11",
+      "native_name": "Pierre GASLY",
+      "Driver": {
+        "driverId": "gasly",
+        "givenName": "Pierre",
+        "familyName": "Gasly"
+      },
+      "Constructor": {
+        "constructorId": "alpine",
+        "name": "Alpine F1 Team"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "12",
+      "native_name": "Nico HULKENBERG",
+      "Driver": {
+        "driverId": "hulkenberg",
+        "givenName": "Nico",
+        "familyName": "Hülkenberg"
+      },
+      "Constructor": {
+        "constructorId": "audi",
+        "name": "Audi"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "13",
+      "native_name": "Franco COLAPINTO",
+      "Driver": {
+        "driverId": "colapinto",
+        "givenName": "Franco",
+        "familyName": "Colapinto"
+      },
+      "Constructor": {
+        "constructorId": "alpine",
+        "name": "Alpine F1 Team"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "14",
+      "native_name": "Oliver BEARMAN",
+      "Driver": {
+        "driverId": "bearman",
+        "givenName": "Oliver",
+        "familyName": "Bearman"
+      },
+      "Constructor": {
+        "constructorId": "haas",
+        "name": "Haas F1 Team"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "15",
+      "native_name": "Carlos SAINZ",
+      "Driver": {
+        "driverId": "sainz",
+        "givenName": "Carlos",
+        "familyName": "Sainz"
+      },
+      "Constructor": {
+        "constructorId": "williams",
+        "name": "Williams"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "16",
+      "native_name": "Gabriel BORTOLETO",
+      "Driver": {
+        "driverId": "bortoleto",
+        "givenName": "Gabriel",
+        "familyName": "Bortoleto"
+      },
+      "Constructor": {
+        "constructorId": "audi",
+        "name": "Audi"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "17",
+      "native_name": "Alexander ALBON",
+      "Driver": {
+        "driverId": "albon",
+        "givenName": "Alexander",
+        "familyName": "Albon"
+      },
+      "Constructor": {
+        "constructorId": "williams",
+        "name": "Williams"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "18",
+      "native_name": "Rafael CAMARA",
+      "Driver": {
+        "driverId": "rafael_camara",
+        "givenName": "Rafael",
+        "familyName": "Camara"
+      },
+      "Constructor": {
+        "constructorId": "haas",
+        "name": "Haas F1 Team"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "19",
+      "native_name": "Fernando ALONSO",
+      "Driver": {
+        "driverId": "alonso",
+        "givenName": "Fernando",
+        "familyName": "Alonso"
+      },
+      "Constructor": {
+        "constructorId": "aston_martin",
+        "name": "Aston Martin"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "20",
+      "native_name": "Lance STROLL",
+      "Driver": {
+        "driverId": "stroll",
+        "givenName": "Lance",
+        "familyName": "Stroll"
+      },
+      "Constructor": {
+        "constructorId": "aston_martin",
+        "name": "Aston Martin"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "21",
+      "native_name": "Valtteri BOTTAS",
+      "Driver": {
+        "driverId": "bottas",
+        "givenName": "Valtteri",
+        "familyName": "Bottas"
+      },
+      "Constructor": {
+        "constructorId": "cadillac",
+        "name": "Cadillac F1 Team"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    },
+    {
+      "position": "22",
+      "native_name": "Sergio PEREZ",
+      "Driver": {
+        "driverId": "perez",
+        "givenName": "Sergio",
+        "familyName": "Pérez"
+      },
+      "Constructor": {
+        "constructorId": "cadillac",
+        "name": "Cadillac F1 Team"
+      },
+      "identity_source": "FIA entry list and qualifying; explicit stable-ID reconciliation"
+    }
+  ],
+  "identity_reconciliation": [
+    {
+      "native_name": "Isack HADJAR",
+      "qualifying_position": 1,
+      "driver_ref": "hadjar",
+      "constructor_ref": "red_bull",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Kimi ANTONELLI",
+      "qualifying_position": 2,
+      "driver_ref": "antonelli",
+      "constructor_ref": "mercedes",
+      "latest_historical_round": 22,
+      "alias_used": true,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "George RUSSELL",
+      "qualifying_position": 3,
+      "driver_ref": "russell",
+      "constructor_ref": "mercedes",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Max VERSTAPPEN",
+      "qualifying_position": 4,
+      "driver_ref": "max_verstappen",
+      "constructor_ref": "red_bull",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Oscar PIASTRI",
+      "qualifying_position": 5,
+      "driver_ref": "piastri",
+      "constructor_ref": "mclaren",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Lewis HAMILTON",
+      "qualifying_position": 6,
+      "driver_ref": "hamilton",
+      "constructor_ref": "ferrari",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Lando NORRIS",
+      "qualifying_position": 7,
+      "driver_ref": "norris",
+      "constructor_ref": "mclaren",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Charles LECLERC",
+      "qualifying_position": 8,
+      "driver_ref": "leclerc",
+      "constructor_ref": "ferrari",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Arvid LINDBLAD",
+      "qualifying_position": 9,
+      "driver_ref": "arvid_lindblad",
+      "constructor_ref": "rb",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Liam LAWSON",
+      "qualifying_position": 10,
+      "driver_ref": "lawson",
+      "constructor_ref": "rb",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Pierre GASLY",
+      "qualifying_position": 11,
+      "driver_ref": "gasly",
+      "constructor_ref": "alpine",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Nico HULKENBERG",
+      "qualifying_position": 12,
+      "driver_ref": "hulkenberg",
+      "constructor_ref": "audi",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Franco COLAPINTO",
+      "qualifying_position": 13,
+      "driver_ref": "colapinto",
+      "constructor_ref": "alpine",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Oliver BEARMAN",
+      "qualifying_position": 14,
+      "driver_ref": "bearman",
+      "constructor_ref": "haas",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Carlos SAINZ",
+      "qualifying_position": 15,
+      "driver_ref": "sainz",
+      "constructor_ref": "williams",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Gabriel BORTOLETO",
+      "qualifying_position": 16,
+      "driver_ref": "bortoleto",
+      "constructor_ref": "audi",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Alexander ALBON",
+      "qualifying_position": 17,
+      "driver_ref": "albon",
+      "constructor_ref": "williams",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Rafael CAMARA",
+      "qualifying_position": 18,
+      "driver_ref": "rafael_camara",
+      "constructor_ref": "haas",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Fernando ALONSO",
+      "qualifying_position": 19,
+      "driver_ref": "alonso",
+      "constructor_ref": "aston_martin",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Lance STROLL",
+      "qualifying_position": 20,
+      "driver_ref": "stroll",
+      "constructor_ref": "aston_martin",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Valtteri BOTTAS",
+      "qualifying_position": 21,
+      "driver_ref": "bottas",
+      "constructor_ref": "cadillac",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    },
+    {
+      "native_name": "Sergio PEREZ",
+      "qualifying_position": 22,
+      "driver_ref": "perez",
+      "constructor_ref": "cadillac",
+      "latest_historical_round": 22,
+      "alias_used": false,
+      "matched_by": "name plus native constructor; not car number"
+    }
+  ],
+  "native_publications_included": false
+}

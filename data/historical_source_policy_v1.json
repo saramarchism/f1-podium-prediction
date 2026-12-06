@@ -1,0 +1,11 @@
+{
+  "scope": "Historical rank/status/entrant values from completed earlier GP; qualifying admission and its cutoff are unchanged",
+  "rule": "Every selected value must be present in an official source available before the prediction cutoff. A final corroborating source may validate an already published value, but may never fill, revise or retroactively introduce an unavailable value.",
+  "ordinary_sources": "Native FIA final with indexed publication; independently reviewed amendments applied before their first applicable prediction",
+  "explicit_value_availability_routes": [
+    "Published FIA provisional table, all selected driver/car/rank/status/constructor values independently corroborated with the current official final classification, all discovered relevant notices resolved; source remains labelled provisional",
+    "Dated complete FIA race report for historical driver/rank/status values, independently matching the supplied native final and current official final; entrant identities corroborated with the already frozen qualifying roster; no claim that the final PDF publication time is known"
+  ],
+  "forbidden": ["Relabel a provisional source final", "Use a current final value absent from the source available at cutoff", "Treat a printed PDF issue time as independent publication proof", "Use model performance for source admission"],
+  "limitations": "Publication claims are tied to the reviewed official archives and dated reports. They do not prove absence of all unindexed communications. Later official finals corroborate values, not the historical publication time of their PDF."
+}

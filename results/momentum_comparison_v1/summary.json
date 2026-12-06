@@ -1,0 +1,115 @@
+{
+  "generator": "src/67_compare_momentum_models.py",
+  "feature_version": "momentum_v1",
+  "spec_file": "data/model_spec_momentum_v1.json",
+  "comparison": [
+    {
+      "variant": "qualifying",
+      "features": [
+        "qualifying_position",
+        "qualifying_position_missing"
+      ],
+      "model_artifact": "models/qualifying_momentum_v1.joblib",
+      "brier": 0.07726442949335298,
+      "log_loss": 0.25661093522279116,
+      "mean_podium_hits_out_of_3": 1.8837209302325582,
+      "exact_podium_membership_rate": 0.13953488372093023,
+      "races": 43,
+      "driver_rows": 860
+    },
+    {
+      "variant": "qualifying_driver",
+      "features": [
+        "qualifying_position",
+        "qualifying_position_missing",
+        "driver_recent_mean_classified_finish",
+        "driver_recent_podium_rate",
+        "driver_recent_unclassified_rate",
+        "driver_history_count",
+        "driver_classified_history_count"
+      ],
+      "model_artifact": "models/qualifying_driver_momentum_v1.joblib",
+      "brier": 0.07102323519445024,
+      "log_loss": 0.2290224819268441,
+      "mean_podium_hits_out_of_3": 1.930232558139535,
+      "exact_podium_membership_rate": 0.13953488372093023,
+      "races": 43,
+      "driver_rows": 860
+    },
+    {
+      "variant": "qualifying_team",
+      "features": [
+        "qualifying_position",
+        "qualifying_position_missing",
+        "team_recent_mean_classified_finish",
+        "team_recent_podium_rate",
+        "team_recent_unclassified_rate",
+        "team_history_gp_count",
+        "team_recent_classified_gp_count",
+        "team_recent_entry_count",
+        "team_season_podium_rate",
+        "team_season_gp_count"
+      ],
+      "model_artifact": "models/qualifying_team_momentum_v1.joblib",
+      "brier": 0.07047316313097901,
+      "log_loss": 0.22720079893165035,
+      "mean_podium_hits_out_of_3": 1.9767441860465116,
+      "exact_podium_membership_rate": 0.20930232558139536,
+      "races": 43,
+      "driver_rows": 860
+    },
+    {
+      "variant": "qualifying_driver_team",
+      "features": [
+        "qualifying_position",
+        "qualifying_position_missing",
+        "driver_recent_mean_classified_finish",
+        "driver_recent_podium_rate",
+        "driver_recent_unclassified_rate",
+        "driver_history_count",
+        "driver_classified_history_count",
+        "team_recent_mean_classified_finish",
+        "team_recent_podium_rate",
+        "team_recent_unclassified_rate",
+        "team_history_gp_count",
+        "team_recent_classified_gp_count",
+        "team_recent_entry_count",
+        "team_season_podium_rate",
+        "team_season_gp_count"
+      ],
+      "model_artifact": "models/qualifying_driver_team_momentum_v1.joblib",
+      "brier": 0.07005576432928422,
+      "log_loss": 0.22419413918923886,
+      "mean_podium_hits_out_of_3": 2.0232558139534884,
+      "exact_podium_membership_rate": 0.2558139534883721,
+      "races": 43,
+      "driver_rows": 860
+    }
+  ],
+  "selected_variant": "qualifying_driver_team",
+  "selection_rule": "Highest validation mean podium membership hits per GP, then lowest validation Brier, then listed variant order",
+  "seed": 42,
+  "sklearn_version": "1.9.1",
+  "train_rows": 1120,
+  "validation_rows": 860,
+  "ignored_test_rows": 958,
+  "train_gp": 56,
+  "validation_gp": 43,
+  "test_labels_used": false,
+  "test_predictions_generated": false,
+  "test_performance_evaluated": false,
+  "hyperparameter_search": false,
+  "qualifying_reference_reproduced": true,
+  "selected_validation_error_counts": {
+    "hits": 87,
+    "false_positives": 42,
+    "missed_podium_drivers": 42
+  },
+  "selected_validation_hits_distribution": {
+    "1": 10,
+    "2": 22,
+    "3": 11
+  },
+  "selection_or_split_modified": false,
+  "refit_on_validation": false
+}

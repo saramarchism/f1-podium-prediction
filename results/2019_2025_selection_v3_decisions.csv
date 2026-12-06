@@ -1,0 +1,153 @@
+raceId,year,round,event,decision,driver_rows,reason_code,reason,sporting_data_proven_incorrect,pending_review,final_model_eligible
+1010,2019,1,Australian Grand Prix,excluded_insufficient_asof_evidence,0,entry_publication_before_cutoff_not_demonstrated,"Official native entry list has twenty names agreeing with the qualifying population, but the reviewed official index does not bind that roster to a pre-cutoff publication. Issue date alone is not public availability.",0,0,0
+1011,2019,2,Bahrain Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1012,2019,3,Chinese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1013,2019,4,Azerbaijan Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1014,2019,5,Spanish Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1015,2019,6,Monaco Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1016,2019,7,Canadian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1017,2019,8,French Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1018,2019,9,Austrian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1019,2019,10,British Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1020,2019,11,German Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1021,2019,12,Hungarian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1022,2019,13,Belgian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1023,2019,14,Italian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1024,2019,15,Singapore Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1025,2019,16,Russian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1026,2019,17,Japanese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1027,2019,18,Mexican Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1028,2019,19,United States Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1029,2019,20,Brazilian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1030,2019,21,Abu Dhabi Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1031,2020,1,Austrian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1032,2020,2,Styrian Grand Prix,excluded_insufficient_asof_evidence,0,final_qualifying_publication_not_demonstrated,No final qualifying version with a demonstrable publication is present in the reviewed official event index. A provisional table or an undated current final PDF cannot establish the agreed first-final/publication rule.,0,0,0
+1033,2020,3,Hungarian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1034,2020,4,British Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1035,2020,5,70th Anniversary Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1036,2020,6,Spanish Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1037,2020,7,Belgian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1038,2020,8,Italian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1039,2020,9,Tuscan Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1040,2020,10,Russian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1041,2020,11,Eifel Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1042,2020,12,Portuguese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1043,2020,13,Emilia Romagna Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1044,2020,14,Turkish Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1045,2020,15,Bahrain Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1046,2020,16,Sakhir Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1047,2020,17,Abu Dhabi Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1052,2021,1,Bahrain Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1053,2021,2,Emilia Romagna Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1054,2021,3,Portuguese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1055,2021,4,Spanish Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1056,2021,5,Monaco Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1057,2021,6,Azerbaijan Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1059,2021,7,French Grand Prix,excluded_insufficient_asof_evidence,0,final_qualifying_publication_not_demonstrated,No final qualifying version with a demonstrable publication is present in the reviewed official event index. A provisional table or an undated current final PDF cannot establish the agreed first-final/publication rule.,0,0,0
+1058,2021,8,Styrian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1060,2021,9,Austrian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1061,2021,10,British Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1062,2021,11,Hungarian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1063,2021,12,Belgian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1064,2021,13,Dutch Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1065,2021,14,Italian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1066,2021,15,Russian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1067,2021,16,Turkish Grand Prix,excluded_insufficient_asof_evidence,0,entry_publication_before_cutoff_not_demonstrated,"Official native entry list has twenty names agreeing with the qualifying population, but the reviewed official index does not bind that roster to a pre-cutoff publication. Issue date alone is not public availability.",0,0,0
+1069,2021,17,United States Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1070,2021,18,Mexico City Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1071,2021,19,São Paulo Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1051,2021,20,Qatar Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1072,2021,21,Saudi Arabian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1073,2021,22,Abu Dhabi Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1074,2022,1,Bahrain Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1075,2022,2,Saudi Arabian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1076,2022,3,Australian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1077,2022,4,Emilia Romagna Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1078,2022,5,Miami Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1079,2022,6,Spanish Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1080,2022,7,Monaco Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1081,2022,8,Azerbaijan Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1082,2022,9,Canadian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1083,2022,10,British Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1084,2022,11,Austrian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1085,2022,12,French Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1086,2022,13,Hungarian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1087,2022,14,Belgian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1088,2022,15,Dutch Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1089,2022,16,Italian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1091,2022,17,Singapore Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1092,2022,18,Japanese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1093,2022,19,United States Grand Prix,excluded_insufficient_asof_evidence,0,entry_cover_body_date_conflict_unresolved,"The US event entry-list cover is dated 21 October, but its roster page says 28 October, after the 20–23 October event. The current PDF does not resolve whether this is a clerical date or a later file revision; no date is silently corrected.",0,0,0
+1094,2022,20,Mexico City Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1095,2022,21,São Paulo Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1096,2022,22,Abu Dhabi Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1098,2023,1,Bahrain Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1099,2023,2,Saudi Arabian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1100,2023,3,Australian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1101,2023,4,Azerbaijan Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1102,2023,5,Miami Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1104,2023,6,Monaco Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1105,2023,7,Spanish Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1106,2023,8,Canadian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1107,2023,9,Austrian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1108,2023,10,British Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1109,2023,11,Hungarian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1110,2023,12,Belgian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1111,2023,13,Dutch Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1112,2023,14,Italian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1113,2023,15,Singapore Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1114,2023,16,Japanese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1115,2023,17,Qatar Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1116,2023,18,United States Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1117,2023,19,Mexico City Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1118,2023,20,São Paulo Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1119,2023,21,Las Vegas Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1120,2023,22,Abu Dhabi Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1121,2024,1,Bahrain Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1122,2024,2,Saudi Arabian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1123,2024,3,Australian Grand Prix,included,19,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1124,2024,4,Japanese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1125,2024,5,Chinese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1126,2024,6,Miami Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1127,2024,7,Emilia Romagna Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1128,2024,8,Monaco Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1129,2024,9,Canadian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1130,2024,10,Spanish Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1131,2024,11,Austrian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1132,2024,12,British Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1133,2024,13,Hungarian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1134,2024,14,Belgian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1135,2024,15,Dutch Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1136,2024,16,Italian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1137,2024,17,Azerbaijan Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1138,2024,18,Singapore Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1139,2024,19,United States Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1140,2024,20,Mexico City Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1141,2024,21,São Paulo Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1142,2024,22,Las Vegas Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1143,2024,23,Qatar Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1144,2024,24,Abu Dhabi Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1145,2025,1,Australian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1146,2025,2,Chinese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1147,2025,3,Japanese Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1148,2025,4,Bahrain Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1149,2025,5,Saudi Arabian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1150,2025,6,Miami Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1151,2025,7,Emilia Romagna Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1152,2025,8,Monaco Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1153,2025,9,Spanish Grand Prix,included,19,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1154,2025,10,Canadian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1155,2025,11,Austrian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1156,2025,12,British Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1157,2025,13,Belgian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1158,2025,14,Hungarian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1159,2025,15,Dutch Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1160,2025,16,Italian Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1161,2025,17,Azerbaijan Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1162,2025,18,Singapore Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1163,2025,19,United States Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1164,2025,20,Mexico City Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1165,2025,21,São Paulo Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1166,2025,22,Las Vegas Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1167,2025,23,Qatar Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0
+1168,2025,24,Abu Dhabi Grand Prix,included,20,,Qualifying inputs and final official podium verified; no model performance used.,0,0,0

@@ -1,0 +1,94 @@
+{
+  "validation_variants": {
+    "qualifying": {
+      "races": 43,
+      "rows": 860,
+      "hits": 81,
+      "hits_per_race": 1.8837209302325582,
+      "brier": 0.07726442949335298
+    },
+    "qualifying_driver": {
+      "races": 43,
+      "rows": 860,
+      "hits": 83,
+      "hits_per_race": 1.930232558139535,
+      "brier": 0.07102323519445024
+    },
+    "qualifying_team": {
+      "races": 43,
+      "rows": 860,
+      "hits": 85,
+      "hits_per_race": 1.9767441860465116,
+      "brier": 0.07047316313097901
+    },
+    "qualifying_driver_team": {
+      "races": 43,
+      "rows": 860,
+      "hits": 87,
+      "hits_per_race": 2.0232558139534884,
+      "brier": 0.07005576432928422
+    }
+  },
+  "internal_candidates": {
+    "logistic_C0.1": {
+      "races": 36,
+      "rows": 720,
+      "hits": 70,
+      "hits_per_race": 1.9444444444444444,
+      "brier": 0.07558199877450537
+    },
+    "logistic_C1": {
+      "races": 36,
+      "rows": 720,
+      "hits": 75,
+      "hits_per_race": 2.0833333333333335,
+      "brier": 0.07501825977247116
+    },
+    "logistic_C10": {
+      "races": 36,
+      "rows": 720,
+      "hits": 75,
+      "hits_per_race": 2.0833333333333335,
+      "brier": 0.07672064531206807
+    },
+    "hist_leaves3_min40": {
+      "races": 36,
+      "rows": 720,
+      "hits": 75,
+      "hits_per_race": 2.0833333333333335,
+      "brier": 0.06976062680224392
+    },
+    "hist_leaves3_min80": {
+      "races": 36,
+      "rows": 720,
+      "hits": 71,
+      "hits_per_race": 1.9722222222222223,
+      "brier": 0.07110327098642072
+    },
+    "hist_leaves7_min40": {
+      "races": 36,
+      "rows": 720,
+      "hits": 72,
+      "hits_per_race": 2.0,
+      "brier": 0.07317556077806206
+    },
+    "hist_leaves7_min80": {
+      "races": 36,
+      "rows": 720,
+      "hits": 70,
+      "hits_per_race": 1.9444444444444444,
+      "brier": 0.07367322132089674
+    }
+  },
+  "incumbent": "qualifying_driver_team",
+  "internal_winner": "hist_leaves3_min40",
+  "challenger_validation": {
+    "races": 43,
+    "rows": 860,
+    "hits": 84,
+    "hits_per_race": 1.9534883720930232,
+    "brier": 0.07023635828529569
+  },
+  "challenger_adopted": false,
+  "final_selected_configuration": "logistic_C1"
+}

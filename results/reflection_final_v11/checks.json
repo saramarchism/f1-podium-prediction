@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "unchanged_baseline_files": 320,
+  "model_and_results_unchanged": true,
+  "original_forecast_unchanged": true,
+  "reflection_pdf_pages": 1,
+  "reflection_text_matches_source": true,
+  "reflection_visually_checked": true,
+  "base_zip_sha256": "5e3a4542f744578cd546ee8ba03c0e7dd4d9b5508ccd4bedeef27d7b8e7cc309"
+}

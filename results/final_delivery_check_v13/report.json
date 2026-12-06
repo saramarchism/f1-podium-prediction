@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "base_zip_sha256": "3c21fa696d211a5e64940b01207385afb4fb7329dae2c45dc7e16f66a6055d83",
+  "unchanged_baseline_files": 321,
+  "model_and_results_unchanged": true,
+  "original_forecast_unchanged": true,
+  "earlier_v12_suite": {
+    "tests": 44,
+    "failures": 1,
+    "reason": "Blanket PDF prohibition rejected authored REFLECTION.pdf"
+  },
+  "environment": "Existing isolated Python 3.14.2 environment reused; no new install",
+  "tests_passed": 44,
+  "numerical_feature_values_checked": 44070,
+  "frozen_test_driver_scores_replayed": 958,
+  "current_relative_links_checked": 152,
+  "broken_current_links": 0,
+  "http_routes_checked": 27,
+  "browser_checks": [
+    "historical replay",
+    "audit navigation and error-analysis opening",
+    "saved FIA forecast display",
+    "offline replay of 330 feature values and 22 probabilities"
+  ],
+  "original_fingerprints_verified": 1498,
+  "pdf": {
+    "pages": 1,
+    "author": "Sara Marchi",
+    "matches_draft": true,
+    "visual_review": "passed"
+  },
+  "distribution": {
+    "native_source_bodies": false,
+    "private_workbooks": false,
+    "credentials_or_environments": false
+  },
+  "limitations": [
+    "Existing isolated environment reused; not a new dependency installation or a cross-platform test",
+    "Native-source audit not repeated; delivered numerical evidence verified",
+    "Experimental live captures depend on external API availability; saved trial replay is offline",
+    "GitHub publication and unauthenticated professor access have not yet been verified"
+  ]
+}

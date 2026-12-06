@@ -1,0 +1,55 @@
+test_calendar_can_show_next_season_after_current_season_finishes (test_delivery_experiment.ExperimentalChecks.test_calendar_can_show_next_season_after_current_season_finishes) ... ok
+test_distinct_routes_and_experimental_post_are_separate (test_delivery_experiment.ExperimentalChecks.test_distinct_routes_and_experimental_post_are_separate) ... /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 405: 'Method Not Allowed'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_duplicate_identity_rejected (test_delivery_experiment.ExperimentalChecks.test_duplicate_identity_rejected) ... ok
+test_experimental_lap_coverage_does_not_invent_nc_rank (test_delivery_experiment.ExperimentalChecks.test_experimental_lap_coverage_does_not_invent_nc_rank) ... ok
+test_feed_outage_does_not_disable_verified_historical_endpoints (test_delivery_experiment.ExperimentalChecks.test_feed_outage_does_not_disable_verified_historical_endpoints) ... ok
+test_future_or_post_deadline_source_and_started_race_block (test_delivery_experiment.ExperimentalChecks.test_future_or_post_deadline_source_and_started_race_block) ... ok
+test_missing_qualifying_and_history_block_without_creating_log (test_delivery_experiment.ExperimentalChecks.test_missing_qualifying_and_history_block_without_creating_log) ... ok
+test_new_driver_missing_history_is_json_null_and_still_logged (test_delivery_experiment.ExperimentalChecks.test_new_driver_missing_history_is_json_null_and_still_logged) ... ok
+test_partial_qualifying_population_is_not_accepted (test_delivery_experiment.ExperimentalChecks.test_partial_qualifying_population_is_not_accepted) ... ok
+test_pre_deadline_cached_snapshot_is_used_instead_of_later_revision (test_delivery_experiment.ExperimentalChecks.test_pre_deadline_cached_snapshot_is_used_instead_of_later_revision) ... ok
+test_race_morning_uses_prior_calendar_capture_not_fresh_metadata (test_delivery_experiment.ExperimentalChecks.test_race_morning_uses_prior_calendar_capture_not_fresh_metadata) ... ok
+test_same_day_and_unknown_timezone_require_review (test_delivery_experiment.ExperimentalChecks.test_same_day_and_unknown_timezone_require_review) ... ok
+test_snapshot_after_cutoff_is_not_fetched_or_silently_substituted (test_delivery_experiment.ExperimentalChecks.test_snapshot_after_cutoff_is_not_fetched_or_silently_substituted) ... ok
+test_snapshot_cache_hash_is_verified (test_delivery_experiment.ExperimentalChecks.test_snapshot_cache_hash_is_verified) ... ok
+test_synthetic_future_can_predict_without_target_outcome_or_refitting (test_delivery_experiment.ExperimentalChecks.test_synthetic_future_can_predict_without_target_outcome_or_refitting) ... ok
+test_target_outcome_in_api_blocks_prospective_claim (test_delivery_experiment.ExperimentalChecks.test_target_outcome_in_api_blocks_prospective_claim) ... ok
+test_unknown_id_uses_stable_namespace_not_car_number (test_delivery_experiment.ExperimentalChecks.test_unknown_id_uses_stable_namespace_not_car_number) ... ok
+test_all_saved_probabilities_and_selections_match_without_refitting (test_delivery_profile.DeliveryProfile.test_all_saved_probabilities_and_selections_match_without_refitting) ... ok
+test_corruption_blocks_before_model_load (test_delivery_profile.DeliveryProfile.test_corruption_blocks_before_model_load) ... ok
+test_explanation_and_log_preserve_scope (test_delivery_profile.DeliveryProfile.test_explanation_and_log_preserve_scope) ... ok
+test_http_audit_pages_and_path_allowlist (test_delivery_profile.DeliveryProfile.test_http_audit_pages_and_path_allowlist) ... /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 404: 'Not Found'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 422: 'Unprocessable Content'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_missing_earlier_history_still_blocks (test_delivery_profile.DeliveryProfile.test_missing_earlier_history_still_blocks) ... ok
+test_native_bodies_absent_but_numerical_integrity_passes (test_delivery_profile.DeliveryProfile.test_native_bodies_absent_but_numerical_integrity_passes) ... FAIL
+test_training_period_unverified_and_path_requests_rejected (test_delivery_profile.DeliveryProfile.test_training_period_unverified_and_path_requests_rejected) ... ok
+test_ambiguous_same_time_versions_are_rejected (test_momentum_engine.MomentumIntegrity.test_ambiguous_same_time_versions_are_rejected) ... ok
+test_both_teammates_get_identical_team_momentum (test_momentum_engine.MomentumIntegrity.test_both_teammates_get_identical_team_momentum) ... ok
+test_current_race_never_enters_history (test_momentum_engine.MomentumIntegrity.test_current_race_never_enters_history) ... ok
+test_excluded_prediction_event_still_supplies_history (test_momentum_engine.MomentumIntegrity.test_excluded_prediction_event_still_supplies_history) ... ok
+test_known_unverified_new_version_blocks_fallback (test_momentum_engine.MomentumIntegrity.test_known_unverified_new_version_blocks_fallback) ... ok
+test_last_five_are_gp_not_ten_teammate_rows (test_momentum_engine.MomentumIntegrity.test_last_five_are_gp_not_ten_teammate_rows) ... ok
+test_later_revision_not_available_at_cutoff (test_momentum_engine.MomentumIntegrity.test_later_revision_not_available_at_cutoff) ... ok
+test_missing_gp_is_not_silently_removed (test_momentum_engine.MomentumIntegrity.test_missing_gp_is_not_silently_removed) ... ok
+test_nc_has_no_invented_finishing_rank (test_momentum_engine.MomentumIntegrity.test_nc_has_no_invented_finishing_rank) ... ok
+test_new_driver_and_first_gp_have_missing_means_not_zero (test_momentum_engine.MomentumIntegrity.test_new_driver_and_first_gp_have_missing_means_not_zero) ... ok
+test_team_resets_driver_history_survives_season_boundary (test_momentum_engine.MomentumIntegrity.test_team_resets_driver_history_survives_season_boundary) ... ok
+
+======================================================================
+FAIL: test_native_bodies_absent_but_numerical_integrity_passes (test_delivery_profile.DeliveryProfile.test_native_bodies_absent_but_numerical_integrity_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/tests/test_delivery_profile.py", line 30, in test_native_bodies_absent_but_numerical_integrity_passes
+    self.assertFalse(list(ROOT.rglob('*.pdf')))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/filesave.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/zoom_to_rect.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/move.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/matplotlib.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/hand.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/subplots.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/home.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/forward.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/help.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/qt4_editor_options.pdf'), PosixPath('/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/lib/python3.14/site-packages/matplotlib/mpl-data/images/back.pdf')] is not false
+
+----------------------------------------------------------------------
+Ran 35 tests in 3.226s
+
+FAILED (failures=1)

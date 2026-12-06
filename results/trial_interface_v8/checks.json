@@ -1,0 +1,20 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "tests",
+      "passed": true,
+      "exit": 0
+    },
+    {
+      "name": "numerical",
+      "passed": true,
+      "exit": 0
+    }
+  ],
+  "local_links_checked": 178,
+  "source_labels_match_fia_qualifying_and_api_history": true,
+  "browser_buttons_checked": true,
+  "preserved_original_issue_time": true,
+  "model_and_main_results_changed": false
+}

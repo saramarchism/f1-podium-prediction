@@ -1,0 +1,1062 @@
+{
+  "audit_version": "2019_2025_input_audit_v2",
+  "status": "closed_input_selection",
+  "events_reviewed": 152,
+  "included_events": 98,
+  "excluded_events": 54,
+  "input_rows": 1959,
+  "newly_recovered_events": 27,
+  "included_by_split": {
+    "train": 37,
+    "validation": 34,
+    "test": 27
+  },
+  "recovered": [
+    {
+      "raceId": "1012",
+      "year": "2019",
+      "event": "Chinese Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1012/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1014",
+      "year": "2019",
+      "event": "Spanish Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1014/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1018",
+      "year": "2019",
+      "event": "Austrian Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1018/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1019",
+      "year": "2019",
+      "event": "British Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1019/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1020",
+      "year": "2019",
+      "event": "German Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1020/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1022",
+      "year": "2019",
+      "event": "Belgian Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1022/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1023",
+      "year": "2019",
+      "event": "Italian Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1023/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1027",
+      "year": "2019",
+      "event": "Mexican Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1027/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1028",
+      "year": "2019",
+      "event": "United States Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1028/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1029",
+      "year": "2019",
+      "event": "Brazilian Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1029/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1053",
+      "year": "2021",
+      "event": "Emilia Romagna Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1053/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1056",
+      "year": "2021",
+      "event": "Monaco Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1056/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1062",
+      "year": "2021",
+      "event": "Hungarian Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1062/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1073",
+      "year": "2021",
+      "event": "Abu Dhabi Grand Prix",
+      "split": "train",
+      "classification_file": "data/official/extended/1073/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1077",
+      "year": "2022",
+      "event": "Emilia Romagna Grand Prix",
+      "split": "validation",
+      "classification_file": "data/official/validation/1077/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1078",
+      "year": "2022",
+      "event": "Miami Grand Prix",
+      "split": "validation",
+      "classification_file": "data/official/validation/1078/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1087",
+      "year": "2022",
+      "event": "Belgian Grand Prix",
+      "split": "validation",
+      "classification_file": "data/official/validation/1087/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1089",
+      "year": "2022",
+      "event": "Italian Grand Prix",
+      "split": "validation",
+      "classification_file": "data/official/validation/1089/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1094",
+      "year": "2022",
+      "event": "Mexico City Grand Prix",
+      "split": "validation",
+      "classification_file": "data/official/validation/1094/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1095",
+      "year": "2022",
+      "event": "S\u00e3o Paulo Grand Prix",
+      "split": "validation",
+      "classification_file": "data/official/validation/1095/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1096",
+      "year": "2022",
+      "event": "Abu Dhabi Grand Prix",
+      "split": "validation",
+      "classification_file": "data/official/validation/1096/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1120",
+      "year": "2023",
+      "event": "Abu Dhabi Grand Prix",
+      "split": "validation",
+      "classification_file": "data/official/validation/1120/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1127",
+      "year": "2024",
+      "event": "Emilia Romagna Grand Prix",
+      "split": "test",
+      "classification_file": "data/official/extended/1127/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1132",
+      "year": "2024",
+      "event": "British Grand Prix",
+      "split": "test",
+      "classification_file": "data/official/extended/1132/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1140",
+      "year": "2024",
+      "event": "Mexico City Grand Prix",
+      "split": "test",
+      "classification_file": "data/official/extended/1140/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1151",
+      "year": "2025",
+      "event": "Emilia Romagna Grand Prix",
+      "split": "test",
+      "classification_file": "data/official/extended/1151/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    },
+    {
+      "raceId": "1164",
+      "year": "2025",
+      "event": "Mexico City Grand Prix",
+      "split": "test",
+      "classification_file": "data/official/extended/1164/qualifying_1.pdf",
+      "method": "additional source reading; original identity/publication/population/index gates"
+    }
+  ],
+  "remaining": [
+    {
+      "raceId": "1010",
+      "reasons": [
+        "Classification needs visual transcription",
+        "entry_roster_absent_or_nonunique",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1016",
+      "reasons": [
+        "single_final_version_not_established"
+      ]
+    },
+    {
+      "raceId": "1021",
+      "reasons": [
+        "Classification source missing or changed",
+        "document_has_open_blockers",
+        "classification_source_not_downloaded",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1024",
+      "reasons": [
+        "Classification needs visual transcription",
+        "publication_not_before_cutoff",
+        "document_has_open_blockers",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1025",
+      "reasons": [
+        "single_final_version_not_established"
+      ]
+    },
+    {
+      "raceId": "1026",
+      "reasons": [
+        "Classification needs visual transcription",
+        "publication_not_before_cutoff",
+        "same_day_requires_separate_first_final_and_start_review",
+        "document_has_open_blockers",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1030",
+      "reasons": [
+        "Classification needs visual transcription",
+        "publication_not_before_cutoff",
+        "actual_session_date_unverified",
+        "document_has_open_blockers",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1032",
+      "reasons": [
+        "single_final_version_not_established"
+      ]
+    },
+    {
+      "raceId": "1034",
+      "reasons": [
+        "post_final_or_ambiguous_decision: Race Directors Note - Pre-Race Activities"
+      ]
+    },
+    {
+      "raceId": "1035",
+      "reasons": [
+        "single_final_version_not_established"
+      ]
+    },
+    {
+      "raceId": "1039",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "actual_session_date_unverified",
+        "document_has_open_blockers",
+        "entry_list_publication_not_verified_before_cutoff"
+      ]
+    },
+    {
+      "raceId": "1040",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "actual_session_date_unverified",
+        "document_has_open_blockers",
+        "entry_list_publication_not_verified_before_cutoff"
+      ]
+    },
+    {
+      "raceId": "1042",
+      "reasons": [
+        "post_final_or_ambiguous_decision: Stewards Substitution"
+      ]
+    },
+    {
+      "raceId": "1046",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1047",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "actual_session_date_unverified",
+        "document_has_open_blockers",
+        "entry_list_publication_not_verified_before_cutoff"
+      ]
+    },
+    {
+      "raceId": "1052",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1051",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1059",
+      "reasons": [
+        "single_final_version_not_established"
+      ]
+    },
+    {
+      "raceId": "1061",
+      "reasons": [
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1067",
+      "reasons": [
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1070",
+      "reasons": [
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1071",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1072",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers",
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1075",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1091",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1093",
+      "reasons": [
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1099",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1110",
+      "reasons": [
+        "post_final_or_ambiguous_decision: P1 and Qualifying scrutineering"
+      ]
+    },
+    {
+      "raceId": "1113",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1115",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1117",
+      "reasons": [
+        "post_final_or_ambiguous_decision: Decision - Car 44 - Alleged failure to slow under yellow flags",
+        "post_final_or_ambiguous_decision: Infringement - Car 24 - Pit Lane Speeding",
+        "post_final_or_ambiguous_decision: Decision - Car 14 - Alleged impeding at Pit Exit",
+        "post_final_or_ambiguous_decision: Decision - Car 1 - Alleged impeding at Pit Exit",
+        "post_final_or_ambiguous_decision: Decision - Car 63 - Alleged impeding at Pit Exit",
+        "post_final_or_ambiguous_decision: Qualifying SC2-SC1 Times",
+        "post_final_or_ambiguous_decision: Qualifying Deleted Lap Times"
+      ]
+    },
+    {
+      "raceId": "1118",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers",
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1119",
+      "reasons": [
+        "same_day_requires_separate_first_final_and_start_review",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1125",
+      "reasons": [
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1126",
+      "reasons": [
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1128",
+      "reasons": [
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1135",
+      "reasons": [
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree",
+        "canonical_qualifying_car_number_disagrees",
+        "universe_positions_do_not_match_selected_source",
+        "universe_statuses_do_not_match_selected_source"
+      ]
+    },
+    {
+      "raceId": "1136",
+      "reasons": [
+        "Classification source missing or changed",
+        "document_has_open_blockers",
+        "classification_source_not_downloaded",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1137",
+      "reasons": [
+        "Classification source missing or changed",
+        "document_has_open_blockers",
+        "classification_source_not_downloaded",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1138",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers",
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1139",
+      "reasons": [
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1141",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "same_day_requires_separate_first_final_and_start_review",
+        "document_has_open_blockers",
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1142",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers",
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1143",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers",
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1144",
+      "reasons": [
+        "Classification source missing or changed",
+        "actual_session_date_unverified",
+        "document_has_open_blockers",
+        "classification_source_not_downloaded",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1145",
+      "reasons": [
+        "Classification source missing or changed",
+        "document_has_open_blockers",
+        "classification_source_not_downloaded",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1149",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers"
+      ]
+    },
+    {
+      "raceId": "1153",
+      "reasons": [
+        "post_final_or_ambiguous_decision: Doc 25 - Infringement - Qualifying Deleted Lap Times"
+      ]
+    },
+    {
+      "raceId": "1157",
+      "reasons": [
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1159",
+      "reasons": [
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1162",
+      "reasons": [
+        "publication_not_before_cutoff",
+        "document_has_open_blockers",
+        "entry_roster_absent_or_nonunique",
+        "entry_qualifying_driver_sets_do_not_match",
+        "event_car_numbers_disagree"
+      ]
+    },
+    {
+      "raceId": "1165",
+      "reasons": [
+        "single_final_version_not_established"
+      ]
+    },
+    {
+      "raceId": "1167",
+      "reasons": [
+        "Classification source missing or changed",
+        "publication_not_before_cutoff",
+        "document_has_open_blockers",
+        "classification_source_not_downloaded",
+        "official_classification_rows_not_extracted"
+      ]
+    },
+    {
+      "raceId": "1168",
+      "reasons": [
+        "Classification source missing or changed",
+        "actual_session_date_unverified",
+        "document_has_open_blockers",
+        "classification_source_not_downloaded",
+        "official_classification_rows_not_extracted"
+      ]
+    }
+  ],
+  "day_attempts": [
+    {
+      "raceId": "1077",
+      "status": "corroborated"
+    },
+    {
+      "raceId": "1087",
+      "status": "corroborated"
+    },
+    {
+      "raceId": "1095",
+      "status": "corroborated"
+    },
+    {
+      "raceId": "1096",
+      "status": "corroborated"
+    },
+    {
+      "raceId": "1120",
+      "status": "corroborated"
+    },
+    {
+      "raceId": "1053",
+      "status": "corroborated"
+    },
+    {
+      "raceId": "1073",
+      "status": "corroborated"
+    },
+    {
+      "raceId": "1127",
+      "status": "corroborated"
+    },
+    {
+      "raceId": "1151",
+      "status": "corroborated"
+    }
+  ],
+  "entry_attempts": [
+    {
+      "raceId": "1070",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2021%20Mexican%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    },
+    {
+      "raceId": "1071",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2021%20Brazilian%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "readable",
+      "source_file": "data/official/web_entry_readings/recovery_entry_1.txt"
+    },
+    {
+      "raceId": "1073",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2021%20Abu%20Dhabi%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "readable",
+      "source_file": "data/official/web_entry_readings/recovery_entry_2.txt"
+    },
+    {
+      "raceId": "1089",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2022%20Italian%20Grand%20Prix%20-%20Revised%20Entry%20List.pdf",
+      "status": "readable",
+      "source_file": "data/official/web_entry_readings/recovery_entry_3.txt"
+    },
+    {
+      "raceId": "1089",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2022%20Italian%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "readable",
+      "source_file": "data/official/web_entry_readings/recovery_entry_4.txt"
+    },
+    {
+      "raceId": "1093",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2022%20United%20States%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "unresolved",
+      "reason": "Cover/roster date conflict includes a date outside event/cutoff"
+    },
+    {
+      "raceId": "1094",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2022%20Mexican%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "readable",
+      "source_file": "data/official/web_entry_readings/recovery_entry_6.txt"
+    },
+    {
+      "raceId": "1095",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2022%20Brazilian%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "readable",
+      "source_file": "data/official/web_entry_readings/recovery_entry_7.txt"
+    },
+    {
+      "raceId": "1120",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2023%20Abu%20Dhabi%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "readable",
+      "source_file": "data/official/web_entry_readings/recovery_entry_8.txt"
+    },
+    {
+      "raceId": "1128",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    },
+    {
+      "raceId": "1132",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2024%20British%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "readable",
+      "source_file": "data/official/web_entry_readings/recovery_entry_10.txt"
+    },
+    {
+      "raceId": "1135",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2024%20Dutch%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    },
+    {
+      "raceId": "1138",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2024%20Singapore%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    },
+    {
+      "raceId": "1139",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2024%20United%20States%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    },
+    {
+      "raceId": "1142",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2024%20Las%20Vegas%20Grand%20Prix%20-%20Entry%20List.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    },
+    {
+      "raceId": "1143",
+      "source_url": "https://www.fia.com/sites/default/files/decision-document/2024_qatar_grand_prix_-_entry_list.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    },
+    {
+      "raceId": "1157",
+      "source_url": "https://www.fia.com/system/files/decision-document/2025_belgian_grand_prix_-_entry_list.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    },
+    {
+      "raceId": "1159",
+      "source_url": "https://www.fia.com/system/files/decision-document/2025_dutch_grand_prix_-_entry_list.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    },
+    {
+      "raceId": "1162",
+      "source_url": "https://www.fia.com/system/files/decision-document/2025_singapore_grand_prix_-_entry_list.pdf",
+      "status": "unresolved",
+      "reason": "Official PDF text unavailable"
+    }
+  ],
+  "input_csv": "data/derived/2019_2025_input_audit_v2_inputs.csv",
+  "decisions_csv": "results/2019_2025_input_audit_v2_decisions.csv",
+  "targets_verified": false,
+  "full_model_dataset_ready": false,
+  "split_changed": false,
+  "model_performance_read": false,
+  "source_sha256": {
+    "data/freezes/2019_2025_input_audit_v1.json": "40058ed5b3cd520654479a394ce89126770fe0be5876a5de0f0685d86cebd7b4",
+    "data/official/recovery_transcriptions.json": "b792745f2850760dd74064736a86c317074afb96afbb402f10178fd1fd51702e",
+    "data/official/recovery_absence_reviews.json": "d524f5ad9d6bd619cabcafbdbea7d422ded16821abab5c799b44f4596e1653d9",
+    "data/official/recovery_notice_reviews.json": "b0e8611894ace037027c4eaf8e046411a130ff54bdfd140432bc8673399acb39",
+    "data/official/web_entry_readings/recovery_absence_1012.txt": "4f675aa40ae6b7f816b02edd79d01bd24abc15f25562823f04b3669cd4fecf21",
+    "data/official/extended/1012/qualifying_1.pdf": "c5c6d35c80089ed4effe0e355395a37d2bc5b91c5f51d663a7bf65dcfae67ebe",
+    "data/official/extended/1012/index.html": "93cae0a07aa974a125237aee1a0a71513bbd7bf81c4a52b828e9af6c85807a5e",
+    "data/official/extended/1014/qualifying_1.pdf": "9d643386d72542ed4581f95305f51e68cabf305c759cee3a176be008a33823b6",
+    "data/official/extended/1014/index.html": "7d3c385dff4fdcdab91503d7e1148ef660a962d523eb11c20c0ac42133a46ab3",
+    "data/official/extended/1018/qualifying_1.pdf": "ba72bf23c87de3dfb946e2b435485d8e9f16766f81ded2b97933729b469f3385",
+    "data/official/extended/1018/index.html": "ffed3f7c452fc9254bb2322ac7e4e3ec1043dd929c7089f7be7124a5208618a9",
+    "data/official/extended/1019/qualifying_1.pdf": "3547ba343c17c78f2e68af2e785c36405960536ec9ef9773d4d50bea60caad8a",
+    "data/official/extended/1019/index.html": "ee256038a712e5f303973a12df630c7dc9496389709c6fdfc9612ac8881f6464",
+    "data/official/extended/1020/qualifying_1.pdf": "3215e85bd9b6e166e91c5524711be6454a988a0277b1b63c6419b501e95b4890",
+    "data/official/extended/1020/index.html": "b45a4ad77c4b06e056a807b978bb0b43753318e077a8e5836b82445e94f4fad3",
+    "data/official/extended/1022/qualifying_1.pdf": "7d07c63809d6f58d9f62c0b26002ba17f66040d6c882a03117bcd217cfaa99dd",
+    "data/official/extended/1022/index.html": "e4511bfd3d2ed26222a88fc9701b12eabe10e084882b8ccb29911c16c1417fc5",
+    "data/official/extended/1023/qualifying_1.pdf": "daa53637d7b265c90d18a3e06640507fb49f28fc7aa90c29184213a1877acb95",
+    "data/official/extended/1023/index.html": "947df2000863446e492eb58d5f03c6cfef4dfa727a68d1881cc6eb5e4855609c",
+    "data/official/extended/1027/qualifying_1.pdf": "4166b54af12fd7bf02cded14ee40823ae04e961ccda29c780803bb0883df5b5b",
+    "data/official/extended/1027/index.html": "bc77ce30adb1a2f48b1237274651230b8306b513c215cc02df424aa4959c44ed",
+    "data/official/extended/1028/qualifying_1.pdf": "2abef6a818419ef23510254b393ced58f0fd8ee807b6f2232bf1fa91d8ee63a4",
+    "data/official/extended/1028/index.html": "ae00bdf6393fde0daea7aa74910aa09a1a5d6de2bb331918c66c2b34f7d31796",
+    "data/official/extended/1029/qualifying_1.pdf": "92265ea395722631dff4aca3bba44838edeac37ced045ccd012ac2243c17a218",
+    "data/official/extended/1029/index.html": "211eba83168f15179d2cf6e10c6b18043662bee96a580a1c986a5b79629325e7",
+    "data/official/extended/1053/qualifying_1.pdf": "3ae070991f808db606b71c844a3dd0b1a832df76580529ce0a3d84b362465b00",
+    "data/official/extended/1053/index.html": "2ad2dd367824e1ef11dd55011ddc1adaadceb1a22e8258e1a28d27e027ee43de",
+    "data/official/web_entry_readings/recovery_day_1053.txt": "d90ad35ea8f57ceed77c1d1c015fc95bfabb395a14c2a07c5429c847a8202894",
+    "data/official/web_entry_readings/recovery_absence_1056.txt": "06db27a52cd6ccf34c8a923139619d87dafbdab36b5cc9992366d793cd3290ad",
+    "data/official/extended/1056/qualifying_1.pdf": "26149320bae864b857198787186e2b94fd3e6f2d5f64dccc17b19e021a7c6a30",
+    "data/official/extended/1056/index.html": "cfd872931925ab1eca986bf64104dff49ff4d6891631b17045b0c171cf5a0e70",
+    "data/official/web_entry_readings/recovery_absence_1062.txt": "e24d5e51a601a64c64ff98e8228da38a5574a9a09ac6840201941f0097a73dae",
+    "data/official/extended/1062/qualifying_1.pdf": "6dfa67bb3b7fd00bd99f3ba5c148c20ad65c00bde4ce47db4946587394ca0b3a",
+    "data/official/extended/1062/index.html": "a02f3f35d32c405b048f9a96df0419444b41bd68595cd43e39e348fab772822a",
+    "data/official/web_entry_readings/recovery_notice_0.txt": "1630794e90580b5ad459e9039706cb6479e4d9f43723c4e8f115b51b54fc6d05",
+    "data/official/web_entry_readings/recovery_notice_1.txt": "3d810c29094f58136fd1525c83c9360fabb0f0f3f31a57c5bf861014fc438f0b",
+    "data/official/extended/1073/qualifying_1.pdf": "3960795ea1e9885502d4ee1ccad79721b5134446e40af539a34ba372dde1a30e",
+    "data/official/extended/1073/index.html": "b0a14affb00b7338ab8e4578027a86c026cbcad93dbfc5a04f79c0872b51b58e",
+    "data/official/web_entry_readings/recovery_day_1073.txt": "9f9b82c623525fc2e40522af7c5e1fefaf2eb65368ed87986e191653cb9e6971",
+    "data/official/web_entry_readings/recovery_entry_2.txt": "7141fbab7a0e67c48485a55a4fdbd62c1f1033a14cda994b914140dd5198660e",
+    "data/official/validation/1077/qualifying_1.pdf": "e3e6e0082fcd412819fe4482904cf6ab09cdd331045c5c863a5c6d44a6982066",
+    "data/official/validation/1077/index.html": "d436cdc797a97074fa102661d70dbb4bdcdd9d4165fb4560cc562cda816385a7",
+    "data/official/web_entry_readings/recovery_day_1077.txt": "ca68829b3a8190489f7bfe9e461f6d1f38f15dd521d286769102b099164a8c83",
+    "data/official/web_entry_readings/recovery_absence_1078.txt": "b2fe1a36ce9ce5bc54cab29f65d42759ce6387938b196ba02d73da3aa44219ea",
+    "data/official/validation/1078/qualifying_1.pdf": "d0c126bc3e5e8584da15d5e08a86c5a8559550271250858f9bc3f56996637604",
+    "data/official/validation/1078/index.html": "88a426cf64d0e437bb5064d0aea3d6dbdf09b9b42c8bc4bcbcd6581ef30a943b",
+    "data/official/validation/1087/qualifying_1.pdf": "eba4ca04a96901ac0f0a4a7d7ed6dbcc4b7088712891fcc81ea526c5c4fb4d26",
+    "data/official/validation/1087/index.html": "fbc7e8f1f33946624e5e3a15a630f04e4cb31237623df33f7f09f87fa6b313cb",
+    "data/official/web_entry_readings/recovery_day_1087.txt": "5b4e36edaa0f5187d13bbdfc3c78ca3e9ef4acb009db0fce10ce3e893b61daa1",
+    "data/official/validation/1089/qualifying_1.pdf": "a7096cba136bff0031521e2fe99de8921b6bc7c4e1ada72bf1a78cdc55e6dba4",
+    "data/official/validation/1089/index.html": "5583b267f61c8d03aae27c50278bb966940d9d87ffc395df9a43d0b66839fb1b",
+    "data/official/web_entry_readings/recovery_entry_3.txt": "84fc09c49cf674dcb2cefce53cdf811b44a9ca0ca31f0504e8d9bc8dc584b5fd",
+    "data/official/validation/1094/qualifying_1.pdf": "4cf1ae6199a3d2c91d01da15d17c6d0e39da77727a2f42cbeda573d96f9133ce",
+    "data/official/validation/1094/index.html": "1b423ea39b078b4ce3638d201dd5c0babc9930be20eaa663db73599ac1b42cb2",
+    "data/official/web_entry_readings/recovery_entry_6.txt": "4009040aeed1f5a056f59bf1c85fc8f10ae465ec7b0afc572bb269d3a3d27bf7",
+    "data/official/validation/1095/qualifying_1.pdf": "c8123f38eec364e32e2e4014e21785082282f104ea527cb71795ca357acffc59",
+    "data/official/validation/1095/index.html": "0993a899fa5530a44dca0d47e0c5550ed5f771842a81bd7caf686f74c018c062",
+    "data/official/web_entry_readings/recovery_day_1095.txt": "134a4d4a20952f08ca824665bd45118e82c4827b03fb1d3baf4de3078bc25a4d",
+    "data/official/web_entry_readings/recovery_entry_7.txt": "1c338b694737f4cc32992bfae0cdbcc6c3e22c0b6ab001d844e32e4478b968cc",
+    "data/official/validation/1096/qualifying_1.pdf": "d3efe942fd8404b0aee6f689af66d27690d72af457f023deefd45fab8fd08abe",
+    "data/official/validation/1096/index.html": "279354691e791e2ab3e52f974a7c5cd6827c8f51157875accf2b963978e9d469",
+    "data/official/web_entry_readings/recovery_day_1096.txt": "41943b15eff37754c9db8a7d83576eb390eb9793bbd74dc005d915ddda312d54",
+    "data/official/validation/1120/qualifying_1.pdf": "da9a9988b7ced6bdf8b3ba110115d0657bd167fa36061f7be817e07137a482c7",
+    "data/official/validation/1120/index.html": "e42e6dd059e977fb0928262500e647af82f0c114cbf875fbf8dcf7d5dcd1fd03",
+    "data/official/web_entry_readings/recovery_day_1120.txt": "8913ddbdec2e543b3446b6e42c8aaf9cda5908a4a0d3aaee6e66435e8585b581",
+    "data/official/web_entry_readings/recovery_entry_8.txt": "86374a8dab8fb39bf37b3a39fd44058cc9f9e75414ba4d8d75d697ccb3e60f4f",
+    "data/official/web_entry_readings/recovery_notice_2.txt": "bdf2d62ab44889b027c3ea89bcd94fdaa189001d25a181b7810aba5e938a06c4",
+    "data/official/extended/1127/qualifying_1.pdf": "d5a13a78ea82c73c3fe5bc7e89da88e1d54f69c4db295254a073974f85ed1b2a",
+    "data/official/extended/1127/index.html": "fe9bb623a578239cb528bdab4e248f3894df00deabbc6b54e0dde0dbc38a9f59",
+    "data/official/web_entry_readings/recovery_day_1127.txt": "17a446b09ed9229137635e45d49961669cf2d854d83f1ef53a66d4de341a2198",
+    "data/official/extended/1132/qualifying_1.pdf": "a36264c37f79afa48f260a26516413c8f44e7a0fde62967bd33d2e023dcbdd9a",
+    "data/official/extended/1132/index.html": "89203ec7c110c2b0955332488bcf6a5ae43eecf659896732f3074c0811bf5cf6",
+    "data/official/web_entry_readings/recovery_entry_10.txt": "9866b5d34c389d99ada1102eb7bc5951202eab7ca7b95ffb69da02a3db694ee0",
+    "data/official/web_entry_readings/recovery_notice_3.txt": "eaa820b32282dcb3698833339a8738b420d4e21697763762f0f2742d17b7420a",
+    "data/official/extended/1140/qualifying_1.pdf": "981a0f441bf4610b231948acfa41d4a4b40d8136480ce665b29759a3b411b77a",
+    "data/official/extended/1140/index.html": "24daedf313e5ea73526b8967d625bebd12e1a99fba8f6da2387e6a7f01ef4883",
+    "data/official/extended/1151/qualifying_1.pdf": "4d1b19b96b303b757de532d8aafac41cfde23ee9256785251e1aa08e3039ed38",
+    "data/official/extended/1151/index.html": "c612832b121271fed1c09fafea6d9b44d02a8e17d2a648daeb9261ebb412371d",
+    "data/official/web_entry_readings/recovery_day_1151.txt": "f6c7b5c7f85f4df83ec07deab75e7bafd3a81cf3f0f7821bd2a416a4f1344a7c",
+    "data/official/web_entry_readings/recovery_notice_4.txt": "058ffe7c1ca04cdeaac32cc09f95d67351b56d3b3c153c2b4d81146af2b8233f",
+    "data/official/extended/1164/qualifying_1.pdf": "22d5a1e693f2e1af5460230bffde6d79a4cf2eed565f720fe683612a7c938740",
+    "data/official/extended/1164/index.html": "b40d1b8cc68ef263146151cb603515f8c28838a9c904b954f08065467ef1b0fe",
+    "data/derived/2019_2025_input_audit_v2_inputs.csv": "e1f18da19ff92a2239838877759b0f4978b1d8d679c0e2d073f70c1384e2ff38",
+    "results/2019_2025_input_audit_v2_decisions.csv": "2cc51f65f1fadf5c88603c7480c0286a51bd241005581ac987e56bae4488e206",
+    "data/recovery_v2/publication_documents.csv": "f620b1406ff9d8cc775b5ec21c86bee4d679f6860b7c2c44007f75759a64cfd8",
+    "data/recovery_v2/entry_rosters.csv": "6a132d123b8570d4812963c1a1e3a15fbe0173750a59a335e5e5c31ee0b54247",
+    "data/recovery_v2/input_corrections.csv": "9fd55e21224f31dcf05bec9cbc6be2a172c40d0001cba2678be847f7528dd047",
+    "data/recovery_v2/supplemental_absence_rows.csv": "01cbc3ac32d987885895bd0624255042f6e12f7f6e11685801cce28bec9ca228",
+    "data/cutoff_policy.json": "3a1a7404ee22084bb2439a29682a19680601461cfa8027ac95d2b00ff7202a7b",
+    "data/event_quality_reviews.json": "7483c8f7d04f8c6cad6a92175cbe9c95c769fdcc47bccbea7f3001ac49ca64fc",
+    "data/automated_event_quality_reviews.json": "6d489c983a793e5d8ff56c70cde0426c21421337ad60a07ee54ee112bc58a7bc",
+    "data/selected_qualifying_versions.json": "f470b4f0ad0e9023b2248df5c7bad152c83282aeea8d2d790fa675c139afbebd",
+    "data/official/participant_updates.json": "28448069abea02859c75b67abd79d380c94edacc6ece02f0a0d9480d727dfb48",
+    "data/official_source_checks.json": "83f5fdc682d097b7b3d7d5874284bd903c0879618f8bf82a6c7c77c22d492973",
+    "data/derived/qualifying_universe.csv": "e34707d0ac54ced5cf284ad264e289f7246411f1330d1ffb625cb828385b74cc",
+    "results/reviewed_entry_list_comparison.csv": "5c9c416c466fc9e40b008269d578a3af5ae6e764e3d6b12201e95fe5235ccfa7",
+    "results/publication_cutoff_documents.csv": "e8dba9b34a9e5fb659bb0a8a91130bded97e44e359d7021c10165bc15e4b1738",
+    "results/reviewed_version_rows.csv": "0d5310d3c16133c650d4e30087f57e3e79b6b8c28221c30ae03b447489e40186",
+    "results/batch_verification_summary.json": "4070117891e0b92f1a12bd0d26c772857d9132b4c4ec1d427f15030250dbb767",
+    "data/derived/2019_2025_input_audit_v1_inputs.csv": "8edfe7f820a920a595f327c99357b9fdd02dded80896960c383b79ada84f4e9e",
+    "results/2019_2025_input_audit_v1_decisions.csv": "316b54e5df49d08edab48a3a547d697e5c08cd4595b1bd11b83a44754b22cc6a",
+    "data/official/extended/1011/qualifying_1.pdf": "7df101e871c6a5b76bc146d44a4e4f78b5817c65b854001585a5a2cd3e312ca9",
+    "data/official/extended/1013/qualifying_2.pdf": "b7aa62e10e2e084adc8ac3120b65a5b70abca37ac3628fd1303abb04357d4d04",
+    "data/official/extended/1015/qualifying_1.pdf": "3634cbcae44e78c32b465c4baf0facd915f5df507de714720a0481d226aaae4b",
+    "data/official/extended/1017/qualifying_1.pdf": "3a8a5d37b5adb792121ede26f9c5cfde4521671366ce3ea87873e78778e3ff53",
+    "data/official/extended/1031/qualifying_1.pdf": "974b69befaa5184235f5ca3aa9c61a75551e4a1f3e9a8959d48f2698541f11af",
+    "data/official/extended/1033/qualifying_1.pdf": "5850791699af3b7f2cec331f2287f94c2d71a8d7b56c2926d6b31d1d99ab479d",
+    "data/official/extended/1036/qualifying_1.pdf": "750591095a6ad17ede6a05c00bd92f6144a4ae6034d3ad97aefeacc4d10d9dc9",
+    "data/official/extended/1037/qualifying_1.pdf": "44f8c6e4853d7348814cc4bf0d6e99275835e3f261f75d922be78d99d4560ba9",
+    "data/official/extended/1038/qualifying_1.pdf": "5546cc9d4506449187f2ecc7a74a8c934c0fc551d8a7e05852be450dc1a5472c",
+    "data/official/extended/1041/qualifying_1.pdf": "7a2c27c73bf8d9fc870d69bd1f40aa1ac651806870d8c1dc557a66a834f8df04",
+    "data/official/extended/1043/qualifying_1.pdf": "66ec856c36cfc2c3ca167ecbbb6ea25c0482c527e5aeec2a190f1a6bfebe9c6d",
+    "data/official/extended/1044/qualifying_1.pdf": "e163673bf29378977fdd87fbf1ae4f5855d912fe1895c3819e0a47f605c60fa9",
+    "data/official/extended/1045/qualifying_1.pdf": "9bd0bf2c4755b402c5d65d7e643849fafb6244a7e4d1363035a3b85dffdb1877",
+    "data/official/extended/1054/qualifying_1.pdf": "b6dfd33abf8df2b3b4e6e0060f974b8038d6fda7c7e5edc106c02475e7b7b0a7",
+    "data/official/extended/1055/qualifying_1.pdf": "c0d439d5d1b058dc6cfd56569d633a020daa292d1295cba1b0f4b70c3bea9e5c",
+    "data/official/extended/1057/qualifying_1.pdf": "e31bfdc4bb92bc93d204c5419dfdef2e4eb0b2c71d3df9acc45564dd160ab69e",
+    "data/official/extended/1058/qualifying_1.pdf": "087ab5b6f229f6965afb7114ba53f40ab33206d403baae2948ca3796e2e93e27",
+    "data/official/extended/1060/qualifying_1.pdf": "4ae7d321ba06b513b610b77a319aeae3c79b814e28406cdaecc8cfcca5d1b646",
+    "data/official/extended/1063/qualifying_1.pdf": "bdee5697569f73425d72bf59015ba856de3795ac3e2057115646bea6b8a9fc1b",
+    "data/official/extended/1064/qualifying_1.pdf": "3accf74809b63f58de9a7a47ce0bc65de219eb6016dcb5fc8869ec33a2a5e7d0",
+    "data/official/extended/1065/qualifying_1.pdf": "d443a7f5c8f9219ad0bf27f2d9ba5c3f58e58c5637fba5b0577083056257aa60",
+    "data/official/extended/1066/qualifying_1.pdf": "e5b4bd29950fa880131ed297acc5a52d3864a580ac716e064e18c6925effcc5d",
+    "data/official/extended/1069/qualifying_1.pdf": "29595895f5cf55b0d4a3a5cf04e366c5c5fab0cd867913072ad527a5c4e48d83",
+    "data/official/validation/1074/qualifying_1.pdf": "d2ec3059c359caa199aabd7b23563e371291dbfa37eed17868cd9ef67e7f6025",
+    "data/official/validation/1076/qualifying_1.pdf": "a12de02923bf6f244d9bdc8ae9fc0f051964cd4b87b7e011c1834f3ecfd508b5",
+    "data/official/validation/1079/qualifying_1.pdf": "2a89942fe2e896fcb9446c48bf6284b2dcdc0f2c1179a18e3875d21e209e94be",
+    "data/official/validation/1080/qualifying_1.pdf": "42f2be680ad57d132b7dee5f7fde7f73c80e601d31c4ded1ebd22bda6f95ac96",
+    "data/official/validation/1081/qualifying_1.pdf": "791805f3657ee014f75c71902754754cd787ec119fd8ca4abe98604dda3c01e3",
+    "data/official/validation/1082/qualifying_1.pdf": "77efe448e6a4b9385e25c360670ee4efcb9e31d937a6adc92275d047f24a2024",
+    "data/official/validation/1083/qualifying_1.pdf": "efc3d855c679e9d5573b405451282697d2e49e81ce9b1e373dee480cdffc53d7",
+    "data/official/validation/1084/qualifying_1.pdf": "9523b3f2f470d361197c8f65f87fa57c4f788493d2eea879f0dffcb8a077de6a",
+    "data/official/validation/1085/qualifying_1.pdf": "f1bdc8c0d2ed08587836db92451da4582d79d5bcc8efb9ffdd337cbd9e6139e2",
+    "data/official/validation/1086/qualifying_1.pdf": "b6a2928dfbea94cd5e54bb7ffee6911dbce09845fe49f0009f7904ff6a4a2974",
+    "data/official/validation/1088/qualifying_1.pdf": "a0c93796c0190896d8fe90adb3edb437f4b60cd9573401ecffad6201423ac3ef",
+    "data/official/validation/1092/qualifying_1.pdf": "c8b2a5a721c9b8665b605a019467563f2041b170f58af8d4f04b5bb64b3bf600",
+    "data/official/validation/1098/qualifying_1.pdf": "cd42f600e2ef81875cdc2afc25f06952be3c0defef509d27b00653add498d4b1",
+    "data/official/validation/1100/qualifying_1.pdf": "565fa36bd434dc3393b47e3842768d2e21dc4002e2da64d06e9418bc24423366",
+    "data/official/validation/1101/qualifying_1.pdf": "49905a37801b55298e8000accdf5c13bafe1da70d5b990a2b38436bda0723c50",
+    "data/official/validation/1102/qualifying_1.pdf": "a83c27d559725feca485574cfce9f792d81f6b95608d25fd42f558b91bb58faa",
+    "data/official/validation/1104/qualifying_1.pdf": "64f53a5a2399186d979f91333398f59dd2b5611043aabcc0647b4b9b73dc95c8",
+    "data/official/validation/1105/qualifying_1.pdf": "627aca830ca4d9a5e5bd219c88ffd5b94026d0fb46ca775e970171b7cf2e9434",
+    "data/official/validation/1106/qualifying_1.pdf": "12c5966b787ea0f3ed6bd28df6fc81eca9b8ab638f599246348922e0cb7b0b75",
+    "data/official/validation/1107/qualifying_1.pdf": "49fb20b8e875e364d96440952c20131d7baedb272e466ed8bff0ad1a58fe3b8c",
+    "data/official/validation/1108/qualifying_1.pdf": "90badd45f7cd3637e29c1d16d01c63e1714114659fe3b752b6f9fc56ab898c6a",
+    "data/official/validation/1109/qualifying_1.pdf": "3a2f87028ff3691ba4f337c4049d0894dbdfd9d1b5f45bb5b515941ec66fce9a",
+    "data/official/validation/1111/qualifying_1.pdf": "3d31ad2324acc8c6833179abc0c64f69336366110483713c0df4fca400ff5256",
+    "data/official/validation/1112/qualifying_1.pdf": "50f234acd5b01bec1ac1286c99885d3a60a9df70076d1ff984643fdea85808cd",
+    "data/official/validation/1114/qualifying_1.pdf": "c270b75a70095d7380532a035108abfc09d5d37aa914fc772aedee5c1e9a038d",
+    "data/official/validation/1116/qualifying_1.pdf": "0b0dacc9e7845585e52085f2105f111abd97e30cb01d26217287904fa62f36fa",
+    "data/official/extended/1121/qualifying_1.pdf": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1",
+    "data/official/extended/1122/qualifying_1.pdf": "88562e4f2e2b0a992bed024fa52c60b1ae6f22177e819458b6e72e5b774e1add",
+    "data/official/extended/1123/qualifying_1.pdf": "7b3c4851529864ea527a2748c51f5ec9e07684d1ddfcd8efcc2f8d34563f5905",
+    "data/official/extended/1124/qualifying_1.pdf": "87bb9689eea894f7da9fa4207e6e5dd19179b8d9acc560c01455889bfa95c06f",
+    "data/official/extended/1129/qualifying_1.pdf": "7c58a985bf520f772ff7d82658563bcffc8c1bfb2c9f9194901716a28c311d94",
+    "data/official/extended/1130/qualifying_1.pdf": "4d6b6163cac368cc46504be9a69b9d0a602e5c85f0ddddc12f08623e2cc97405",
+    "data/official/extended/1131/qualifying_1.pdf": "7a8f6a9a0b40d04e37867fa989513a85be8d66acf8561d57e041fa4c72d8eda6",
+    "data/official/extended/1133/qualifying_1.pdf": "de102a903d84fd60799b7831b866721fb6d777e1edf3b4a44aca3bb86343880a",
+    "data/official/extended/1134/qualifying_1.pdf": "0baf5261eab2d6005f6e75a3846c572b8942f33fd5ba772d801af7c43177565f",
+    "data/official/extended/1146/qualifying_1.pdf": "dde606703df015babf45c7d85bbb4df6a1f7e1af0d8b17a79b2aec3ef9c720d9",
+    "data/official/extended/1147/qualifying_1.pdf": "8e1ab2a6a44d1ff760623368f80f8eb82b52d24a0f7b1bf38c8f408b977b081f",
+    "data/official/extended/1148/qualifying_1.pdf": "9c89fb199bfe14b516f4eff67fa3f72089757627edba7f8aefa2a7b5127063ce",
+    "data/official/extended/1150/qualifying_1.pdf": "c0d9bd186f6d5f3d213e0207b4b9e153a2b78b1b2ff9a8bc7acf92022f9844f5",
+    "data/official/extended/1152/qualifying_1.pdf": "16571d349bf63b3e2cacfd1f956f3d61fd300092a2734f2ebbcff3d9bf66eec3",
+    "data/official/extended/1154/qualifying_1.pdf": "ca67d86e9b42ac3495d873ddb12a5de2d1e4385eb8cff11775864fb6e62c3996",
+    "data/official/extended/1155/qualifying_1.pdf": "a2ceb2c058245df36ff8e2d4a98f05e64e2a8a7a1ab0a224916c5124a84fded0",
+    "data/official/extended/1156/qualifying_1.pdf": "50936a6db22c7fa4f59e29e44e510721ee3cc04eaab7c667b60b06ac9722601a",
+    "data/official/extended/1158/qualifying_1.pdf": "1a56041a5d6dc4a1061e9cef15988e5f7cf8db44775bd847b39187a9125c2d30",
+    "data/official/extended/1160/qualifying_1.pdf": "1af8130db9195d3e678bb6bdca627db2bcb76b600ea853425a7a2d84e2efa231",
+    "data/official/extended/1161/qualifying_1.pdf": "9c05671601dc1d251bf96a5afc83d238068f09530d20e61a6a7ed71ce401ff8a",
+    "data/official/extended/1163/qualifying_1.pdf": "de54171549a3bec734d99aed5ce488d7b1007fa34bd6e8ecb5a53680eb1a494a",
+    "data/official/extended/1166/qualifying_1.pdf": "d8c8a1900e55eb1768c7c93d1782fd40afc20a019e5ec76cb15f216115f49125",
+    "data/official/web_entry_readings/batch_04.txt": "79496972f12f4e928674d09d5cb5e6d2802faf50a1cf736c8e2f34d135a17da1",
+    "data/official/web_entry_readings/batch_05.txt": "04dd2e38003570995b6017035334fee21d7c22237487bf5b8af79f7a9584a518",
+    "data/official/web_entry_readings/batch_09.txt": "5a691f678a022bdc59643d2082219ed90cb196ac49192726c7b6b55b496757b7",
+    "data/official/web_entry_readings/batch_14.txt": "a048c459e726ac79b397855c96009c140954efd0558600ca2cc550b1ae89ed77",
+    "data/official/web_entry_readings/batch_15.txt": "36500923e9badddbcfa5620186f721f58984602082bba7726909d96a0d0fec74",
+    "data/official/web_entry_readings/batch_16.txt": "93d73baabbe3d5968ec5cc9b01d9a851ef6698093117b8ad0056c0bd72a34630",
+    "data/official/web_entry_readings/batch_21.txt": "882dd3fb6ca58d6cd59efbd04e5f01d3474af41f3485f95ba08e3dccbcda21c0",
+    "data/official/web_entry_readings/batch_22.txt": "4263410340c88409e5613a8b0603defccf28bc47ed47defd202f04ebb460850d",
+    "data/official/web_entry_readings/batch_23.txt": "d54bc87def50160065ee082bd3577be5be8953c241a47ecabb229a7921c45217",
+    "data/official/web_entry_readings/batch_24.txt": "9405f9e512581e7bccdd803c689c4593b62f4d8292c0fef72b36b7f0b80414e4",
+    "data/official/web_entry_readings/batch_25.txt": "01aaad632b704c7c0fa71038ae9673f6faa175e3aa9605be69e922a28456e9d4",
+    "data/official/entry_lists/1074/fd67ee219e53044e.pdf": "963ea90cc218b1b10131fb4cbb7efda7265706cda61392017e7730452f0d1702",
+    "data/official/entry_lists/1076/b71164c9cec7a763.pdf": "f944834f24320e5db3f59e5253e1760896bcfa089feb388127b6ca39cdb4f5f2",
+    "data/official/entry_lists/1079/c9adb90dfde78795.pdf": "57032c4bbc5b6dd43d57ed536d1497a804639e460624e848b5fec90c387471ad",
+    "data/official/entry_lists/1080/e01ade855191c345.pdf": "a92d38779c3ed21f186cec42d8c47e18878385e4222e89ce378518df0e33212b",
+    "data/official/entry_lists/1081/69b3c7157fb4ee85.pdf": "a2bd5dd18b6959ff4eeb6c7d8038fb5ed7fd5b41202f46fc0e2ed76f5a9a1b44",
+    "data/official/entry_lists/1082/82284d44f1e180c3.pdf": "0be3d154c81c1604992aa0bc87f3ec576d16d6a0f228148faecd0dc1d0a0cecf",
+    "data/official/entry_lists/1083/993fea723f7adb9b.pdf": "b0f7fef9fe487306b8ddea1ac1a021a79d8be0c3a4bc3e4067ff805f422d5ffc",
+    "data/official/entry_lists/1084/23b2de4f8e6234f9.pdf": "393d473b387e6c49eeeed1c81ab9660d85e7e1bfbffcc0f4b5a4ea082d283033",
+    "data/official/entry_lists/1085/8dbe98a9d7e2cc50.pdf": "d2230e54b135bb98bc81207e4ec693b30d1eb2635c7ccfffc09b3ef1228b935d",
+    "data/official/entry_lists/1086/f87da9ad6e2d3617.pdf": "e9843c2564aaa23fb7e1ac309823c86025b0472a8ca306b63d12b303bcc3562c",
+    "data/official/entry_lists/1088/77a1d0d1b84f0fc8.pdf": "0b5cbacd935d42c51431960a6a43b580ed685c3862dd1db2ebe6fda8ec6d5d1d",
+    "data/official/entry_lists/1092/ff27c41121817ee5.pdf": "4728e1e5d76ccd0ae17b1168f12db40c4c4a6ae859023719d71c624ca9cca713",
+    "data/official/entry_lists/1098/8601d80b82ae13ae.pdf": "cb9314ad7a79f503cfd984e6b78feab59c6184f96e312d0977518e5626ee1438",
+    "data/official/entry_lists/1100/3324d7922629fb9e.pdf": "0a3020afc4b66028bd7e71fccaf1eca179f89ec467816cc19e1649223372cd97",
+    "data/official/entry_lists/1101/439a4e69555ee99e.pdf": "9cc63b94eef1a059a399a0197e969b61ff4163dbedbbde07199dcc77b296a07c",
+    "data/official/entry_lists/1102/f35738f3355de46a.pdf": "7c500d23fac6020d6974b829c04ef950df3281e282a30fda875c1438fbd4cd89",
+    "data/official/entry_lists/1104/5a8362dc88fc17a1.pdf": "804db667d7239bec63945f1a30ab6a5202fbe2c895a3df42e6f561aa86320577",
+    "data/official/entry_lists/1105/a1f9e5de830300f6.pdf": "f203c54eb7d5beaa6864d265b7285da3ee43b77cf981a7cd8503ce9f18caaa3c",
+    "data/official/entry_lists/1106/13e4a35309145cbb.pdf": "f9ccaea13c346fa422f83b2e6e6cc3089ecf3918b039b6192066a63bd2174d56",
+    "data/official/entry_lists/1107/3106ab53e34b4db6.pdf": "94a2b56c5413bbae1754f5d51c30d7fcd80a3f24ce1df0de325f511789aedfaa",
+    "data/official/entry_lists/1108/43cb43d8e3cdc085.pdf": "c9e818bf590931de259c5e9344508addbab95bd5a8aa49c4bf6e9faad671fcc3",
+    "data/official/entry_lists/1109/35470510730b1273.pdf": "f83557a293c42565fa74c8774024fed37c55383a800a4bec1b008a3281738a57",
+    "data/official/entry_lists/1111/ac8b9b313747d7f1.pdf": "f1310adf40a3a6ffbf123c1200d7dd9c6992070694b8f0f75023a8428c489b64",
+    "data/official/entry_lists/1112/fab3bbda121bdf10.pdf": "7dc6e90d128ebb117d91f9ca106a65d9714d390727c420d2f7f384be3088ef45",
+    "data/official/entry_lists/1114/4c9ed12d8a327383.pdf": "fafa66d3fe4f2b41d3d4aa484eef2452a88534bcc3dff4103e03f467cda0e3fa",
+    "data/official/entry_lists/1116/66873258fed24142.pdf": "3f7db9e9f523a921f30ff4f6897cf5cb59e990fe786a9bd681ae87fcb0009769",
+    "data/official/entry_lists/1011/c0a94c5e74161ff4.pdf": "70aa4e9f5175b0ee2226eb6003839d2a076a98399fefbceac23239f26d423757",
+    "data/official/entry_lists/1013/7bdc89cf48ad83df.pdf": "85a4953fd6f49f4de2ba568665ddd68f260083b61e573ce41454fd37b46a9b0d",
+    "data/official/entry_lists/1015/4088ed1c3578a0fa.pdf": "25b5cd053f412d1c557bad499ce41f3212563879dc499ca80ebd9fe5d6fc001f",
+    "data/official/entry_lists/1017/a2731ecc337a1f70.pdf": "0ca4a512d7b8adc6e9a846b9caf45c9cf815c1dd2e771fb9ab91c9a861d1f268",
+    "data/official/entry_lists/1031/1d178ba2bee59eb8.pdf": "5957995f6b76dc69d3da2c49fe3303b01a06b04494c71ae12707d1fd2a30f4e8",
+    "data/official/entry_lists/1033/bf33c00fd32799da.pdf": "9e5a2ba8598560e18820f422c50176da0db117475711cf966a28948b90aa4050",
+    "data/official/entry_lists/1036/45171fd06bddc503.pdf": "6cb425aa29caf288589c2b8657376bde7e2aefd27d85539b8e37327cdebbb33d",
+    "data/official/entry_lists/1037/09a5b595360cc4c0.pdf": "9fdb27bb8d9c78706b1abee5bc0beb97547d3525eddc8a77165b3f06f9287e60",
+    "data/official/entry_lists/1038/f6e0e1b014b23e30.pdf": "cad5c987ed28febe7d2d6f23ad8e0d6e55234005791b7f02b82d0689859e26b4",
+    "data/official/entry_lists/1041/98180cf09c79a38a.pdf": "059eb40239100cd9e4bb382bb2f217329a0451d7fc61cf14a5280402519ef58e",
+    "data/official/entry_lists/1043/8eb430c139bc9687.pdf": "17fc60a491d5915c5f6b198319e102c8e53615971dc69278181500fe6294e1df",
+    "data/official/entry_lists/1044/ad63c349819ed8ff.pdf": "7131de2a93f36d2d30a0867797fb6133b189374ef3d0b193bd54538a79d9d594",
+    "data/official/entry_lists/1045/9c1b6e8f731cb74e.pdf": "88c613a79b75b200bb6ceb109504de7a0c655cbb2857013f07ab9f6cb8f6484c",
+    "data/official/entry_lists/1054/a0cdb61d38acae7c.pdf": "1c5904050a96a645b663d7a8edd4dd596f897db03aa36d27772baf65a1cbc637",
+    "data/official/entry_lists/1055/69f45be626486bbf.pdf": "05fd69a7f6eed8b8e66e030d9ff1752c54cc4464a46bd4c765ad33af3a7140d2",
+    "data/official/entry_lists/1057/5766fd745d021bf3.pdf": "feb98ada49e5387dc04b8deabbcfec32b0c24a50c381c78dc7dd770d6437e269",
+    "data/official/entry_lists/1058/5cd5b80fb818ad04.pdf": "fff131868b5b4a8108c115200c4957cfd860afafc72837a421267018056530f8",
+    "data/official/entry_lists/1060/0168535e7703482a.pdf": "8152a5c11aa4c9b2e7b5eace721b0165d75ea4c118902f8060cd26b179f93625",
+    "data/official/entry_lists/1063/4ac519576637800d.pdf": "0f749521c5136220f37249e588835b7e3d8a253055adfd24f9b5ffdd5dd2e13b",
+    "data/official/entry_lists/1064/dfc6c81e178f33ac.pdf": "126d185e488be60166b4b5d3fae21d953746577adf0e9d3e9e8163f3d1df4cc2",
+    "data/official/entry_lists/1065/ffc4cd7c02f0c903.pdf": "fbff38b9a4e7131a5455452025a66850978386ab61c5e226bd3d6c5966590f6e",
+    "data/official/entry_lists/1066/9db255de5a0e8081.pdf": "9d96b2f5916e89e6f8dd5b8078beaeb872edef55d6ebc01aa15afecfcab1ed74"
+  }
+}

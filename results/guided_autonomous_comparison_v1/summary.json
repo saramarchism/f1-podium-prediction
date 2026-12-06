@@ -1,0 +1,142 @@
+{
+  "analysis": "post-hoc comparison of preserved, differently developed workflows",
+  "same_original_csv_files": 7,
+  "unchanged_task_prompt": true,
+  "autonomous_inventory_entries_verified": 47,
+  "autonomous_coverage_gp": {
+    "train": 41,
+    "validation": 5,
+    "test": 10
+  },
+  "autonomous_history_snapshots": 48,
+  "guided_full_test": {
+    "races": 48,
+    "driver_rows": 958,
+    "hits": 101,
+    "mean_hits": 2.1041666666666665,
+    "complete_gp": 15,
+    "complete_share": 0.3125,
+    "brier": 0.06598104027698402,
+    "log_loss": 0.22007584781009518
+  },
+  "autonomous_full_test": {
+    "races": 10,
+    "driver_rows": 200,
+    "hits": 16,
+    "mean_hits": 1.6,
+    "complete_gp": 1,
+    "complete_share": 0.1,
+    "brier": 0.07614374634261875,
+    "log_loss": 0.2591662782888006
+  },
+  "common_races": 10,
+  "common_driver_rows": 199,
+  "roster_differences": {
+    "autonomous_only": [
+      [
+        1153,
+        840
+      ]
+    ],
+    "guided_only_on_common_races": []
+  },
+  "common_races_own_populations": {
+    "guided": {
+      "races": 10,
+      "driver_rows": 199,
+      "hits": 18,
+      "mean_hits": 1.8,
+      "complete_gp": 2,
+      "complete_share": 0.2,
+      "brier": 0.07632039877300945,
+      "log_loss": 0.26234578997591185
+    },
+    "guided_reference": {
+      "races": 10,
+      "driver_rows": 199,
+      "hits": 19,
+      "mean_hits": 1.9,
+      "complete_gp": 2,
+      "complete_share": 0.2,
+      "brier": 0.07768372308146437,
+      "log_loss": 0.30035089870311504
+    },
+    "autonomous": {
+      "races": 10,
+      "driver_rows": 200,
+      "hits": 16,
+      "mean_hits": 1.6,
+      "complete_gp": 1,
+      "complete_share": 0.1,
+      "brier": 0.07614374634261875,
+      "log_loss": 0.2591662782888006
+    },
+    "autonomous_top3_reference": {
+      "races": 10,
+      "driver_rows": 200,
+      "hits": 19,
+      "mean_hits": 1.9,
+      "complete_gp": 2,
+      "complete_share": 0.2
+    }
+  },
+  "common_driver_population": {
+    "guided": {
+      "races": 10,
+      "driver_rows": 199,
+      "hits": 18,
+      "mean_hits": 1.8,
+      "complete_gp": 2,
+      "complete_share": 0.2,
+      "brier": 0.07632039877300945,
+      "log_loss": 0.26234578997591185
+    },
+    "guided_reference": {
+      "races": 10,
+      "driver_rows": 199,
+      "hits": 19,
+      "mean_hits": 1.9,
+      "complete_gp": 2,
+      "complete_share": 0.2,
+      "brier": 0.07768372308146437,
+      "log_loss": 0.30035089870311504
+    },
+    "autonomous": {
+      "races": 10,
+      "driver_rows": 199,
+      "hits": 16,
+      "mean_hits": 1.6,
+      "complete_gp": 1,
+      "complete_share": 0.1,
+      "brier": 0.076517109594002,
+      "log_loss": 0.2602480350432579
+    },
+    "autonomous_top3_reference": {
+      "races": 10,
+      "driver_rows": 199,
+      "hits": 19,
+      "mean_hits": 1.9,
+      "complete_gp": 2,
+      "complete_share": 0.2
+    }
+  },
+  "shared_labels_and_qualifying_ranks_match": true,
+  "cutoff_differences": {
+    "1141": {
+      "guided": "2024-11-03T10:31:20-03:00",
+      "autonomous": "2024-11-03T10:31:00-03:00"
+    }
+  },
+  "autonomous_probability_max_reconstruction_error": 5.551115123125783e-17,
+  "guided_vs_autonomous_gp": {
+    "improved": 2,
+    "worsened": 0,
+    "unchanged": 8
+  },
+  "new_training": false,
+  "new_test_selection": false,
+  "new_source_collection": false,
+  "controlled_causal_experiment": false,
+  "clean_environment_installation_performed": false,
+  "independent_chat_transcript_available": false
+}

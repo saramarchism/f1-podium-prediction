@@ -1,0 +1,25 @@
+{
+  "finding": "D01",
+  "status": "fixed_in_submission_numeric_v5",
+  "date": "2026-12-04",
+  "original_independent_audit_preserved": true,
+  "tests_passed": 39,
+  "successful_mocked_refresh": true,
+  "historical_http_replay_after_refresh": true,
+  "audit_http_access_after_refresh": true,
+  "fresh_interpreter_replay_after_refresh": true,
+  "snapshot_corruption_rejected": true,
+  "immutable_corruption_rejected_before_model_load": true,
+  "all_958_probabilities_and_selections_match": true,
+  "all_44070_feature_values_match": true,
+  "all_1498_original_hashes_unchanged": true,
+  "original_model_and_test_artifacts_changed": false,
+  "model_refitted": false,
+  "public_api_called": false,
+  "new_prospective_forecast_issued": false,
+  "limitations": [
+    "Synthetic API refresh, not a live Jolpica availability test",
+    "Existing isolated dependency environment reused; no new install or cross-platform claim",
+    "R01 provenance caveat and R02 experimental roster limitation remain disclosed"
+  ]
+}

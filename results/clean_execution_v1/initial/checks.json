@@ -1,0 +1,272 @@
+[
+  {
+    "name": "environment",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-c",
+      "import sys,site,json; import numpy,pandas,sklearn,joblib,pypdf; print(json.dumps(dict(prefix=sys.prefix,base_prefix=sys.base_prefix,user_site_enabled=site.ENABLE_USER_SITE,python=sys.version,package_locations={m.__name__:m.__file__ for m in [numpy,pandas,sklearn,joblib,pypdf]})))"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:42:48.416128+00:00",
+    "elapsed_seconds": 23.027036,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "pip_check",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-I",
+      "-m",
+      "pip",
+      "--isolated",
+      "check"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:11.443309+00:00",
+    "elapsed_seconds": 0.124419,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "verify_46",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/46_close_2019_2025_selection.py"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:11.567859+00:00",
+    "elapsed_seconds": 0.070888,
+    "return_code": 1,
+    "expected_return_code": 0,
+    "passed": false
+  },
+  {
+    "name": "verify_65",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/65_freeze_verified_history.py"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:11.638881+00:00",
+    "elapsed_seconds": 0.146941,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "verify_66",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/66_build_verified_momentum.py"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:11.785952+00:00",
+    "elapsed_seconds": 0.031119,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "verify_69",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/69_bounded_model_search.py"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:11.817184+00:00",
+    "elapsed_seconds": 7.84476,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "verify_70",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/70_evaluate_final_test.py"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:19.662112+00:00",
+    "elapsed_seconds": 0.756768,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "verify_77",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/77_freeze_english_agent.py"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:20.419038+00:00",
+    "elapsed_seconds": 0.723988,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "verify_79",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/79_freeze_sections_release.py"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:21.143194+00:00",
+    "elapsed_seconds": 0.749385,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "cli_list",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/75_run_prediction_agent.py",
+      "--list",
+      "--json"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:21.892745+00:00",
+    "elapsed_seconds": 1.010441,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "cli_replay",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/75_run_prediction_agent.py",
+      "--race-id",
+      "1121",
+      "--json"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:22.903334+00:00",
+    "elapsed_seconds": 1.11603,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "cli_reject_training",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/75_run_prediction_agent.py",
+      "--race-id",
+      "1011"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:24.019514+00:00",
+    "elapsed_seconds": 0.899134,
+    "return_code": 2,
+    "expected_return_code": 2,
+    "passed": true
+  },
+  {
+    "name": "english_regressions",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_english_agent.py",
+      "-v"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:24.918814+00:00",
+    "elapsed_seconds": 12.014602,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "experimental_regressions",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_experimental_forecast.py",
+      "-v"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:36.933611+00:00",
+    "elapsed_seconds": 4.54096,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "diagnostic_regressions",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_fixed_error_description.py",
+      "-v"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:41.474734+00:00",
+    "elapsed_seconds": 0.036509,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  },
+  {
+    "name": "describe_fixed_errors",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/80_describe_fixed_test_errors.py"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:43:41.511397+00:00",
+    "elapsed_seconds": 0.033762,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  }
+]

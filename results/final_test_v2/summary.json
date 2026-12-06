@@ -1,0 +1,90 @@
+{
+  "generator": "src/70_evaluate_final_test.py",
+  "model_freeze": "data/freezes/2019_2025_final_model_v2.json",
+  "selected_configuration": {
+    "id": "logistic_C1",
+    "family": "logistic",
+    "C": 1.0
+  },
+  "model_metrics": {
+    "brier": 0.06598104027698401,
+    "log_loss": 0.22007584781009518,
+    "mean_podium_hits_out_of_3": 2.1041666666666665,
+    "exact_podium_membership_rate": 0.3125,
+    "races": 48,
+    "driver_rows": 958
+  },
+  "reference_metrics": {
+    "brier": 0.06679892785902526,
+    "log_loss": 0.23387685633290642,
+    "mean_podium_hits_out_of_3": 2.0625,
+    "exact_podium_membership_rate": 0.25,
+    "races": 48,
+    "driver_rows": 958
+  },
+  "by_year": {
+    "2024": {
+      "model": {
+        "brier": 0.07285000678906371,
+        "log_loss": 0.2331072195619899,
+        "mean_podium_hits_out_of_3": 1.9583333333333333,
+        "exact_podium_membership_rate": 0.25,
+        "races": 24,
+        "driver_rows": 479
+      },
+      "reference": {
+        "brier": 0.07228895949794724,
+        "log_loss": 0.24104250214023829,
+        "mean_podium_hits_out_of_3": 1.875,
+        "exact_podium_membership_rate": 0.16666666666666666,
+        "races": 24,
+        "driver_rows": 479
+      }
+    },
+    "2025": {
+      "model": {
+        "brier": 0.059112073764904335,
+        "log_loss": 0.20704447605820053,
+        "mean_podium_hits_out_of_3": 2.25,
+        "exact_podium_membership_rate": 0.375,
+        "races": 24,
+        "driver_rows": 479
+      },
+      "reference": {
+        "brier": 0.06130889622010325,
+        "log_loss": 0.22671121052557452,
+        "mean_podium_hits_out_of_3": 2.25,
+        "exact_podium_membership_rate": 0.3333333333333333,
+        "races": 24,
+        "driver_rows": 479
+      }
+    }
+  },
+  "counts": {
+    "hits": 101,
+    "baseline_hits": 99,
+    "exact_podium_gp": 15,
+    "baseline_exact_podium_gp": 12,
+    "missed_podium_drivers": 43,
+    "false_positives": 43,
+    "improved_gp": 7,
+    "worsened_gp": 5,
+    "unchanged_gp": 36
+  },
+  "final_fit_gp": 99,
+  "final_fit_rows": 1980,
+  "evaluated_test_years": [
+    "2024",
+    "2025"
+  ],
+  "test_performance_evaluated": true,
+  "model_fitting_in_evaluation": false,
+  "predictions_generated_before_label_join": true,
+  "test_used_for_model_selection": false,
+  "hyperparameters_fixed_before_test": true,
+  "post_test_tuning_allowed": false,
+  "sequential_prior_test_results_used_as_predictors": true,
+  "test_refitting": false,
+  "human_metric_check_completed": false,
+  "causes_of_errors_verified": false
+}

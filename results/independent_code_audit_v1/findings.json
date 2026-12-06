@@ -1,0 +1,147 @@
+{
+  "audit_date": "2026-12-02",
+  "severity_scale": {
+    "high": "A supported workflow can disable a main submission function or materially invalidate a central result.",
+    "medium": "There is a plausible effect on the scope or interpretation of results or on a secondary workflow.",
+    "low": "A local documentation, evidence precision or usability concern.",
+    "none": "A suspected problem ruled out to the extent described."
+  },
+  "findings": [
+    {
+      "id": "D01",
+      "category": "confirmed_defect",
+      "severity": "high",
+      "title": "Refreshing the optional trial cache invalidates delivery integrity",
+      "locations": [
+        {"file": "dist/sara_f1_submission_candidate/data/delivery/profile_v4.json", "start_line": 56, "end_line": 56},
+        {"file": "dist/sara_f1_submission_candidate/src/experimental_feed.py", "start_line": 64, "end_line": 72},
+        {"file": "dist/sara_f1_submission_candidate/src/delivery_agent.py", "start_line": 13, "end_line": 30},
+        {"file": "dist/sara_f1_submission_candidate/src/prediction_agent.py", "start_line": 54, "end_line": 60},
+        {"file": "dist/sara_f1_submission_candidate/src/88_serve_delivery_agent.py", "start_line": 29, "end_line": 45}
+      ],
+      "evidence": "The package pins the digest of the same Jolpica index that a successful refresh rewrites. On an extracted ZIP with a mocked successful feed response, a call through the default feed configuration updated the index. Both the existing agent's runtime guard and constructing a new agent then failed with Delivered artifact changed: data/experimental/jolpica/index.json. The unmodified extracted package verified before the probe. See runtime_checks.json.",
+      "consequence": "After an ordinary cache refresh, historical prediction and verified audit endpoints fail, a new agent cannot start, and the numerical verifier fails while the index differs. A refresh can occur from the calendar-loading GET even without submitting a forecast. The stored scientific predictions, model and feature files are unaffected.",
+      "uncertainty": "The guard failure was reproduced without a network or HTTP server. The first failing user interaction depends on cache age, endpoint and a successful feed response. A fresh untouched package still passes numerical verification.",
+      "recommended_action": "Before submission, issue a new package version with immutable seed snapshots and a separate writable runtime index and cache. Regression-test a successful mocked refresh followed by historical replay, audit access and a process restart."
+    },
+    {
+      "id": "R01",
+      "category": "potential_risk",
+      "severity": "low",
+      "title": "Britain 2021 report supports values more directly than the posting-time bound",
+      "locations": [
+        {"file": "src/64_reconcile_historical_value_availability.py", "start_line": 49, "end_line": 74},
+        {"file": "results/historical_result_local_version_checks.csv", "start_line": 151, "end_line": 151}
+      ],
+      "evidence": "The retained FIA capture is dated 18 July 2021 and includes the race ranks and statuses. The code checks the displayed date and hard-codes an upper availability bound of 19 July at 12:00 UTC. The local capture records retrieval in 2026. A separate late-July review disposition is checked before the Hungary cutoff.",
+      "consequence": "This provenance is weaker than an independently timestamped first posting. The code uses the bound as a gate, and it precedes the next prediction by more than a week. No late or changed value was demonstrated.",
+      "uncertainty": "The initial online posting time was not established from the retained sample. A source-date-based bound may be reasonable under the approved dated-report route.",
+      "recommended_action": "Keep the dated-report pathway explicit. In a future evidence revision, document how the bound was inferred or attach a contemporaneous posting record if available."
+    },
+    {
+      "id": "R02",
+      "category": "potential_risk",
+      "severity": "medium",
+      "title": "Experimental history can pass structural checks with an incomplete entrant list",
+      "locations": [
+        {"file": "dist/sara_f1_submission_candidate/src/experimental_forecast.py", "start_line": 40, "end_line": 56},
+        {"file": "dist/sara_f1_submission_candidate/src/experimental_forecast.py", "start_line": 88, "end_line": 109},
+        {"file": "dist/sara_f1_submission_candidate/src/experimental_forecast.py", "start_line": 157, "end_line": 181}
+      ],
+      "evidence": "The experimental path requires a result object for each prior scheduled round. Per-result validation permits at least 15 entries with valid contiguous ranked positions and eligible statuses. Missing unclassified entrants or a missing tail of rank positions can meet those checks because no independently known prior-race roster is compared.",
+      "consequence": "An incomplete prior API result could change experimental driver or team histories while the readiness check reports complete intervening race history. This does not apply to the frozen 2019–2025 feature table.",
+      "uncertainty": "This is a code-path risk. No live feed was fetched and no incomplete real response was shown to be accepted.",
+      "recommended_action": "Require an independently reconciled entrant roster where possible. Until then, label the readiness gate as checking coverage of rounds and structural plausibility of entrants."
+    },
+    {
+      "id": "W01",
+      "category": "documentation_issue",
+      "severity": "low",
+      "title": "Replay progress text implies source verification",
+      "locations": [
+        {"file": "dist/sara_f1_submission_candidate/web/delivery/app.js", "start_line": 44, "end_line": 52},
+        {"file": "dist/sara_f1_submission_candidate/src/delivery_agent.py", "start_line": 34, "end_line": 41}
+      ],
+      "evidence": "The in-progress message says Verifying sources. The runtime verifies numerical artifacts, and the success message and API payload explicitly disclose that native documents were not rechecked.",
+      "consequence": "The temporary wording can imply a stronger check than the one being run. The completion state and package documentation correctly disclose scope.",
+      "uncertainty": "Confirmed from shipped JavaScript; no browser timing or user comprehension test performed.",
+      "recommended_action": "Use the same numerical-artifact and feature-reconstruction language in both progress and completion states in the next package revision."
+    },
+    {
+      "id": "W02",
+      "category": "documentation_issue",
+      "severity": "low",
+      "title": "Root README mixes current candidate status with an earlier distribution milestone",
+      "locations": [
+        {"file": "README.md", "start_line": 3, "end_line": 3},
+        {"file": "README.md", "start_line": 13, "end_line": 26},
+        {"file": "README.md", "start_line": 48, "end_line": 50},
+        {"file": "dist/sara_f1_submission_candidate/README.md", "start_line": 5, "end_line": 22}
+      ],
+      "evidence": "The root README links a prepared and checked distribution candidate, then says a publishable distribution profile remains to be resolved and tested. Its setup calls for a complete delivery copy before invoking the full-archive server.",
+      "consequence": "Readers could follow the full-archive startup instructions inside the document-free ZIP or misunderstand which distribution check remains pending.",
+      "uncertainty": "Final release approval genuinely remains pending. The candidate README independently gives the correct portable entry points.",
+      "recommended_action": "Name the full-archive prerequisite explicitly in the root setup and distinguish completed numerical packaging checks from publication decisions still pending."
+    },
+    {
+      "id": "W03",
+      "category": "documentation_issue",
+      "severity": "low",
+      "title": "The numerical verifier writes a receipt on every run",
+      "locations": [
+        {"file": "dist/sara_f1_submission_candidate/README.md", "start_line": 13, "end_line": 24},
+        {"file": "dist/sara_f1_submission_candidate/src/90_verify_delivery.py", "start_line": 84, "end_line": 87}
+      ],
+      "evidence": "The README install sequence invokes script 90 without mentioning that it writes results/delivery_verification/numerical_check.json. The code uses write_text, so a pre-existing receipt at that path is replaced.",
+      "consequence": "A verification run requires a writable results directory and can replace a local receipt. The saved prediction and model artifacts are separate.",
+      "uncertainty": "The write ran only on a fresh extracted scratch copy. Replacement on a subsequent invocation follows from the file-open semantics.",
+      "recommended_action": "Document the output path and write behavior. Consider a stdout-only option or unique receipt names in a later revision."
+    },
+    {
+      "id": "A01",
+      "category": "false_alarm",
+      "severity": "none",
+      "title": "Earlier test-era results are used as available lagged features",
+      "locations": [
+        {"file": "src/momentum.py", "start_line": 78, "end_line": 107},
+        {"file": "src/70_evaluate_final_test.py", "start_line": 54, "end_line": 79}
+      ],
+      "evidence": "All supplied prior versions precede their target GP in the calendar and their recorded publication precedes the target cutoff. Independent history and feature reconstruction matched the frozen data, and final evaluation loads fixed models before joining target labels.",
+      "consequence": "Sequential use of earlier completed test GP is consistent with the forecast protocol. Chronological availability does not establish that observations across GP are statistically independent.",
+      "uncertainty": "Original publication evidence was sampled. Stored times were checked exhaustively for internal consistency.",
+      "recommended_action": "Retain the sequential forecasting disclosure and the consumed-test boundary."
+    },
+    {
+      "id": "A02",
+      "category": "false_alarm",
+      "severity": "none",
+      "title": "Two atypical candidate-roster decisions have pre-cutoff evidence",
+      "locations": [
+        {"file": "src/33_audit_2025_season.py", "start_line": 173, "end_line": 187},
+        {"file": "data/official/season_2025_recovery/stroll_withdrawal.txt", "start_line": 13, "end_line": 17},
+        {"file": "data/official/season_2025_recovery/bortoleto_absence.txt", "start_line": 11, "end_line": 18},
+        {"file": "data/derived/2019_2025_verified_inputs_v3.csv", "start_line": 2319, "end_line": 2319}
+      ],
+      "evidence": "Stroll appears P14 in the Spain native qualifying classification and the dated withdrawal announcement precedes local midnight. Bortoleto appears on the São Paulo entry list and the qualifying-day absence report, with no printed qualifying rank. Frozen records handle those two situations differently.",
+      "consequence": "These examples do not require a retrospective starting grid or a fabricated qualifying rank.",
+      "uncertainty": "Historical posting of local captured F1 articles was assessed from the displayed dates; no live archive version was retrieved.",
+      "recommended_action": "Keep roster removal and supplemental missing-rank evidence linked to their provenance."
+    },
+    {
+      "id": "A03",
+      "category": "false_alarm",
+      "severity": "none",
+      "title": "Omitted original evidence and old pending fields are compatible with the stated delivery scope",
+      "locations": [
+        {"file": "dist/sara_f1_submission_candidate/docs/delivery_verification_scope.md", "start_line": 11, "end_line": 32},
+        {"file": "dist/sara_f1_submission_candidate/research_code/README.md", "start_line": 1, "end_line": 5},
+        {"file": "results/final_test_v2/summary.json", "start_line": 88, "end_line": 88},
+        {"file": "docs/manual_checks_sara.md", "start_line": 25, "end_line": 31}
+      ],
+      "evidence": "Fresh ZIP verification passed on the delivered numeric files. The documentation identifies original research scripts as inspection copies and original manifests as lineage. The frozen final-test summary's pending flag is creation-time state and the later manual-check documentation describes the supplied worksheets.",
+      "consequence": "Missing native archive files do not break a fresh run of the intended numerical verifier. The package cannot independently rerun the original native-document audit.",
+      "uncertainty": "Sara's workbook contents were outside this audit's independent checks. No independent validation of third-party publishing rights was performed.",
+      "recommended_action": "Preserve the original manifests and link prominently to current scope and subsequent checks."
+    }
+  ]
+}

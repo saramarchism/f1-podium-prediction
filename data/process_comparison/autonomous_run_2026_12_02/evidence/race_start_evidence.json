@@ -1,0 +1,33 @@
+{
+  "1026": {
+    "date": "2019-10-13",
+    "lower_bound": "14:13:31",
+    "method": "Carlos Sainz completed lap one at 14:15:12 local. His official first-lap duration was 1:39.200. Subtraction gives about 14:13:32.8. The lower bound allows for whole-second display.",
+    "sources": [
+      "https://www.fia.com/file/101733/download#page=6",
+      "https://www.fia.com/sites/default/files/2019_17_jpn_f1_r0_timing_racehistorychart_v01.pdf#page=1"
+    ],
+    "access_utc": "2026-12-02T11:25:40.445Z"
+  },
+  "1141": {
+    "date": "2024-11-03",
+    "lower_bound": "12:49:48",
+    "method": "The FIA lap analysis records a first-lap crossing at 12:51:40 local. The longest first lap for any driver who completed it was 1:49.387. The conservative lower bound subtracts that maximum and allows for whole-second display. This demonstrates that qualifying publication preceded the actual start after the aborted procedure.",
+    "sources": [
+      "https://www.fia.com/sites/default/files/2024_21_bra_f1_r0_timing_racelapanalysis_v01.pdf#page=6",
+      "https://api.fia.com/sites/default/files/2024_21_bra_f1_r0_timing_racehistorychart_v01.pdf#page=1",
+      "https://www.formula1.com/en/latest/article/verstappen-wins-chaotic-sao-paulo-grand-prix-after-stunning-recovery-from.1DIc8pzRmGbC3jHJmvtBi1"
+    ],
+    "access_utc": "2026-12-02T11:25:40.445Z"
+  },
+  "1052": {
+    "date": "2021-03-28",
+    "lower_bound": "18:06:42",
+    "method": "FIA lap analysis shows a first-lap crossing at 18:09:12 local. Subtract the maximum recorded first lap for any finisher, 2:27.951, and allow for whole-second display.",
+    "sources": [
+      "https://www.fia.com/sites/default/files/2021_01_brn_f1_r0_timing_racelapanalysis_v01.pdf#page=4",
+      "https://www.fia.com/sites/default/files/2021_01_brn_f1_r0_timing_racehistorychart_v01.pdf#page=1"
+    ],
+    "access_utc": "2026-12-02T11:28:21+00:00"
+  }
+}

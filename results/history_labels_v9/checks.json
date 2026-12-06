@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "changed_ui_files": [
+    "web/delivery/trial.js",
+    "web/v3/lab.js",
+    "web/delivery/app.js",
+    "web/en/app.js"
+  ],
+  "unchanged_baseline_files": 316,
+  "model_and_results_unchanged": true,
+  "original_forecast_unchanged": true,
+  "base_zip_sha256": "bca92dcfe47989d82af06e444078883aa50df31feac719a35a7394e88188f590"
+}

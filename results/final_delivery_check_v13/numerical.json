@@ -1,0 +1,39 @@
+{
+  "profile": "submission_numeric_v5",
+  "numerical_integrity": "passed",
+  "native_documents_rechecked": false,
+  "input_rows": 2938,
+  "feature_values_checked": 44070,
+  "history_gp": 151,
+  "history_rows": 3018,
+  "model": {
+    "races": 48,
+    "driver_rows": 958,
+    "hits": 101,
+    "complete_gp": 15,
+    "mean_hits": 2.1041666666666665,
+    "complete_share": 0.3125,
+    "brier": 0.06598104027698402,
+    "log_loss": 0.22007584781009518
+  },
+  "reference": {
+    "races": 48,
+    "driver_rows": 958,
+    "hits": 99,
+    "complete_gp": 12,
+    "mean_hits": 2.0625,
+    "complete_share": 0.25,
+    "brier": 0.06679892785902525,
+    "log_loss": 0.23387685633290645
+  },
+  "autonomous": {
+    "common_gp": 10,
+    "guided_hits": 18,
+    "autonomous_hits": 16,
+    "matched_candidate_pools": false,
+    "note": "Spain2025 Stroll roster difference is retained and documented."
+  },
+  "model_fitting_performed": false,
+  "test_used_for_selection": false,
+  "prediction_inference_performed": false
+}

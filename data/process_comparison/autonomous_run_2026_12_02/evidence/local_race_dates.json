@@ -1,0 +1,14 @@
+{
+  "1119": {
+    "local_date": "2023-11-18",
+    "source": "https://www.formula1.com/en/latest/article/formula-1-heineken-silver-las-vegas-grand-prix-2023-timetable.3hFr7uv6vXhKq4xhn4GKyF",
+    "access_date_utc": "2026-12-02",
+    "observation": "The closing race session was on local Saturday night. The supplied date is Sunday UTC."
+  },
+  "1166": {
+    "local_date": "2025-11-22",
+    "source": "https://www.formula1.com/en/racing/2025/las-vegas",
+    "access_date_utc": "2026-12-02",
+    "observation": "The published event schedule lists the race on November 23 UTC at 04:00, which was November 22 at 20:00 local."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "review_date": "2026-12-02",
+  "original_autonomous_files_unchanged": 48,
+  "guided_frozen_files_verified": 1498,
+  "local_report_links_valid": true,
+  "network_requests": false,
+  "scientific_models_refitted": false,
+  "sha256": {
+    "docs/guided_autonomous_comparison.md": "07bb9dbafe6a2fe9267851abfc20742bd3726e66f8382f9c34e2652f56562ae5",
+    "src/81_compare_guided_autonomous.py": "4d4935a1f22398d15fe8dba33844f78c8cab528da26c186e90ba63d13a949355",
+    "data/official/season_2025_recovery/stroll_withdrawal.txt": "819033c76441c519b04f9ef454f9ea343cf5a1c5ddcd421b5ea0e0d0e9bfb531",
+    "results/guided_autonomous_comparison_v1/summary.json": "ab804fb406a453b7eda2871238cdcba703e774cc94f258b7392b981759108982",
+    "results/guided_autonomous_comparison_v1/snapshot_receipt.json": "c8b7a7d83f7160f80ad8f97dcc8dc4f8e01cdfbfdb99819312862de33fae6041",
+    "results/guided_autonomous_comparison_v1/executed_checks.json": "b889600ebf77173b2a68c96eab696d2c3d0fe1f0cad93f62a43f3dbc0fceec59",
+    "results/guided_autonomous_comparison_v1/calculation_receipt.json": "3ff11a86d8c5c5df4bd91080eb12694dfea013b88b0e2133c70b9ed8f7f6e451",
+    "results/guided_autonomous_comparison_v1/findings.json": "4cc8825ea6f2d2add0c718bf0be0bcde6ca23c1373f6690ecfa83350ef5d9481",
+    "results/guided_autonomous_comparison_v1/common_race_comparison.csv": "5713094867482f64b98f45113e3b282356bfb1f89cbbffc04bd7b48aa36ebddf",
+    "results/guided_autonomous_comparison_v1/autonomous_history_traces.json": "60ba657a8d57a0ba5573a82c54c785a756881ec9037f8042d06c7ea13ea5d8d0"
+  }
+}

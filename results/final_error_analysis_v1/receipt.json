@@ -1,0 +1,19 @@
+{
+  "executed_at_utc": "2026-12-02T11:17:33.640437+00:00",
+  "input_sha256": {
+    "results/final_test_v2/driver_error_details.csv": "f4f0c9d9cdc6a2aed30b8cc485d49905fc73508d189836e98db29678ff180301",
+    "results/final_test_v2/reference_predictions.csv": "9812892a609bfee8b59d7da711a8ce9661e340ae59a8346ae12a2ad1ef0442dc",
+    "results/final_test_v2/by_race.csv": "cdfa43aa605ea4aec435bd1989db4ba69cac74740d6a1a78f5648f679a2ad3fb",
+    "results/final_test_v2/summary.json": "699e4fae39ee33f9cf11bd0c6d578a13a5b1091af08504fead228e8af39abf36",
+    "data/freezes/2019_2025_final_test_v2.json": "6bf3c45ba3703d051d9f6fc848a1e448b06d663d20bc9d82c5a04e1151f5ca6c"
+  },
+  "generator_sha256": "8b6ec9bf44fc87f7d2fbc315771997fa67de7ca58d0b67e9641caecade369f33",
+  "output_sha256": {
+    "per_race.csv": "d4205431a29dc64606fb100812f8c38e6484dc3d7e05d30a09a9fc39aaf34f02",
+    "membership_errors.csv": "5c4ab9a158549928ed4df43d95cc7e2752c6d9228449f06c6b5c9eccb2a5500f",
+    "summary.json": "3129d1cb0111a71e0e4d165c4e3183c9dc20b18ef20d323c78f1112eb29fba1d",
+    "report.md": "56f8edb6aeef951659ebef2d1de1262e1a8be2af140ed24dd1e04ad5c90a3712"
+  },
+  "frozen_test_inputs_unchanged": true,
+  "original_test_manifest_entries_verified": 10
+}

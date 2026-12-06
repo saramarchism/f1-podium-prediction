@@ -1,0 +1,11 @@
+raceId,year,race,guided_hits,guided_picks,guided_reference_hits,guided_reference_picks,autonomous_hits,autonomous_picks,autonomous_top3_reference_hits,autonomous_top3_reference_picks,guided_minus_autonomous_hits
+1121,2024,Bahrain Grand Prix,1,830|844|847,1,830|844|847,1,830|844|847,1,830|844|847,0
+1125,2024,Chinese Grand Prix,2,815|830|844,2,4|815|830,2,815|830|844,2,4|815|830,0
+1129,2024,Canadian Grand Prix,3,830|846|847,3,830|846|847,2,815|830|847,3,830|846|847,1
+1137,2024,Azerbaijan Grand Prix,2,832|844|857,2,832|844|857,2,832|844|857,2,832|844|857,0
+1141,2024,São Paulo Grand Prix,0,844|846|847,0,846|847|852,0,844|846|847,0,846|847|852,0
+1144,2024,Abu Dhabi Grand Prix,2,832|846|857,2,832|846|857,1,830|846|857,2,832|846|857,1
+1145,2025,Australian Grand Prix,2,830|846|857,2,830|846|857,2,830|846|857,2,830|846|857,0
+1153,2025,Spanish Grand Prix,2,830|846|857,2,830|846|857,2,830|846|857,2,830|846|857,0
+1157,2025,Belgian Grand Prix,3,844|846|857,3,844|846|857,3,844|846|857,3,844|846|857,0
+1165,2025,São Paulo Grand Prix,1,844|846|857,2,844|846|863,1,844|846|857,2,844|846|863,0

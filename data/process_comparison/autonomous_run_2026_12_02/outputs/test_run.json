@@ -1,0 +1,11 @@
+{
+  "status": "completed_evidence_subset",
+  "executed_at_utc": "2026-12-02T11:30:07+00:00",
+  "frozen_model_sha256": "5c4d1f33f2a9f83c93223fc33b4f5b17f0bbfb80f1325915af59d64366a3433f",
+  "eligible_test_races": 10,
+  "outputs": {
+    "outputs/test_predictions.csv": "7e742a1bb59fcdce9f14a98b1686e1f10b656c9a8a1fe9159c98e93e55c9aa59",
+    "outputs/test_driver_probabilities.csv": "387c84fecdd48a0b158d0e79be9f0c6cc5f239f5a0d5b614519604f8f476d222",
+    "outputs/test_metrics.json": "432bc27aec8b0abc9c78b7830edc78f8c978795c2aa68699cc439e91dafadd4a"
+  }
+}

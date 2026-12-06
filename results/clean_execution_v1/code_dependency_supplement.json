@@ -1,0 +1,18 @@
+{
+  "reason": "Initial frozen-file closure omitted transitive dynamic imports needed by README command46. Added local code only; no model, source or test artifact changed.",
+  "added_sha256": {
+    "src/08_reconcile_qualifying.py": "2928a9af01751806bb6c76821a8a3ae0ac4530494b8b359a54457da5adf588b2",
+    "src/14_audit_publication_cutoffs.py": "4ff59e388b67abe68b3eb048b879907a22181b80b5b05ea681ae82b4de7a0fba",
+    "src/18_build_event_quality_register.py": "5709d2f38bc99dc4c3352132c5b8b7178360e0a033c5498d76139d3b1236b087",
+    "src/19_import_web_entry_readings.py": "cb8b2f3d8b241fb790cd4ff513b9602f7f15837739e5e80a74f57bd7d0c9fb12",
+    "src/21_batch_verify_event_inputs.py": "d18cd5ca5a83b4d657dd3566e6d32afbe9ae487ae1a74cecc0683dcd424721ed",
+    "src/25_verify_core_targets.py": "e18e0d1cbd90ad755511381a8305d36dbdac83e79f96c3f79cf5ca719514961b",
+    "src/26_audit_exclusion_recovery.py": "a4ebfa06834c967c99ac422984340d1fed8e0f80c459c10598012744923bfbc3",
+    "src/27_build_recovered_input_version.py": "4f0092386bfc05a45c64b6c9209dd204da00504f410bc3e388153bff7fbc1ee5",
+    "src/33_audit_2025_season.py": "5ccac7ffe05f15f067035cb39899c1ecfb3c6167aa56b1418db5e5b893312c16",
+    "src/34_verify_2025_recovered_targets.py": "061e900f70fb2184fe8748bf7d455dc36f4de1378c2b64d93b20fcaecb2248be",
+    "src/53_review_historical_final_source_gaps.py": "83522dee77efbda4c551df716d8d31e12d5f73ce0d5c2e67a8269ca1ef33dd7b"
+  },
+  "initial_files_overwritten": false,
+  "corrected_preparer_sha256": "875941f67ee435f17720e9abe882884c48919b66aa4ee1c71bdd2bae3990f8c8"
+}

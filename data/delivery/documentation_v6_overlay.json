@@ -1,0 +1,140 @@
+{
+  "base_zip_sha256": "89acc276f09d10be3c34646dc26da3c3f88c75b0d4d79d69c0363fffe8c59b00",
+  "document_revision_only": true,
+  "unchanged_runtime_profile": "submission_numeric_v5",
+  "changed_or_added": {
+    "AGENTS.md": {
+      "v5_sha256": null,
+      "v6_sha256": "0f39c5cf4ca40514aedccaa37d441a03a26f2b6f4b415e69ca3bfc698d10c08e"
+    },
+    "README.md": {
+      "v5_sha256": "4912f2157964d26a28a13abe277a6eff5bcc1091ff4fa75d51b01d833d6fe0c4",
+      "v6_sha256": "16a8b00f6e96f849e3ebc2d4161533aa9d659cb7be4fc6557bf1922987aac329"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "v5_sha256": "fd49da375f3d9fbd4d50135025547315fe45a6975251aca35a1f8b01d6eda99c",
+      "v6_sha256": "91f745d72dc383a4e8bb5bd2b905f85fe61adaf4e97b81d365b6e1e94dcdb958"
+    },
+    "data/README.md": {
+      "v5_sha256": null,
+      "v6_sha256": "f96b0cc5fea7596307781f597315934b0a7f975dea0ff4ba6ba776d0bdadf9b4"
+    },
+    "docs/archive/README.md": {
+      "v5_sha256": null,
+      "v6_sha256": "7d88f57b66a31a7ee79bd76178fffd61e01ad38916f15bba8bc71784e745c169"
+    },
+    "docs/archive/v5/cache_fix_v5.md": {
+      "v5_sha256": null,
+      "v6_sha256": "fe60a24129734e5c9963e5c42e3d24e22333bfb822bf7a5591216865f50227e2"
+    },
+    "docs/archive/v5/clean_execution.md": {
+      "v5_sha256": null,
+      "v6_sha256": "6a691fc69728c904500e870c45e5e6f035ced423bd0b14a55c3196703a7f7a3b"
+    },
+    "docs/archive/v5/delivery_release_v4.md": {
+      "v5_sha256": null,
+      "v6_sha256": "afb441c7410339ded78140bc093f095fddf54d91b1ec56ccf6ff696d9e629096"
+    },
+    "docs/archive/v5/delivery_verification_scope.md": {
+      "v5_sha256": null,
+      "v6_sha256": "54d98198ae3c1b51057bb350e6a8d04a1d957662d83b35489709d4322d6c5eb4"
+    },
+    "docs/archive/v5/development_error_log.md": {
+      "v5_sha256": null,
+      "v6_sha256": "e98bbe6b7f7e2b560ea8b5c6e674e0e918b15c917e07362a1a67293b499a3667"
+    },
+    "docs/archive/v5/error_analysis.md": {
+      "v5_sha256": null,
+      "v6_sha256": "03cfbabd1c8ab3dfcb3e27841d7925cb9c5d685afeebc6a29a81702e248531fd"
+    },
+    "docs/archive/v5/guided_autonomous_comparison.md": {
+      "v5_sha256": null,
+      "v6_sha256": "0cba0726861c522ea6b3defb0c3f1787d97e88b55a0a27f6573e743812ba62b2"
+    },
+    "docs/archive/v5/manual_checks_sara.md": {
+      "v5_sha256": null,
+      "v6_sha256": "3fd9131bcf896b0646ab34b193cf05fa8b79888ba2fc08ad6bee4badc78f1bc5"
+    },
+    "docs/archive/v5/manual_metric_check_guide.md": {
+      "v5_sha256": null,
+      "v6_sha256": "b20ea78581a3012725eee81c1642dd37c526d0d3d08bd841ca671b26078dba99"
+    },
+    "docs/archive/v5/model_and_momentum.md": {
+      "v5_sha256": null,
+      "v6_sha256": "e5014dd4fc955633c4409a07778a323839f1043baf1b1d88d731dd4e95c490c6"
+    },
+    "docs/archive/v5/redistribution_review.md": {
+      "v5_sha256": null,
+      "v6_sha256": "e396618fd00a2669f53ffaa1ba876d20a9190e189dbd57f9807b8e50edcc4208"
+    },
+    "docs/archive/v5/sao_paulo_2024_case_study.md": {
+      "v5_sha256": null,
+      "v6_sha256": "4fe2396c02aa5132f2a49e564482a7e5310a164e2ec160797e7b7b78f94e9513"
+    },
+    "docs/cache_fix_v5.md": {
+      "v5_sha256": "fe60a24129734e5c9963e5c42e3d24e22333bfb822bf7a5591216865f50227e2",
+      "v6_sha256": "d9a5f34ce6f2a36c66d2d64afbc49f8bc06836735f761437105cd79b94c89ba2"
+    },
+    "docs/clean_execution.md": {
+      "v5_sha256": "6a691fc69728c904500e870c45e5e6f035ced423bd0b14a55c3196703a7f7a3b",
+      "v6_sha256": "6eb9f002fb8b7e920ab7ccc28de44a5a9a4f6a78eb8e27d8368dc0ba74500f12"
+    },
+    "docs/delivery_verification_scope.md": {
+      "v5_sha256": "54d98198ae3c1b51057bb350e6a8d04a1d957662d83b35489709d4322d6c5eb4",
+      "v6_sha256": "0a6f3fc7fe5c62ecfd7d9a719ca8a4d436e8da9735782520a4784ef02f5e4817"
+    },
+    "docs/development_error_log.md": {
+      "v5_sha256": "e98bbe6b7f7e2b560ea8b5c6e674e0e918b15c917e07362a1a67293b499a3667",
+      "v6_sha256": "0c0cb4f9580de35950608f7efef7e096a94d1543ce710bdeeea54e303cf37c98"
+    },
+    "docs/error_analysis.md": {
+      "v5_sha256": "03cfbabd1c8ab3dfcb3e27841d7925cb9c5d685afeebc6a29a81702e248531fd",
+      "v6_sha256": "2452426e2f67e25a33ff6c0238f912564429cd74b149892d3041366d42902499"
+    },
+    "docs/guided_autonomous_comparison.md": {
+      "v5_sha256": "0cba0726861c522ea6b3defb0c3f1787d97e88b55a0a27f6573e743812ba62b2",
+      "v6_sha256": "28a09006271bfa6a492afc449c583aa9c5748a0112a1ac9f615c9b26ff4f7769"
+    },
+    "docs/manual_checks_sara.md": {
+      "v5_sha256": "3fd9131bcf896b0646ab34b193cf05fa8b79888ba2fc08ad6bee4badc78f1bc5",
+      "v6_sha256": "f8f694f836cbfdd95acaacaf6b166a827a5d6789e9d61f1eed84da554d91d295"
+    },
+    "docs/model_and_momentum.md": {
+      "v5_sha256": "e5014dd4fc955633c4409a07778a323839f1043baf1b1d88d731dd4e95c490c6",
+      "v6_sha256": "75dc1c6a183d275594a1a43bf89e47cdd028b51823d8ed31419ba61f17d289fe"
+    },
+    "docs/redistribution_review.md": {
+      "v5_sha256": "e396618fd00a2669f53ffaa1ba876d20a9190e189dbd57f9807b8e50edcc4208",
+      "v6_sha256": "2726e7411097cda1f0c8ad5a9c120bb80d9266a6e4a2433a4ee58966abefbe53"
+    },
+    "docs/sao_paulo_2024_case_study.md": {
+      "v5_sha256": "4fe2396c02aa5132f2a49e564482a7e5310a164e2ec160797e7b7b78f94e9513",
+      "v6_sha256": "4c9366774626d9959a135a6349bfe25037b86594c24d6c62501f70e30d9f488e"
+    },
+    "docs/verification.md": {
+      "v5_sha256": null,
+      "v6_sha256": "8ae86c4c5d5d9187acd1557b33193df494171f29ec8497e6570a52a6beb82b31"
+    },
+    "plan.md": {
+      "v5_sha256": null,
+      "v6_sha256": "81ad9ce8892c682aa1ed1dcc444c8f8a73afc4d69c825f18ec1bb9afd007b53d"
+    },
+    "research_code/94_prepare_submission_documents.py": {
+      "v5_sha256": null,
+      "v6_sha256": "158289242fab41af2b1ddd0e121ea4c6fd2c0ea5e88315f32a4f8ffec74ccc3e"
+    },
+    "research_code/95_check_submission_documents.py": {
+      "v5_sha256": null,
+      "v6_sha256": "f0d7d89ad752af743013db71d280ae96068a482deb67903379806dd9c26469f5"
+    },
+    "web/delivery/audit.html": {
+      "v5_sha256": "9dfc5326903f7d7204e163146c8df7fb6d6f257089b49a437e188d2a18881b0f",
+      "v6_sha256": "a8c3b0db5c5302057c2d00542b4e7c93c9afd8f1d2589bb280840320e888d2dc"
+    }
+  },
+  "removed": [
+    "docs/delivery_release_v4.md"
+  ],
+  "scientific_data_models_and_results_unchanged": true,
+  "reflection_created": false
+}

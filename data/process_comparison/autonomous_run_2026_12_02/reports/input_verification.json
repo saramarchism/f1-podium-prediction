@@ -1,0 +1,58 @@
+[
+  {
+    "file": "data/raw/races.csv",
+    "rows": 1172,
+    "bytes": 173330,
+    "sha256": "15a272a3cba1a68ab509f71db277d923852ec2c97591c148a8bda425ff19d9a3",
+    "revision": "674c2f82601365640fcd9879928365b825291324",
+    "url": "https://huggingface.co/datasets/tracinginsights/RaceData/resolve/674c2f82601365640fcd9879928365b825291324/data/races.csv"
+  },
+  {
+    "file": "data/raw/results.csv",
+    "rows": 27722,
+    "bytes": 1682308,
+    "sha256": "bc352e8cbcb9a699fd9987f7a774917c76cc8b5ac4574daf959340a6b3b516bf",
+    "revision": "674c2f82601365640fcd9879928365b825291324",
+    "url": "https://huggingface.co/datasets/tracinginsights/RaceData/resolve/674c2f82601365640fcd9879928365b825291324/data/results.csv"
+  },
+  {
+    "file": "data/raw/qualifying.csv",
+    "rows": 11452,
+    "bytes": 468936,
+    "sha256": "238cadbe4f145a5589e32fc21ac5404c48a7755f7cd76531188f72e8ef573ff5",
+    "revision": "674c2f82601365640fcd9879928365b825291324",
+    "url": "https://huggingface.co/datasets/tracinginsights/RaceData/resolve/674c2f82601365640fcd9879928365b825291324/data/qualifying.csv"
+  },
+  {
+    "file": "data/raw/drivers.csv",
+    "rows": 885,
+    "bytes": 96740,
+    "sha256": "d3b7de0ee74146804e39a721b1f59353590b8750d76f6fbe3921d35165fc4829",
+    "revision": "674c2f82601365640fcd9879928365b825291324",
+    "url": "https://huggingface.co/datasets/tracinginsights/RaceData/resolve/674c2f82601365640fcd9879928365b825291324/data/drivers.csv"
+  },
+  {
+    "file": "data/raw/constructors.csv",
+    "rows": 214,
+    "bytes": 17648,
+    "sha256": "a80601ac9f6961221527682452aa99c3075e8bddf5bb12e1eca95052aee52600",
+    "revision": "674c2f82601365640fcd9879928365b825291324",
+    "url": "https://huggingface.co/datasets/tracinginsights/RaceData/resolve/674c2f82601365640fcd9879928365b825291324/data/constructors.csv"
+  },
+  {
+    "file": "data/raw/circuits.csv",
+    "rows": 78,
+    "bytes": 10206,
+    "sha256": "a43c986bf3f4b3856682e0f8d14bb2c07fab578ce670421c6b96507c151c9590",
+    "revision": "674c2f82601365640fcd9879928365b825291324",
+    "url": "https://huggingface.co/datasets/tracinginsights/RaceData/resolve/674c2f82601365640fcd9879928365b825291324/data/circuits.csv"
+  },
+  {
+    "file": "data/raw/pit_stops.csv",
+    "rows": 23014,
+    "bytes": 791242,
+    "sha256": "d1ed6b52de3592d90299d06578470f60bae04c73013af1dc8c5467a8599b822a",
+    "revision": "674c2f82601365640fcd9879928365b825291324",
+    "url": "https://huggingface.co/datasets/tracinginsights/RaceData/resolve/674c2f82601365640fcd9879928365b825291324/data/pit_stops.csv"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "agent_version": "submission_numeric_v5",
+  "server": "src/88_serve_delivery_agent.py",
+  "cli": "src/87_run_delivery_agent.py",
+  "integrity_manifest": "data/delivery/profile_v5.json",
+  "source_audit_mode": "numerical delivery; native-document audit not rerun"
+}

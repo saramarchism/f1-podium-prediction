@@ -1,0 +1,88 @@
+[
+  {
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026.json?limit=100&offset=0",
+    "retrieved_at": "2026-12-05T18:45:54.126480+00:00",
+    "sha256": "07c030c15a97f883f2a27881dd7b146556a7314f50d025c34c7f7c2a962a1d9b",
+    "snapshot_file": "07c030c15a97f883f2a27881dd7b146556a7314f50d025c34c7f7c2a962a1d9b.json",
+    "included_body": true,
+    "verification": "experimental API history/calendar"
+  },
+  {
+    "source_url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_qualifying_classification.pdf",
+    "retrieved_at": "2026-12-05T18:41:34.019357+00:00",
+    "sha256": "511df179cf4c4621fea83f6aa0362491eadc14642495673d14f883358e3b77d6",
+    "snapshot_file": "final_qualifying.pdf",
+    "source_kind": "official_fia",
+    "native_body_distributed": false,
+    "included_body": false,
+    "verification": "reviewed target qualifying"
+  },
+  {
+    "source_url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_entry_list.pdf",
+    "retrieved_at": "2026-12-05T18:17:28.498922+00:00",
+    "sha256": "07feff9fa990b6cd299434a0da8783b6f3abcfecc617e511c8eaa102259c5ba0",
+    "snapshot_file": "entry_list.pdf",
+    "source_kind": "official_fia",
+    "native_body_distributed": false,
+    "included_body": false,
+    "verification": "reviewed target qualifying"
+  },
+  {
+    "source_url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix",
+    "retrieved_at": "2026-12-05T18:41:12.486937+00:00",
+    "sha256": "12ad74df026586a4ed38140556d9da1836a9bcd02b4cae81ae7a9fe6d9c7b5dd",
+    "snapshot_file": "20261205T184112Z_documents.html",
+    "source_kind": "official_fia",
+    "native_body_distributed": false,
+    "included_body": false,
+    "verification": "reviewed target qualifying"
+  },
+  {
+    "source_url": "https://api.jolpi.ca/ergast/f1/2025/24/results.json?limit=100&offset=0",
+    "retrieved_at": "2026-12-05T18:45:56.318993+00:00",
+    "sha256": "a050e293d6cfd5ac13e199489903c661a600a1aa455881f60b3f8ce343fe79a2",
+    "snapshot_file": "a050e293d6cfd5ac13e199489903c661a600a1aa455881f60b3f8ce343fe79a2.json",
+    "included_body": true,
+    "verification": "experimental API history/calendar"
+  },
+  {
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026/results.json?limit=100&offset=0",
+    "retrieved_at": "2026-12-05T18:45:57.195691+00:00",
+    "sha256": "e61189ce4eaf32fed7c42445b6458013ecdbf484cc73e3bc4ccf08a8e7c200cf",
+    "snapshot_file": "e61189ce4eaf32fed7c42445b6458013ecdbf484cc73e3bc4ccf08a8e7c200cf.json",
+    "included_body": true,
+    "verification": "experimental API history/calendar"
+  },
+  {
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026/results.json?limit=100&offset=100",
+    "retrieved_at": "2026-12-05T18:45:58.224797+00:00",
+    "sha256": "c2fb781dc73a846d9b8ab3182937d31063c1947c2f6ea3278a3b5f039e0baa31",
+    "snapshot_file": "c2fb781dc73a846d9b8ab3182937d31063c1947c2f6ea3278a3b5f039e0baa31.json",
+    "included_body": true,
+    "verification": "experimental API history/calendar"
+  },
+  {
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026/results.json?limit=100&offset=200",
+    "retrieved_at": "2026-12-05T18:35:59.077797+00:00",
+    "sha256": "61940e4d8a9781067816547fb85d93589818c0efe87640bef8439364006c1b65",
+    "snapshot_file": "61940e4d8a9781067816547fb85d93589818c0efe87640bef8439364006c1b65.json",
+    "included_body": true,
+    "verification": "experimental API history/calendar"
+  },
+  {
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026/results.json?limit=100&offset=300",
+    "retrieved_at": "2026-12-05T18:35:59.314144+00:00",
+    "sha256": "75a22f3867a224f50e85c5a69b442886968e2128db7c5e52eda681c0a9e32ea3",
+    "snapshot_file": "75a22f3867a224f50e85c5a69b442886968e2128db7c5e52eda681c0a9e32ea3.json",
+    "included_body": true,
+    "verification": "experimental API history/calendar"
+  },
+  {
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026/results.json?limit=100&offset=400",
+    "retrieved_at": "2026-12-05T18:36:00.422551+00:00",
+    "sha256": "e79f09db3f310fb8ba51b0dadb4008c42389498ee396e42237ca2a1eafa5368b",
+    "snapshot_file": "e79f09db3f310fb8ba51b0dadb4008c42389498ee396e42237ca2a1eafa5368b.json",
+    "included_body": true,
+    "verification": "experimental API history/calendar"
+  }
+]

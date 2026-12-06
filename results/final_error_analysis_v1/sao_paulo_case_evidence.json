@@ -1,0 +1,167 @@
+{
+  "raceId": 1141,
+  "consulted_on": "2026-12-02",
+  "purpose": "post-hoc explanatory case, no model changes",
+  "local_evidence": {
+    "results/final_test_v2/driver_error_details.csv": {
+      "sha256": "f4f0c9d9cdc6a2aed30b8cc485d49905fc73508d189836e98db29678ff180301",
+      "selected_rows": [
+        {
+          "raceId": "1141",
+          "driverId": "830",
+          "probability": "0.07106693327081566",
+          "top3_pick": "0",
+          "podium": "1",
+          "driver": "Max Verstappen"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "839",
+          "probability": "0.08819045917758364",
+          "top3_pick": "0",
+          "podium": "1",
+          "driver": "Esteban Ocon"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "842",
+          "probability": "0.003092076231957594",
+          "top3_pick": "0",
+          "podium": "1",
+          "driver": "Pierre Gasly"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "844",
+          "probability": "0.39934972120507395",
+          "top3_pick": "1",
+          "podium": "0",
+          "driver": "Charles Leclerc"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "846",
+          "probability": "0.7712890265078888",
+          "top3_pick": "1",
+          "podium": "0",
+          "driver": "Lando Norris"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "847",
+          "probability": "0.499072236828068",
+          "top3_pick": "1",
+          "podium": "0",
+          "driver": "George Russell"
+        }
+      ]
+    },
+    "results/final_test_v2/reference_predictions.csv": {
+      "sha256": "9812892a609bfee8b59d7da711a8ce9661e340ae59a8346ae12a2ad1ef0442dc",
+      "selected_rows": [
+        {
+          "raceId": "1141",
+          "driverId": "830",
+          "probability": "0.010963987913531172",
+          "top3_pick": "0",
+          "podium": "1"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "839",
+          "probability": "0.3729048914521947",
+          "top3_pick": "0",
+          "podium": "1"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "842",
+          "probability": "0.0024837668760900786",
+          "top3_pick": "0",
+          "podium": "1"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "844",
+          "probability": "0.1801458324839273",
+          "top3_pick": "0",
+          "podium": "0"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "846",
+          "probability": "0.7258369961775636",
+          "top3_pick": "1",
+          "podium": "0"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "847",
+          "probability": "0.6167580159660058",
+          "top3_pick": "1",
+          "podium": "0"
+        }
+      ]
+    },
+    "data/derived/2019_2025_momentum_features_v1.csv": {
+      "sha256": "4a2fb739a5b6d4c37e0f18b474a41878bc1925028e77ca5cc7af06422f04110d",
+      "selected_rows": [
+        {
+          "raceId": "1141",
+          "driverId": "846",
+          "qualifying_position": "1",
+          "driver_recent_podium_rate": "0.6",
+          "team_recent_podium_rate": "0.6",
+          "team_season_podium_rate": "0.475"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "847",
+          "qualifying_position": "2",
+          "driver_recent_podium_rate": "0.2",
+          "team_recent_podium_rate": "0.1",
+          "team_season_podium_rate": "0.175"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "839",
+          "qualifying_position": "4",
+          "driver_recent_podium_rate": "0",
+          "team_recent_podium_rate": "0",
+          "team_season_podium_rate": "0"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "844",
+          "qualifying_position": "6",
+          "driver_recent_podium_rate": "0.8",
+          "team_recent_podium_rate": "0.6",
+          "team_season_podium_rate": "0.45"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "830",
+          "qualifying_position": "12",
+          "driver_recent_podium_rate": "0.4",
+          "team_recent_podium_rate": "0.2",
+          "team_season_podium_rate": "0.4"
+        },
+        {
+          "raceId": "1141",
+          "driverId": "842",
+          "qualifying_position": "15",
+          "driver_recent_podium_rate": "0",
+          "team_recent_podium_rate": "0",
+          "team_season_podium_rate": "0"
+        }
+      ]
+    }
+  },
+  "sources": [
+    "https://www.fia.com/news/f1-norris-claims-pole-dramatic-wet-qualifying-sao-paulo-verstappen-qualifies-12th",
+    "https://www.formula1.com/en/latest/article/verstappen-wins-chaotic-sao-paulo-grand-prix-after-stunning-recovery-from.1DIc8pzRmGbC3jHJmvtBi1",
+    "https://www.fia.com/news/f1-vestappen-takes-stunning-sao-paulo-win-p17-grid-alpine-score-double-podium"
+  ],
+  "pre_cutoff_publication_of_retrieved_article_versions_certified": false,
+  "reflection_written": false
+}

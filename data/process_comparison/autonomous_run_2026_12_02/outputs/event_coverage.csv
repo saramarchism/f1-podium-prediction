@@ -1,0 +1,153 @@
+race_id,year,round,race,split,local_race_date,cutoff,admitted,exclusions,official_roster_rows,target_source
+1010,2019,1,Australian Grand Prix,train,2019-03-17,2019-03-16T23:59:59.999999+11:00,True,,20,official_match
+1011,2019,2,Bahrain Grand Prix,train,2019-03-31,2019-03-30T23:59:59.999999+03:00,True,,20,official_match
+1012,2019,3,Chinese Grand Prix,train,2019-04-14,2019-04-13T23:59:59.999999+08:00,True,,19,official_match
+1013,2019,4,Azerbaijan Grand Prix,train,2019-04-28,2019-04-27T23:59:59.999999+04:00,False,First final qualifying roster or ranks were not fully reconciled,0,official_match
+1014,2019,5,Spanish Grand Prix,train,2019-05-12,2019-05-11T23:59:59.999999+02:00,True,,20,official_match
+1015,2019,6,Monaco Grand Prix,train,2019-05-26,2019-05-25T23:59:59.999999+02:00,True,,20,official_match
+1016,2019,7,Canadian Grand Prix,train,2019-06-09,2019-06-08T23:59:59.999999-04:00,True,,20,official_match
+1017,2019,8,French Grand Prix,train,2019-06-23,,False,Actual local qualifying date unresolved in the provisional archive,20,official_match
+1018,2019,9,Austrian Grand Prix,train,2019-06-30,2019-06-29T23:59:59.999999+02:00,True,,20,official_match
+1019,2019,10,British Grand Prix,train,2019-07-14,2019-07-13T23:59:59.999999+01:00,True,,20,raw_only
+1020,2019,11,German Grand Prix,train,2019-07-28,2019-07-27T23:59:59.999999+02:00,False,First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1021,2019,12,Hungarian Grand Prix,train,2019-08-04,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1022,2019,13,Belgian Grand Prix,train,2019-09-01,2019-08-31T23:59:59.999999+02:00,True,,20,official_match
+1023,2019,14,Italian Grand Prix,train,2019-09-08,,False,Actual local qualifying date unresolved in the provisional archive,20,raw_only
+1024,2019,15,Singapore Grand Prix,train,2019-09-22,,False,Post-midnight or same-day case requires corroborated actual race-start time | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1025,2019,16,Russian Grand Prix,train,2019-09-29,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1026,2019,17,Japanese Grand Prix,train,2019-10-13,2019-10-13T13:22:00+09:00,True,,20,official_match
+1027,2019,18,Mexican Grand Prix,train,2019-10-27,2019-10-26T23:59:59.999999-05:00,True,,20,official_match
+1028,2019,19,United States Grand Prix,train,2019-11-03,2019-11-02T23:59:59.999999-05:00,True,,20,official_match
+1029,2019,20,Brazilian Grand Prix,train,2019-11-17,2019-11-16T23:59:59.999999-03:00,False,First final qualifying roster or ranks were not fully reconciled,0,official_match
+1030,2019,21,Abu Dhabi Grand Prix,train,2019-12-01,2019-11-30T23:59:59.999999+04:00,True,,20,official_match
+1031,2020,1,Austrian Grand Prix,train,2020-07-05,2020-07-04T23:59:59.999999+02:00,True,,20,raw_only
+1032,2020,2,Styrian Grand Prix,train,2020-07-12,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,official_match
+1033,2020,3,Hungarian Grand Prix,train,2020-07-19,2020-07-18T23:59:59.999999+02:00,True,,20,official_match
+1034,2020,4,British Grand Prix,train,2020-08-02,2020-08-01T23:59:59.999999+01:00,True,,20,official_match
+1035,2020,5,70th Anniversary Grand Prix,train,2020-08-09,2020-08-08T23:59:59.999999+01:00,True,,20,official_match
+1036,2020,6,Spanish Grand Prix,train,2020-08-16,2020-08-15T23:59:59.999999+02:00,True,,20,official_match
+1037,2020,7,Belgian Grand Prix,train,2020-08-30,2020-08-29T23:59:59.999999+02:00,True,,20,official_match
+1038,2020,8,Italian Grand Prix,train,2020-09-06,2020-09-05T23:59:59.999999+02:00,True,,20,official_match
+1039,2020,9,Tuscan Grand Prix,train,2020-09-13,2020-09-12T23:59:59.999999+02:00,True,,20,official_match
+1040,2020,10,Russian Grand Prix,train,2020-09-27,2020-09-26T23:59:59.999999+03:00,True,,20,official_match
+1041,2020,11,Eifel Grand Prix,train,2020-10-11,2020-10-10T23:59:59.999999+02:00,True,,20,official_match
+1042,2020,12,Portuguese Grand Prix,train,2020-10-25,2020-10-24T23:59:59.999999+01:00,True,,20,official_match
+1043,2020,13,Emilia Romagna Grand Prix,train,2020-11-01,2020-10-31T23:59:59.999999+01:00,True,,20,official_match
+1044,2020,14,Turkish Grand Prix,train,2020-11-15,2020-11-14T23:59:59.999999+03:00,True,,20,official_match
+1045,2020,15,Bahrain Grand Prix,train,2020-11-29,2020-11-28T23:59:59.999999+03:00,True,,20,official_match
+1046,2020,16,Sakhir Grand Prix,train,2020-12-06,,False,Post-midnight or same-day case requires corroborated actual race-start time,20,official_match
+1047,2020,17,Abu Dhabi Grand Prix,train,2020-12-13,2020-12-12T23:59:59.999999+04:00,True,,20,official_match
+1052,2021,1,Bahrain Grand Prix,train,2021-03-28,2021-03-28T15:31:00+03:00,True,,20,official_match
+1053,2021,2,Emilia Romagna Grand Prix,train,2021-04-18,2021-04-17T23:59:59.999999+02:00,True,,20,official_match
+1054,2021,3,Portuguese Grand Prix,train,2021-05-02,2021-05-01T23:59:59.999999+01:00,True,,20,official_match
+1055,2021,4,Spanish Grand Prix,train,2021-05-09,2021-05-08T23:59:59.999999+02:00,True,,20,official_match
+1056,2021,5,Monaco Grand Prix,train,2021-05-23,2021-05-22T23:59:59.999999+02:00,True,,19,official_match
+1057,2021,6,Azerbaijan Grand Prix,train,2021-06-06,2021-06-05T23:59:59.999999+04:00,True,,20,official_match
+1059,2021,7,French Grand Prix,train,2021-06-20,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1058,2021,8,Styrian Grand Prix,train,2021-06-27,2021-06-26T23:59:59.999999+02:00,True,,20,official_match
+1060,2021,9,Austrian Grand Prix,train,2021-07-04,2021-07-03T23:59:59.999999+02:00,True,,20,official_match
+1061,2021,10,British Grand Prix,train,2021-07-18,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1062,2021,11,Hungarian Grand Prix,train,2021-08-01,2021-07-31T23:59:59.999999+02:00,True,,19,official_match
+1063,2021,12,Belgian Grand Prix,train,2021-08-29,2021-08-28T23:59:59.999999+02:00,True,,20,official_match
+1064,2021,13,Dutch Grand Prix,train,2021-09-05,2021-09-04T23:59:59.999999+02:00,True,,20,official_match
+1065,2021,14,Italian Grand Prix,train,2021-09-12,2021-09-10T23:59:59.999999+02:00,True,,20,official_match
+1066,2021,15,Russian Grand Prix,train,2021-09-26,2021-09-25T23:59:59.999999+03:00,True,,20,official_match
+1067,2021,16,Turkish Grand Prix,train,2021-10-10,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1069,2021,17,United States Grand Prix,train,2021-10-24,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1070,2021,18,Mexico City Grand Prix,train,2021-11-07,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1071,2021,19,São Paulo Grand Prix,train,2021-11-14,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1051,2021,20,Qatar Grand Prix,train,2021-11-21,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1072,2021,21,Saudi Arabian Grand Prix,train,2021-12-05,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1073,2021,22,Abu Dhabi Grand Prix,train,2021-12-12,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1074,2022,1,Bahrain Grand Prix,validation,2022-03-20,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1075,2022,2,Saudi Arabian Grand Prix,validation,2022-03-27,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1076,2022,3,Australian Grand Prix,validation,2022-04-10,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1077,2022,4,Emilia Romagna Grand Prix,validation,2022-04-24,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1078,2022,5,Miami Grand Prix,validation,2022-05-08,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1079,2022,6,Spanish Grand Prix,validation,2022-05-22,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1080,2022,7,Monaco Grand Prix,validation,2022-05-29,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1081,2022,8,Azerbaijan Grand Prix,validation,2022-06-12,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,official_match
+1082,2022,9,Canadian Grand Prix,validation,2022-06-19,2022-06-18T23:59:59.999999-04:00,True,,20,raw_only
+1083,2022,10,British Grand Prix,validation,2022-07-03,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1084,2022,11,Austrian Grand Prix,validation,2022-07-10,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1085,2022,12,French Grand Prix,validation,2022-07-24,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1086,2022,13,Hungarian Grand Prix,validation,2022-07-31,2022-07-30T23:59:59.999999+02:00,True,,20,raw_only
+1087,2022,14,Belgian Grand Prix,validation,2022-08-28,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1088,2022,15,Dutch Grand Prix,validation,2022-09-04,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1089,2022,16,Italian Grand Prix,validation,2022-09-11,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1091,2022,17,Singapore Grand Prix,validation,2022-10-02,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1092,2022,18,Japanese Grand Prix,validation,2022-10-09,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1093,2022,19,United States Grand Prix,validation,2022-10-23,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1094,2022,20,Mexico City Grand Prix,validation,2022-10-30,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1095,2022,21,São Paulo Grand Prix,validation,2022-11-13,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,official_match
+1096,2022,22,Abu Dhabi Grand Prix,validation,2022-11-20,2022-11-19T23:59:59.999999+04:00,True,,20,official_match
+1098,2023,1,Bahrain Grand Prix,validation,2023-03-05,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1099,2023,2,Saudi Arabian Grand Prix,validation,2023-03-19,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1100,2023,3,Australian Grand Prix,validation,2023-04-02,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1101,2023,4,Azerbaijan Grand Prix,validation,2023-04-30,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1102,2023,5,Miami Grand Prix,validation,2023-05-07,2023-05-06T23:59:59.999999-04:00,True,,20,raw_only
+1104,2023,6,Monaco Grand Prix,validation,2023-05-28,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1105,2023,7,Spanish Grand Prix,validation,2023-06-04,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1106,2023,8,Canadian Grand Prix,validation,2023-06-18,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1107,2023,9,Austrian Grand Prix,validation,2023-07-02,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1108,2023,10,British Grand Prix,validation,2023-07-09,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1109,2023,11,Hungarian Grand Prix,validation,2023-07-23,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1110,2023,12,Belgian Grand Prix,validation,2023-07-30,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1111,2023,13,Dutch Grand Prix,validation,2023-08-27,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1112,2023,14,Italian Grand Prix,validation,2023-09-03,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1113,2023,15,Singapore Grand Prix,validation,2023-09-17,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1114,2023,16,Japanese Grand Prix,validation,2023-09-24,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1115,2023,17,Qatar Grand Prix,validation,2023-10-08,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1116,2023,18,United States Grand Prix,validation,2023-10-22,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1117,2023,19,Mexico City Grand Prix,validation,2023-10-29,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1118,2023,20,São Paulo Grand Prix,validation,2023-11-05,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1119,2023,21,Las Vegas Grand Prix,validation,2023-11-18,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,official_match
+1120,2023,22,Abu Dhabi Grand Prix,validation,2023-11-26,2023-11-25T23:59:59.999999+04:00,True,,20,official_match
+1121,2024,1,Bahrain Grand Prix,test,2024-03-02,2024-03-01T23:59:59.999999+03:00,True,,20,raw_only
+1122,2024,2,Saudi Arabian Grand Prix,test,2024-03-09,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1123,2024,3,Australian Grand Prix,test,2024-03-24,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1124,2024,4,Japanese Grand Prix,test,2024-04-07,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,official_match
+1125,2024,5,Chinese Grand Prix,test,2024-04-21,2024-04-20T23:59:59.999999+08:00,True,,20,raw_only
+1126,2024,6,Miami Grand Prix,test,2024-05-05,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1127,2024,7,Emilia Romagna Grand Prix,test,2024-05-19,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1128,2024,8,Monaco Grand Prix,test,2024-05-26,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1129,2024,9,Canadian Grand Prix,test,2024-06-09,2024-06-08T23:59:59.999999-04:00,True,,20,raw_only
+1130,2024,10,Spanish Grand Prix,test,2024-06-23,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1131,2024,11,Austrian Grand Prix,test,2024-06-30,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1132,2024,12,British Grand Prix,test,2024-07-07,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1133,2024,13,Hungarian Grand Prix,test,2024-07-21,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1134,2024,14,Belgian Grand Prix,test,2024-07-28,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1135,2024,15,Dutch Grand Prix,test,2024-08-25,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1136,2024,16,Italian Grand Prix,test,2024-09-01,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,official_match
+1137,2024,17,Azerbaijan Grand Prix,test,2024-09-15,2024-09-14T23:59:59.999999+04:00,True,,20,raw_only
+1138,2024,18,Singapore Grand Prix,test,2024-09-22,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1139,2024,19,United States Grand Prix,test,2024-10-20,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1140,2024,20,Mexico City Grand Prix,test,2024-10-27,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1141,2024,21,São Paulo Grand Prix,test,2024-11-03,2024-11-03T10:31:00-03:00,True,,20,official_match
+1142,2024,22,Las Vegas Grand Prix,test,2024-11-23,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1143,2024,23,Qatar Grand Prix,test,2024-12-01,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,official_match
+1144,2024,24,Abu Dhabi Grand Prix,test,2024-12-08,2024-12-07T23:59:59.999999+04:00,True,,20,raw_only
+1145,2025,1,Australian Grand Prix,test,2025-03-16,2025-03-15T23:59:59.999999+11:00,True,,20,official_match
+1146,2025,2,Chinese Grand Prix,test,2025-03-23,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1147,2025,3,Japanese Grand Prix,test,2025-04-06,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1148,2025,4,Bahrain Grand Prix,test,2025-04-13,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1149,2025,5,Saudi Arabian Grand Prix,test,2025-04-20,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1150,2025,6,Miami Grand Prix,test,2025-05-04,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1151,2025,7,Emilia Romagna Grand Prix,test,2025-05-18,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1152,2025,8,Monaco Grand Prix,test,2025-05-25,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,official_match
+1153,2025,9,Spanish Grand Prix,test,2025-06-01,2025-05-31T23:59:59.999999+02:00,True,,20,official_match
+1154,2025,10,Canadian Grand Prix,test,2025-06-15,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1155,2025,11,Austrian Grand Prix,test,2025-06-29,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1156,2025,12,British Grand Prix,test,2025-07-06,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1157,2025,13,Belgian Grand Prix,test,2025-07-27,2025-07-26T23:59:59.999999+02:00,True,,20,raw_only
+1158,2025,14,Hungarian Grand Prix,test,2025-08-03,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1159,2025,15,Dutch Grand Prix,test,2025-08-31,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1160,2025,16,Italian Grand Prix,test,2025-09-07,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1161,2025,17,Azerbaijan Grand Prix,test,2025-09-21,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1162,2025,18,Singapore Grand Prix,test,2025-10-05,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1163,2025,19,United States Grand Prix,test,2025-10-19,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1164,2025,20,Mexico City Grand Prix,test,2025-10-26,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1165,2025,21,São Paulo Grand Prix,test,2025-11-09,2025-11-08T23:59:59.999999-03:00,True,,20,raw_only
+1166,2025,22,Las Vegas Grand Prix,test,2025-11-22,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1167,2025,23,Qatar Grand Prix,test,2025-11-30,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only
+1168,2025,24,Abu Dhabi Grand Prix,test,2025-12-07,,False,First final qualifying publication or document unavailable | First final qualifying roster or ranks were not fully reconciled,0,raw_only

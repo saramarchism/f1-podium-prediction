@@ -1,0 +1,72 @@
+{
+  "science": {
+    "races_by_split": {
+      "train": 56,
+      "validation": 43,
+      "test": 48
+    },
+    "rows_by_split": {
+      "train": 1120,
+      "validation": 860,
+      "test": 958
+    },
+    "missing_ranks_by_split": {
+      "train": 17,
+      "validation": 12,
+      "test": 15
+    },
+    "excluded_races_with_history": [
+      "1010",
+      "1032",
+      "1059",
+      "1067",
+      "1093"
+    ],
+    "history_races": 151,
+    "history_rows": 3018,
+    "independent_momentum_values_checked": 38194,
+    "qualifying_values_compared": 5876,
+    "season_opener_rows_with_prior_driver_history": 108,
+    "target_and_before_label_join_match": true,
+    "saved_metric_summary_match": true,
+    "saved_per_race_counts_match": true
+  },
+  "delivery": {
+    "original_pins_by_manifest": {
+      "qualifying_podium_v3": 632,
+      "historical_values_v1": 855,
+      "momentum_features_v1": 12,
+      "model_selection_v1": 19,
+      "final_model_v2": 25,
+      "final_test_v2": 10
+    },
+    "original_distinct_pins": 1449,
+    "package_pins": 241,
+    "zip_files": 242,
+    "zip_pdf_or_image_members": [],
+    "zip_html_members": [
+      "web/delivery/audit.html",
+      "web/delivery/experimental.html",
+      "web/delivery/index.html",
+      "web/en/index.html",
+      "web/v3/experimental.html",
+      "web/v3/index.html"
+    ],
+    "byte_identical_delivered_paths_at_original_pinned_locations": 45,
+    "required_exact_core_paths": [
+      "data/derived/2019_2025_verified_inputs_v3.csv",
+      "data/derived/2019_2025_historical_versions_v1.json",
+      "data/derived/2019_2025_momentum_features_v1.csv",
+      "models/final_momentum_v2.joblib",
+      "models/final_qualifying_reference_v2.joblib",
+      "src/momentum.py",
+      "src/momentum_model.py",
+      "src/podium_model.py",
+      "results/final_test_v2/predictions.csv",
+      "results/final_test_v2/reference_predictions.csv",
+      "results/final_test_v2/predictions_before_label_join.csv",
+      "results/final_test_v2/reference_predictions_before_label_join.csv",
+      "src/prediction_agent.py"
+    ]
+  }
+}

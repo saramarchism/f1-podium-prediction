@@ -1,0 +1,134 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "pip_check",
+      "expected_exit": 0,
+      "observed_exit": 0,
+      "passed": true
+    },
+    {
+      "name": "numerical",
+      "expected_exit": 0,
+      "observed_exit": 0,
+      "passed": true
+    },
+    {
+      "name": "list",
+      "expected_exit": 0,
+      "observed_exit": 0,
+      "passed": true
+    },
+    {
+      "name": "reject_training",
+      "expected_exit": 2,
+      "observed_exit": 2,
+      "passed": true
+    },
+    {
+      "name": "tests",
+      "expected_exit": 0,
+      "observed_exit": 0,
+      "passed": true
+    }
+  ],
+  "http_checks": [
+    {
+      "path": "/",
+      "passed": true
+    },
+    {
+      "path": "/experimental",
+      "passed": true
+    },
+    {
+      "path": "/audit",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=scope",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=decisions",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=sources",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=lineage",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=errors",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=development",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=manual",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=comparison",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=case",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=search",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=test",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=notices",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=independent_review",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=cache_fix",
+      "passed": true
+    },
+    {
+      "path": "/api/predict?race_id=1121",
+      "passed": true
+    },
+    {
+      "path": "/data/official/private.pdf",
+      "passed": true
+    },
+    {
+      "path": "/audit/file?id=../../README.md",
+      "passed": true
+    }
+  ],
+  "server_command": [
+    "/Users/macbook/Desktop/AI project/dist/sara_f1_submission_candidate/.venv/bin/python",
+    "-s",
+    "-B",
+    "/Users/macbook/Desktop/AI project/dist/sara_f1_submission_v5/src/88_serve_delivery_agent.py",
+    "--port",
+    "54941"
+  ],
+  "alternate_working_directory": true,
+  "native_documents_present": false,
+  "public_api_called": false,
+  "scientific_model_fitted": false,
+  "original_source_archive_used_by_runtime": false,
+  "browser_visual_check": false,
+  "server_stopped": true,
+  "resumed_after_sandbox_localhost_denial": true,
+  "dependency_environment": "Reused isolated v4 Python 3.14.2 environment; no fresh dependency installation claimed"
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 · Podium agent</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main>
+<header><div class="eyebrow">SARA · INDIVIDUAL AI PROJECT</div><h1>The podium, after qualifying.</h1>
+<p>A prediction agent combining qualifying position, recent driver form and the team’s performance within the season.</p>
+<div class="badge">Historical replay · 2024–2025</div></header>
+<section class="panel"><form id="race-form"><div class="field"><label for="year">Season</label><select id="year" disabled></select></div>
+<div class="field race-label"><label for="race">Grand Prix</label><select id="race" disabled></select></div><button id="predict" disabled>Predict podium</button></form>
+<p class="hint">Fixed model fitted on 2019–2023. Only information available at the selected race’s post-qualifying cutoff is used.</p></section>
+<p id="status" role="status" aria-live="polite">Loading verified races…</p>
+<section id="result" hidden><div class="result-heading"><div><div class="eyebrow">THE THREE SELECTED DRIVERS</div><h2 id="race-title"></h2></div><p id="cutoff"></p></div>
+<p>Podium membership, without a finishing order. Each percentage is the model’s estimated individual probability.</p>
+<div id="cards" class="cards"></div>
+<section class="panel"><h2>All drivers and the reference</h2><p class="hint">“Qualifying only” is the reference model. Driver probabilities are independently estimated and need not sum to 100% or 300%.</p>
+<div class="table-scroll"><table><thead><tr><th>Driver</th><th>Team</th><th>Qualifying</th><th>With momentum</th><th>Qualifying only</th></tr></thead><tbody id="entrants"></tbody></table></div></section>
+<details class="panel"><summary>Method, sources and limitations</summary><ul id="warnings"></ul><p id="sources"></p><p id="audit"></p>
+<p>Deterministic workflow: verify frozen sources, rebuild historical features, apply the fixed model and explain its score. No external LLM, online search or model update.</p></details></section>
+<footer>Qualifying + momentum · Final model v2 · Sara’s project</footer></main></body></html>

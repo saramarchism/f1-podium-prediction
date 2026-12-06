@@ -1,0 +1,9 @@
+test_duplicate_identity_is_not_silently_overwritten (test_fixed_error_description.FixedErrorDescription.test_duplicate_identity_is_not_silently_overwritten) ... ok
+test_incomplete_podium_population_is_rejected (test_fixed_error_description.FixedErrorDescription.test_incomplete_podium_population_is_rejected) ... ok
+test_invalid_probability_and_missing_indicator_are_rejected (test_fixed_error_description.FixedErrorDescription.test_invalid_probability_and_missing_indicator_are_rejected) ... ok
+test_membership_intersection_and_probability_clipping (test_fixed_error_description.FixedErrorDescription.test_membership_intersection_and_probability_clipping) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

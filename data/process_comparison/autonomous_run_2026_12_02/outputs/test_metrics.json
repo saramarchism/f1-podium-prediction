@@ -1,0 +1,18 @@
+{
+  "races": 10,
+  "candidate_driver_rows": 200,
+  "model": {
+    "total_hits": 16,
+    "mean_hits": 1.6,
+    "perfect_races": 1,
+    "perfect_share": 0.1
+  },
+  "reference": {
+    "total_hits": 19,
+    "mean_hits": 1.9,
+    "perfect_races": 2,
+    "perfect_share": 0.2
+  },
+  "brier": 0.07614374634261875,
+  "log_loss": 0.2591662782888006
+}

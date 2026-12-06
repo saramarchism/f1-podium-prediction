@@ -1,0 +1,35 @@
+{
+  "all_passed": false,
+  "checks": [
+    {
+      "name": "pip_check",
+      "expected_exit": 0,
+      "observed_exit": 0,
+      "passed": true
+    },
+    {
+      "name": "numerical",
+      "expected_exit": 0,
+      "observed_exit": 0,
+      "passed": true
+    },
+    {
+      "name": "tests",
+      "expected_exit": 0,
+      "observed_exit": 1,
+      "passed": false
+    },
+    {
+      "name": "list",
+      "expected_exit": 0,
+      "observed_exit": 0,
+      "passed": true
+    },
+    {
+      "name": "reject_training",
+      "expected_exit": 2,
+      "observed_exit": 2,
+      "passed": true
+    }
+  ]
+}

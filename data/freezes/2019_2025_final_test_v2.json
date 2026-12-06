@@ -1,0 +1,17 @@
+{
+  "version": "final_test_v2",
+  "test_consumed": true,
+  "no_post_test_tuning": true,
+  "source_sha256": {
+    "data/freezes/2019_2025_final_model_v2.json": "b5f1b18995d79dadf745d80eed5753a4e87b186a9d90bbb62a351d640355c696",
+    "results/final_test_v2/by_race.csv": "cdfa43aa605ea4aec435bd1989db4ba69cac74740d6a1a78f5648f679a2ad3fb",
+    "results/final_test_v2/driver_error_details.csv": "f4f0c9d9cdc6a2aed30b8cc485d49905fc73508d189836e98db29678ff180301",
+    "results/final_test_v2/predictions.csv": "7e956360b33cf0566793ef9205f5ac9263b853779c15afb07619bf5ed3ed19b5",
+    "results/final_test_v2/predictions_before_label_join.csv": "6822bf7b0df298376506b5dc36dbc2220983c9d10d79bb468f4de3e77e4875c0",
+    "results/final_test_v2/reference_predictions.csv": "9812892a609bfee8b59d7da711a8ce9661e340ae59a8346ae12a2ad1ef0442dc",
+    "results/final_test_v2/reference_predictions_before_label_join.csv": "e1ab3ab76fe87e35cd8ef4e28ae4447c1954ed3fd58d60832084351419999483",
+    "results/final_test_v2/report.md": "4cfc5863d623ea5d70ac3ec1cf733ca75725472a60f112cfe38779db361a997b",
+    "results/final_test_v2/summary.json": "699e4fae39ee33f9cf11bd0c6d578a13a5b1091af08504fead228e8af39abf36",
+    "src/70_evaluate_final_test.py": "3b0bda91997c04359704a45a661d6c66c3955eef4575bd5b5a262027230795ec"
+  }
+}

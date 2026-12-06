@@ -1,0 +1,74 @@
+{
+  "preprocessor": {
+    "chosen": {
+      "columns": 15,
+      "samples": 1980,
+      "max_absolute_differences": {
+        "median": 0.0,
+        "mean": 2.7755575615628914e-17,
+        "population_variance": 3.552713678800501e-15
+      },
+      "model": "LogisticRegression",
+      "C": 1.0,
+      "seed": 42
+    },
+    "reference": {
+      "columns": 2,
+      "samples": 1980,
+      "max_absolute_differences": {
+        "median": 0.0,
+        "mean": 0.0,
+        "population_variance": 3.552713678800501e-15
+      },
+      "model": "LogisticRegression",
+      "C": 1.0,
+      "seed": 42
+    }
+  },
+  "delivery": {
+    "zip_numerical_verifier_stdout": {
+      "profile": "submission_numeric_v4",
+      "numerical_integrity": "passed",
+      "native_documents_rechecked": false,
+      "input_rows": 2938,
+      "feature_values_checked": 44070,
+      "history_gp": 151,
+      "history_rows": 3018,
+      "model": {
+        "races": 48,
+        "driver_rows": 958,
+        "hits": 101,
+        "complete_gp": 15,
+        "mean_hits": 2.1041666666666665,
+        "complete_share": 0.3125,
+        "brier": 0.06598104027698402,
+        "log_loss": 0.22007584781009518
+      },
+      "reference": {
+        "races": 48,
+        "driver_rows": 958,
+        "hits": 99,
+        "complete_gp": 12,
+        "mean_hits": 2.0625,
+        "complete_share": 0.25,
+        "brier": 0.06679892785902525,
+        "log_loss": 0.23387685633290645
+      },
+      "autonomous": {
+        "common_gp": 10,
+        "guided_hits": 18,
+        "autonomous_hits": 16,
+        "matched_candidate_pools": false,
+        "note": "Spain2025 Stroll roster difference is retained and documented."
+      },
+      "model_fitting_performed": false,
+      "test_used_for_selection": false,
+      "prediction_inference_performed": false
+    },
+    "mocked_cache_refresh_stdout": [
+      "existing_replay_agent_guard: Delivered artifact changed: data/experimental/jolpica/index.json",
+      "fresh_delivery_start: Delivered artifact changed: data/experimental/jolpica/index.json",
+      "Original pinned index hash: f8e07b081f8493462e7dfcf43b4008ce9b4ff345f0b5a05933dc91d0a7fb5f9f"
+    ]
+  }
+}

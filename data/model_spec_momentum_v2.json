@@ -1,0 +1,29 @@
+{
+  "version": "momentum_bounded_search_v2",
+  "reason": "Sara requested one bounded improvement cycle before opening the final test",
+  "written_before_search": true,
+  "features": "Unchanged qualifying_driver_team allowlist from momentum v1; fixed five-race histories",
+  "candidates": [
+    {"id": "logistic_C0.1", "family": "logistic", "C": 0.1},
+    {"id": "logistic_C1", "family": "logistic", "C": 1.0},
+    {"id": "logistic_C10", "family": "logistic", "C": 10.0},
+    {"id": "hist_leaves3_min40", "family": "hist_gradient_boosting", "max_leaf_nodes": 3, "min_samples_leaf": 40},
+    {"id": "hist_leaves3_min80", "family": "hist_gradient_boosting", "max_leaf_nodes": 3, "min_samples_leaf": 80},
+    {"id": "hist_leaves7_min40", "family": "hist_gradient_boosting", "max_leaf_nodes": 7, "min_samples_leaf": 40},
+    {"id": "hist_leaves7_min80", "family": "hist_gradient_boosting", "max_leaf_nodes": 7, "min_samples_leaf": 80}
+  ],
+  "seed": 42,
+  "logistic_preprocessing": "Median imputation and standard scaling fitted inside each training fold only",
+  "hist_fixed": {"learning_rate": 0.05, "max_iter": 200, "l2_regularization": 1.0, "early_stopping": false},
+  "internal_folds": [
+    {"train_years": [2019], "score_years": [2020]},
+    {"train_years": [2019, 2020], "score_years": [2021]}
+  ],
+  "internal_selection": "Highest pooled out-of-fold mean membership hits per GP, then lowest pooled Brier, then listed candidate order",
+  "validation_budget": "Only the internal-CV winner is scored on validation 2022-2023; compare once to the frozen v1 incumbent. If it is the incumbent configuration, reuse the existing validation result.",
+  "validation_gate": "Adopt challenger only if mean hits is higher, or equal mean hits and lower Brier; otherwise retain logistic_C1. No further search after this gate.",
+  "final_fit": "Refit chosen fixed configuration on train plus validation, 2019-2023. Refit qualifying-only C1 reference on the same rows. Freeze both artifacts and scoring code before opening test labels.",
+  "test": "One final 2024-2025 evaluation of the frozen selected model and reference, with sequential published prior-race predictors and no test retraining or tuning",
+  "metrics": ["mean membership hits per GP", "exact membership rate", "Brier", "log loss"],
+  "stopping_rule": "Seven configurations, two internal chronological folds, at most one new validation challenger, then stop model selection regardless of test performance"
+}

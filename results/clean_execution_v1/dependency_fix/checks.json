@@ -1,0 +1,17 @@
+[
+  {
+    "name": "verify_46",
+    "command": [
+      "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/.venv/bin/python",
+      "-s",
+      "-B",
+      "src/46_close_2019_2025_selection.py"
+    ],
+    "cwd": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl",
+    "started_at_utc": "2026-12-02T14:44:31.969507+00:00",
+    "elapsed_seconds": 0.175884,
+    "return_code": 0,
+    "expected_return_code": 0,
+    "passed": true
+  }
+]

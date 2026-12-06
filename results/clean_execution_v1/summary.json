@@ -1,0 +1,40 @@
+{
+  "completed_at_utc": "2026-12-02T14:47:23.854298+00:00",
+  "status": "passed_after_documented_copy_dependency_fix",
+  "platform": "macOS ARM64",
+  "python": "3.14.2",
+  "uncached_pinned_packages_installed": 19,
+  "new_venv": true,
+  "system_site_packages": false,
+  "user_site_packages": false,
+  "initial_top_level_checks": 16,
+  "initial_passed": 15,
+  "initial_failed": [
+    "verify_46"
+  ],
+  "resolved_checks": [
+    "verify_46"
+  ],
+  "final_top_level_checks_passed": 16,
+  "regression_test_counts": {
+    "english_regressions": 11,
+    "experimental_regressions": 17,
+    "diagnostic_regressions": 4
+  },
+  "total_selected_tests": 32,
+  "all_historical_gp_replayed": 48,
+  "driver_probabilities_replayed": 958,
+  "actual_server_http_checks": 9,
+  "server_stopped": true,
+  "alternate_working_directory_test": true,
+  "source_copy_files_unchanged": 1524,
+  "original_frozen_files_verified_unchanged": 1498,
+  "scientific_training_performed": false,
+  "scientific_test_rescoring_performed": false,
+  "public_feed_called": false,
+  "error_diagnostic_outputs_byte_identical": 4,
+  "full_legacy_test_suite_rerun": false,
+  "source_collection_rebuilt": false,
+  "final_publication_package_verified": false,
+  "cross_platform_verified": false
+}

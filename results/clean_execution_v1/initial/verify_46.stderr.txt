@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/src/46_close_2019_2025_selection.py", line 17, in <module>
+    h=importlib.util.module_from_spec(s);s.loader.exec_module(h)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/src/44_audit_batch_recovery.py", line 18, in <module>
+    h=importlib.util.module_from_spec(s);s.loader.exec_module(h)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "<frozen importlib._bootstrap_external>", line 755, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 892, in get_code
+  File "<frozen importlib._bootstrap_external>", line 950, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: '/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/src/33_audit_2025_season.py'

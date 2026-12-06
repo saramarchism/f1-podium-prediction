@@ -1,0 +1,41 @@
+[
+  {
+    "command": [
+      "/Users/macbook/Desktop/AI project/.venv/bin/python",
+      "-B",
+      "--version"
+    ],
+    "working_directory": "data/process_comparison/autonomous_run_2026_12_02",
+    "exit_code": 0,
+    "stdout": "Python 3.14.2\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/Users/macbook/Desktop/AI project/.venv/bin/python",
+      "-B",
+      "src/run.py",
+      "verify"
+    ],
+    "working_directory": "data/process_comparison/autonomous_run_2026_12_02",
+    "exit_code": 0,
+    "stdout": "Raw inputs, freeze and recorded test output hashes verified.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/Users/macbook/Desktop/AI project/.venv/bin/python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "working_directory": "data/process_comparison/autonomous_run_2026_12_02",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_cli_disallows_fit_period_and_excluded_events (test_analysis.ArtifactTests.test_cli_disallows_fit_period_and_excluded_events) ... ok\ntest_fixed_ties_and_reference_selection (test_analysis.ArtifactTests.test_fixed_ties_and_reference_selection) ... ok\ntest_raw_integrity_and_race_boundaries (test_analysis.ArtifactTests.test_raw_integrity_and_race_boundaries) ... ok\ntest_training_standardization_and_metrics (test_analysis.ArtifactTests.test_training_standardization_and_metrics) ... ok\ntest_archive_cet_label_follows_summer_offset (test_analysis.TemporalTests.test_archive_cet_label_follows_summer_offset) ... ok\ntest_same_day_needs_actual_start_evidence (test_analysis.TemporalTests.test_same_day_needs_actual_start_evidence) ... ok\ntest_strict_cutoff_and_previous_race_guard (test_analysis.TemporalTests.test_strict_cutoff_and_previous_race_guard) ... ok\ntest_team_changes_and_season_reset (test_analysis.TemporalTests.test_team_changes_and_season_reset) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.068s\n\nOK\n"
+  }
+]

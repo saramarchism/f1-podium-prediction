@@ -1,0 +1,24 @@
+test_calendar_can_show_next_season_after_current_season_finishes (test_experimental_forecast.ExperimentalChecks.test_calendar_can_show_next_season_after_current_season_finishes) ... ok
+test_distinct_routes_and_experimental_post_are_separate (test_experimental_forecast.ExperimentalChecks.test_distinct_routes_and_experimental_post_are_separate) ... /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 405: 'Method Not Allowed'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_duplicate_identity_rejected (test_experimental_forecast.ExperimentalChecks.test_duplicate_identity_rejected) ... ok
+test_experimental_lap_coverage_does_not_invent_nc_rank (test_experimental_forecast.ExperimentalChecks.test_experimental_lap_coverage_does_not_invent_nc_rank) ... ok
+test_feed_outage_does_not_disable_verified_historical_endpoints (test_experimental_forecast.ExperimentalChecks.test_feed_outage_does_not_disable_verified_historical_endpoints) ... ok
+test_future_or_post_deadline_source_and_started_race_block (test_experimental_forecast.ExperimentalChecks.test_future_or_post_deadline_source_and_started_race_block) ... ok
+test_missing_qualifying_and_history_block_without_creating_log (test_experimental_forecast.ExperimentalChecks.test_missing_qualifying_and_history_block_without_creating_log) ... ok
+test_new_driver_missing_history_is_json_null_and_still_logged (test_experimental_forecast.ExperimentalChecks.test_new_driver_missing_history_is_json_null_and_still_logged) ... ok
+test_partial_qualifying_population_is_not_accepted (test_experimental_forecast.ExperimentalChecks.test_partial_qualifying_population_is_not_accepted) ... ok
+test_pre_deadline_cached_snapshot_is_used_instead_of_later_revision (test_experimental_forecast.ExperimentalChecks.test_pre_deadline_cached_snapshot_is_used_instead_of_later_revision) ... ok
+test_race_morning_uses_prior_calendar_capture_not_fresh_metadata (test_experimental_forecast.ExperimentalChecks.test_race_morning_uses_prior_calendar_capture_not_fresh_metadata) ... ok
+test_same_day_and_unknown_timezone_require_review (test_experimental_forecast.ExperimentalChecks.test_same_day_and_unknown_timezone_require_review) ... ok
+test_snapshot_after_cutoff_is_not_fetched_or_silently_substituted (test_experimental_forecast.ExperimentalChecks.test_snapshot_after_cutoff_is_not_fetched_or_silently_substituted) ... ok
+test_snapshot_cache_hash_is_verified (test_experimental_forecast.ExperimentalChecks.test_snapshot_cache_hash_is_verified) ... ok
+test_synthetic_future_can_predict_without_target_outcome_or_refitting (test_experimental_forecast.ExperimentalChecks.test_synthetic_future_can_predict_without_target_outcome_or_refitting) ... ok
+test_target_outcome_in_api_blocks_prospective_claim (test_experimental_forecast.ExperimentalChecks.test_target_outcome_in_api_blocks_prospective_claim) ... ok
+test_unknown_id_uses_stable_namespace_not_car_number (test_experimental_forecast.ExperimentalChecks.test_unknown_id_uses_stable_namespace_not_car_number) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.759s
+
+OK

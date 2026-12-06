@@ -1,0 +1,21 @@
+{
+  "output": "/private/var/folders/sr/gzpxrctj29j3ply762mjlkgc0000gn/T/f1-clean-execution-f7to9nfl/results/final_error_analysis_v1",
+  "counts": {
+    "hits": 101,
+    "baseline_hits": 99,
+    "exact_podium_gp": 15,
+    "baseline_exact_podium_gp": 12,
+    "missed_podium_drivers": 43,
+    "false_positives": 43,
+    "improved_gp": 7,
+    "worsened_gp": 5,
+    "unchanged_gp": 36
+  },
+  "hit_distribution": {
+    "0": 1,
+    "1": 8,
+    "2": 24,
+    "3": 15
+  },
+  "input_integrity": true
+}

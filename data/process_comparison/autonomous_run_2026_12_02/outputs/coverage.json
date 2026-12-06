@@ -1,0 +1,71 @@
+{
+  "2019": {
+    "candidate_races": 21,
+    "eligible_races": 13,
+    "cutoff_candidates": 259,
+    "history_races": 8,
+    "acceptable_target_sources": {
+      "official_match": 12,
+      "raw_only": 1
+    }
+  },
+  "2020": {
+    "candidate_races": 17,
+    "eligible_races": 15,
+    "cutoff_candidates": 300,
+    "history_races": 16,
+    "acceptable_target_sources": {
+      "raw_only": 1,
+      "official_match": 14
+    }
+  },
+  "2021": {
+    "candidate_races": 22,
+    "eligible_races": 13,
+    "cutoff_candidates": 258,
+    "history_races": 13,
+    "acceptable_target_sources": {
+      "official_match": 13
+    }
+  },
+  "2022": {
+    "candidate_races": 22,
+    "eligible_races": 3,
+    "cutoff_candidates": 60,
+    "history_races": 2,
+    "acceptable_target_sources": {
+      "raw_only": 2,
+      "official_match": 1
+    }
+  },
+  "2023": {
+    "candidate_races": 22,
+    "eligible_races": 2,
+    "cutoff_candidates": 40,
+    "history_races": 2,
+    "acceptable_target_sources": {
+      "raw_only": 1,
+      "official_match": 1
+    }
+  },
+  "2024": {
+    "candidate_races": 24,
+    "eligible_races": 6,
+    "cutoff_candidates": 120,
+    "history_races": 4,
+    "acceptable_target_sources": {
+      "raw_only": 5,
+      "official_match": 1
+    }
+  },
+  "2025": {
+    "candidate_races": 24,
+    "eligible_races": 4,
+    "cutoff_candidates": 80,
+    "history_races": 3,
+    "acceptable_target_sources": {
+      "official_match": 2,
+      "raw_only": 2
+    }
+  }
+}

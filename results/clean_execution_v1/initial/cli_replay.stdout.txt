@@ -1,0 +1,1651 @@
+{
+  "agent_version": "podium_agent_v2_en",
+  "workflow_type": "deterministic_prediction_workflow",
+  "run_id": "61c6ce882b8748bfaf828f723a93002c",
+  "generated_at": "2026-12-02T14:43:23.941390+00:00",
+  "mode": "cli",
+  "race": {
+    "race_id": "1121",
+    "year": 2024,
+    "round": 1,
+    "name": "Bahrain Grand Prix",
+    "cutoff": "2024-03-01T23:59:59.999999+03:00"
+  },
+  "model": {
+    "version": "final_model_v2",
+    "configuration": {
+      "id": "logistic_C1",
+      "family": "logistic",
+      "C": 1.0
+    },
+    "fit_years": "2019–2023",
+    "model_sha256": "6526dd35a09e8c3dfa9ccbceb5527d216f95d50854080bcdc6df7269ecab9456",
+    "model_freeze": "data/freezes/2019_2025_final_model_v2.json"
+  },
+  "top_three": [
+    "830",
+    "844",
+    "847"
+  ],
+  "entrants": [
+    {
+      "driver_id": "830",
+      "driver": "Max Verstappen",
+      "team_id": "9",
+      "team": "Red Bull",
+      "probability": 0.7478006658935803,
+      "selected": true,
+      "qualifying_reference_probability": 0.7258369961775636,
+      "qualifying_reference_selected": true,
+      "qualifying_position": 1,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 1,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 1.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 1.0,
+        "driver_recent_podium_rate": 1.0,
+        "driver_recent_unclassified_rate": 0.0,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 5.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": 1.0869166698247712,
+        "grouped_log_odds": {
+          "qualifying": 3.090725571895712,
+          "driver_form": 1.472867674232724,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 3.109756407924313,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 1.2912412883897229,
+          "driver_recent_podium_rate": 0.15255290428578303,
+          "driver_recent_unclassified_rate": 0.024319513372539358,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": -0.04169102653708899,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "844",
+      "driver": "Charles Leclerc",
+      "team_id": "6",
+      "team": "Ferrari",
+      "probability": 0.6234637050620575,
+      "selected": true,
+      "qualifying_reference_probability": 0.6167580159660058,
+      "qualifying_reference_selected": true,
+      "qualifying_position": 2,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0.6,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 2.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 2.3333333333333335,
+        "driver_recent_podium_rate": 0.6,
+        "driver_recent_unclassified_rate": 0.4,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 3.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": 0.5042761083258913,
+        "grouped_log_odds": {
+          "qualifying": 2.75832880620309,
+          "driver_form": 1.2226238784264667,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 2.777359642231691,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 1.0850687721143362,
+          "driver_recent_podium_rate": 0.08076330226894396,
+          "driver_recent_unclassified_rate": -0.051665973869427256,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.06201278319084589,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "847",
+      "driver": "George Russell",
+      "team_id": "131",
+      "team": "Mercedes",
+      "probability": 0.4004887300533439,
+      "selected": true,
+      "qualifying_reference_probability": 0.4945046384994239,
+      "qualifying_reference_selected": true,
+      "qualifying_position": 3,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0.2,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 3.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 5.5,
+        "driver_recent_podium_rate": 0.2,
+        "driver_recent_unclassified_rate": 0.2,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 4.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -0.4034291467805966,
+        "grouped_log_odds": {
+          "qualifying": 2.4259320405104674,
+          "driver_form": 0.6473153890126004,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 2.4449628765390683,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 0.5954090459602933,
+          "driver_recent_podium_rate": 0.008973700252104887,
+          "driver_recent_unclassified_rate": -0.013673230248443947,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.010160878326878453,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "815",
+      "driver": "Sergio Pérez",
+      "team_id": "9",
+      "team": "Red Bull",
+      "probability": 0.3105345862527605,
+      "selected": false,
+      "qualifying_reference_probability": 0.2655015328064394,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 5,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0.2,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 5.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 3.75,
+        "driver_recent_podium_rate": 0.2,
+        "driver_recent_unclassified_rate": 0.2,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 4.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -0.7976212505543967,
+        "grouped_log_odds": {
+          "qualifying": 1.761138509125222,
+          "driver_form": 0.9179168166240452,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 1.7801693451538232,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 0.8660104735717381,
+          "driver_recent_podium_rate": 0.008973700252104887,
+          "driver_recent_unclassified_rate": -0.013673230248443947,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.010160878326878453,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "832",
+      "driver": "Carlos Sainz",
+      "team_id": "6",
+      "team": "Ferrari",
+      "probability": 0.26047890872522045,
+      "selected": false,
+      "qualifying_reference_probability": 0.3729048914521947,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 4,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0.2,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 4.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 7.4,
+        "driver_recent_podium_rate": 0.2,
+        "driver_recent_unclassified_rate": 0.0,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 5.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -1.0434809094086286,
+        "grouped_log_odds": {
+          "qualifying": 2.093535274817845,
+          "driver_form": 0.3396603920771905,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 2.112566110846446,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 0.30161321026786747,
+          "driver_recent_podium_rate": 0.008973700252104887,
+          "driver_recent_unclassified_rate": 0.024319513372539358,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": -0.04169102653708899,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "846",
+      "driver": "Lando Norris",
+      "team_id": "1",
+      "team": "McLaren",
+      "probability": 0.19974919436936311,
+      "selected": false,
+      "qualifying_reference_probability": 0.11782892052854498,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 7,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0.4,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 7.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 3.5,
+        "driver_recent_podium_rate": 0.4,
+        "driver_recent_unclassified_rate": 0.2,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 4.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -1.3878626341295877,
+        "grouped_log_odds": {
+          "qualifying": 1.096344977739977,
+          "driver_form": 0.9924689644340998,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 1.115375813768578,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 0.9046678203733731,
+          "driver_recent_podium_rate": 0.04486850126052442,
+          "driver_recent_unclassified_rate": -0.013673230248443947,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.010160878326878453,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "4",
+      "driver": "Fernando Alonso",
+      "team_id": "117",
+      "team": "Aston Martin",
+      "probability": 0.18010768221884943,
+      "selected": false,
+      "qualifying_reference_probability": 0.1801458324839273,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 6,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0.2,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 6.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 6.333333333333333,
+        "driver_recent_podium_rate": 0.2,
+        "driver_recent_unclassified_rate": 0.4,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 3.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -1.5156181052875968,
+        "grouped_log_odds": {
+          "qualifying": 1.4287417434325995,
+          "driver_form": 0.532316727583468,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 1.4477725794612006,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 0.4665512232881767,
+          "driver_recent_podium_rate": 0.008973700252104887,
+          "driver_recent_unclassified_rate": -0.051665973869427256,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.06201278319084589,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "1",
+      "driver": "Lewis Hamilton",
+      "team_id": "131",
+      "team": "Mercedes",
+      "probability": 0.07226279335970359,
+      "selected": false,
+      "qualifying_reference_probability": 0.04703271182496014,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 9,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0.2,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 9.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 6.5,
+        "driver_recent_podium_rate": 0.2,
+        "driver_recent_unclassified_rate": 0.2,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 4.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -2.552439128142872,
+        "grouped_log_odds": {
+          "qualifying": 0.4315514463547318,
+          "driver_form": 0.4926860018060606,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 0.4505822823833329,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 0.4407796587537534,
+          "driver_recent_podium_rate": 0.008973700252104887,
+          "driver_recent_unclassified_rate": -0.013673230248443947,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.010160878326878453,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "857",
+      "driver": "Oscar Piastri",
+      "team_id": "1",
+      "team": "McLaren",
+      "probability": 0.06181359535420811,
+      "selected": false,
+      "qualifying_reference_probability": 0.07509446593077718,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 8,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 8.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 9.5,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.2,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 4.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -2.7198253250782884,
+        "grouped_log_odds": {
+          "qualifying": 0.7639482120473544,
+          "driver_form": -0.0070969608219786234,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 0.7829790480759555,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.02310850286586628,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": -0.013673230248443947,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.010160878326878453,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "840",
+      "driver": "Lance Stroll",
+      "team_id": "117",
+      "team": "Aston Martin",
+      "probability": 0.018797942664151256,
+      "selected": false,
+      "qualifying_reference_probability": 0.010963987913531172,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 12,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 12.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 8.8,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.0,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 5.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -3.9550309780471853,
+        "grouped_log_odds": {
+          "qualifying": -0.5656388507231358,
+          "driver_form": 0.08728444897961508,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -0.5466080146945347,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 0.08513206817871154,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": 0.024319513372539358,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": -0.04169102653708899,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "852",
+      "driver": "Yuki Tsunoda",
+      "team_id": "215",
+      "team": "RB F1 Team",
+      "probability": 0.01865483539916741,
+      "selected": false,
+      "qualifying_reference_probability": 0.0179100272997811,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 11,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 11.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 11.0,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.0,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 5.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -3.96281886420895,
+        "grouped_log_odds": {
+          "qualifying": -0.23324208503051325,
+          "driver_form": -0.2529002028747726,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -0.21421124900191213,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.2550525836756761,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": 0.024319513372539358,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": -0.04169102653708899,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "807",
+      "driver": "Nico Hülkenberg",
+      "team_id": "210",
+      "team": "Haas F1 Team",
+      "probability": 0.016393995742894706,
+      "selected": false,
+      "qualifying_reference_probability": 0.029127010853284816,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 10,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 10.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 14.0,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.0,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 5.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -4.094310260135948,
+        "grouped_log_odds": {
+          "qualifying": 0.0991546806621093,
+          "driver_form": -0.7167883644943923,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": 0.11818551669071041,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.7189407452952958,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": 0.024319513372539358,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": -0.04169102653708899,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "848",
+      "driver": "Alexander Albon",
+      "team_id": "3",
+      "team": "Williams",
+      "probability": 0.009817203780151528,
+      "selected": false,
+      "qualifying_reference_probability": 0.006693468229000007,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 13,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 13.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 11.0,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.2,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 4.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -4.613753234351211,
+        "grouped_log_odds": {
+          "qualifying": -0.8980356164157584,
+          "driver_form": -0.23904104163178846,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -0.8790047803871572,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.2550525836756761,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": -0.013673230248443947,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.010160878326878453,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "817",
+      "driver": "Daniel Ricciardo",
+      "team_id": "215",
+      "team": "RB F1 Team",
+      "probability": 0.005972266826998946,
+      "selected": false,
+      "qualifying_reference_probability": 0.00407947307177344,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 14,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 14.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 12.0,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.0,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 5.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -5.114638548493358,
+        "grouped_log_odds": {
+          "qualifying": -1.230432382108381,
+          "driver_form": -0.4075295900813125,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -1.2114015460797798,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.40968197088221603,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": 0.024319513372539358,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": -0.04169102653708899,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "825",
+      "driver": "Kevin Magnussen",
+      "team_id": "210",
+      "team": "Haas F1 Team",
+      "probability": 0.002506667178284188,
+      "selected": false,
+      "qualifying_reference_probability": 0.0024837668760900786,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 15,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 15.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 15.666666666666666,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.4,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 3.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -5.986291411457325,
+        "grouped_log_odds": {
+          "qualifying": -1.5628291478010035,
+          "driver_form": -0.946785687352657,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -1.5437983117724023,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.9766563906395289,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": -0.051665973869427256,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.06201278319084589,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "839",
+      "driver": "Esteban Ocon",
+      "team_id": "214",
+      "team": "Alpine F1 Team",
+      "probability": 0.0018349982740656638,
+      "selected": false,
+      "qualifying_reference_probability": 0.0003398514493639358,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 19,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 19.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 9.0,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.2,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 4.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -6.298875054093866,
+        "grouped_log_odds": {
+          "qualifying": -2.8924162105714935,
+          "driver_form": 0.07021773278129133,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -2.8733853745428926,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": 0.05420619073740366,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": -0.013673230248443947,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.010160878326878453,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "822",
+      "driver": "Valtteri Bottas",
+      "team_id": "15",
+      "team": "Sauber",
+      "probability": 0.0017516688349868404,
+      "selected": false,
+      "qualifying_reference_probability": 0.0015112819423559241,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 16,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 16.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 15.75,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.2,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 4.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -6.345433120660143,
+        "grouped_log_odds": {
+          "qualifying": -1.895225913493626,
+          "driver_form": -0.9735306308628529,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -1.876195077465025,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.9895421729067406,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": -0.013673230248443947,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.010160878326878453,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "855",
+      "driver": "Guanyu Zhou",
+      "team_id": "15",
+      "team": "Sauber",
+      "probability": 0.0014668054863149857,
+      "selected": false,
+      "qualifying_reference_probability": 0.000919209304904311,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 17,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 17.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 14.75,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.2,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 4.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -6.523200499146226,
+        "grouped_log_odds": {
+          "qualifying": -2.2276226791862483,
+          "driver_form": -0.818901243656313,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -2.2085918431576474,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.8349127857002008,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": -0.013673230248443947,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": 0.010160878326878453,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "858",
+      "driver": "Logan Sargeant",
+      "team_id": "3",
+      "team": "Williams",
+      "probability": 0.0012020086580175383,
+      "selected": false,
+      "qualifying_reference_probability": 0.0005589622172821642,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 18,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 18.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 13.8,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.0,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 5.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -6.722558508235619,
+        "grouped_log_odds": {
+          "qualifying": -2.5600194448788707,
+          "driver_form": -0.6858624870530844,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -2.54098860885027,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.6880148678539879,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": 0.024319513372539358,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": -0.04169102653708899,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    },
+    {
+      "driver_id": "842",
+      "driver": "Pierre Gasly",
+      "team_id": "214",
+      "team": "Alpine F1 Team",
+      "probability": 0.001183720263031519,
+      "selected": false,
+      "qualifying_reference_probability": 0.00020661339730048553,
+      "qualifying_reference_selected": false,
+      "qualifying_position": 20,
+      "driver_history_count": 5,
+      "driver_recent_podium_rate": 0,
+      "team_history_gp_count": 0,
+      "team_season_gp_count": 0,
+      "team_recent_podium_rate": null,
+      "team_season_podium_rate": null,
+      "numeric_features": {
+        "qualifying_position": 20.0,
+        "qualifying_position_missing": 0.0,
+        "driver_recent_mean_classified_finish": 9.6,
+        "driver_recent_podium_rate": 0.0,
+        "driver_recent_unclassified_rate": 0.0,
+        "driver_history_count": 5.0,
+        "driver_classified_history_count": 5.0,
+        "team_recent_mean_classified_finish": null,
+        "team_recent_podium_rate": null,
+        "team_recent_unclassified_rate": null,
+        "team_history_gp_count": 0.0,
+        "team_recent_classified_gp_count": 0.0,
+        "team_recent_entry_count": 0.0,
+        "team_season_podium_rate": null,
+        "team_season_gp_count": 0.0
+      },
+      "score_explanation": {
+        "intercept": -3.6372028405142096,
+        "log_odds": -6.737908613353397,
+        "grouped_log_odds": {
+          "qualifying": -3.2248129762641162,
+          "driver_form": -0.036419060785616686,
+          "team_form": 0.1605262642105454
+        },
+        "per_feature_log_odds": {
+          "qualifying_position": -3.2057821402355153,
+          "qualifying_position_missing": -0.019030836028601106,
+          "driver_recent_mean_classified_finish": -0.03857144158652022,
+          "driver_recent_podium_rate": -0.026921100756314653,
+          "driver_recent_unclassified_rate": 0.024319513372539358,
+          "driver_history_count": 0.046444994721767816,
+          "driver_classified_history_count": -0.04169102653708899,
+          "team_recent_mean_classified_finish": -0.00022638999786449366,
+          "team_recent_podium_rate": 0.12003519851243111,
+          "team_recent_unclassified_rate": 0.05420274266352043,
+          "team_history_gp_count": 0.7948119133918716,
+          "team_recent_classified_gp_count": -1.2463386188655805,
+          "team_recent_entry_count": 0.7948119133918716,
+          "team_season_podium_rate": -0.3373405807431005,
+          "team_season_gp_count": -0.019429914142603914
+        }
+      },
+      "history": {
+        "race_ids": [
+          "1116",
+          "1117",
+          "1118",
+          "1119",
+          "1120"
+        ],
+        "version_ids": [
+          "history_values_v1_1116",
+          "history_values_v1_1117",
+          "history_values_v1_1118",
+          "history_values_v1_1119",
+          "history_values_v1_1120"
+        ],
+        "latest_publication": "2023-11-26T17:45:49+00:00"
+      },
+      "qualifying_source_url": "https://www.fia.com/sites/default/files/decision-document/2024 Bahrain Grand Prix - Final Qualifying Classification.pdf",
+      "qualifying_source_sha256": "ad621025b5223d9d495331cf82ce4e73d9c41c3666be065d002e0b761814e1d1"
+    }
+  ],
+  "warnings": [
+    "Historical replay with the fixed final model: no retraining or race-outcome evaluation.",
+    "The three names represent podium membership, not finishing order. Probabilities are individual and need not sum to 100% or 300%.",
+    "Recent form describes previous results; score contributions do not establish causal effects.",
+    "Weather and strategy are not model inputs. No live forecasts or 2026 races are included.",
+    "The documented historical-source limitations remain: four corroborated provisional tables and one dated FIA report.",
+    "Season start: team history resets to zero; missing values are handled by the already fitted preprocessor."
+  ],
+  "trace": [
+    {
+      "step": "verify_sources",
+      "status": "passed"
+    },
+    {
+      "step": "select_race",
+      "input_rows": 2938,
+      "output_rows": 20,
+      "reason": "one requested GP; no entrant drop"
+    },
+    {
+      "step": "rebuild_asof_momentum",
+      "input_rows": 20,
+      "output_rows": 20,
+      "status": "passed"
+    },
+    {
+      "step": "compare_frozen_features",
+      "status": "passed"
+    },
+    {
+      "step": "predict_fixed_model",
+      "status": "passed"
+    },
+    {
+      "step": "explain_score",
+      "status": "passed"
+    }
+  ],
+  "audit_log": "results/agent_runs_en/61c6ce882b8748bfaf828f723a93002c.json"
+}

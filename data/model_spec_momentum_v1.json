@@ -1,0 +1,15 @@
+{
+  "version": "momentum_model_comparison_v1",
+  "written_before_validation_run": true,
+  "estimator": "sklearn.linear_model.LogisticRegression",
+  "C": 1.0,
+  "max_iter": 2000,
+  "random_state": 42,
+  "preprocessing": "Train-only median imputation and standard scaling; no identity features",
+  "window": 5,
+  "variants": ["qualifying", "qualifying_driver", "qualifying_team", "qualifying_driver_team"],
+  "selection_rule": "Highest validation mean podium membership hits per GP, then lowest validation Brier, then listed variant order",
+  "hyperparameter_search": false,
+  "test_evaluation": "Only after immutable model selection; fixed training-only fit, sequential prior-race predictors, no test refitting",
+  "scope": "Podium membership; top three driver probabilities per GP; not exact finishing order"
+}

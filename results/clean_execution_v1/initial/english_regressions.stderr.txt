@@ -1,0 +1,20 @@
+test_all_replayed_probabilities_match_pre_label_frozen_outputs (test_english_agent.EnglishAgentWorkflow.test_all_replayed_probabilities_match_pre_label_frozen_outputs) ... ok
+test_append_only_audit_records_exact_inputs_and_does_not_change_sources (test_english_agent.EnglishAgentWorkflow.test_append_only_audit_records_exact_inputs_and_does_not_change_sources) ... ok
+test_changed_frozen_file_blocks_runtime (test_english_agent.EnglishAgentWorkflow.test_changed_frozen_file_blocks_runtime) ... ok
+test_errors_and_run_records_are_english (test_english_agent.EnglishAgentWorkflow.test_errors_and_run_records_are_english) ... ok
+test_explanation_reconstructs_probability_and_history_is_prior (test_english_agent.EnglishAgentWorkflow.test_explanation_reconstructs_probability_and_history_is_prior) ... ok
+test_feature_rebuild_may_not_silently_drop_entrants (test_english_agent.EnglishAgentWorkflow.test_feature_rebuild_may_not_silently_drop_entrants) ... ok
+test_http_list_prediction_invalid_race_and_missing_route (test_english_agent.EnglishAgentWorkflow.test_http_list_prediction_invalid_race_and_missing_route) ... /Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 422: 'Unprocessable Content'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 404: 'Not Found'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_mismatch_with_frozen_features_blocks_prediction (test_english_agent.EnglishAgentWorkflow.test_mismatch_with_frozen_features_blocks_prediction) ... ok
+test_only_post_training_events_available (test_english_agent.EnglishAgentWorkflow.test_only_post_training_events_available) ... ok
+test_public_interface_declares_english_and_english_number_locale (test_english_agent.EnglishAgentWorkflow.test_public_interface_declares_english_and_english_number_locale) ... ok
+test_source_guard_runs_before_model_load (test_english_agent.EnglishAgentWorkflow.test_source_guard_runs_before_model_load) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 11.258s
+
+OK

@@ -1,0 +1,39 @@
+{
+  "history_version": "2019_2025_historical_values_v1",
+  "status": "closed_official_historical_value_verification",
+  "events": 151,
+  "rows": 3018,
+  "by_year": {
+    "2019": 21,
+    "2020": 17,
+    "2021": 22,
+    "2022": 22,
+    "2023": 22,
+    "2024": 24,
+    "2025": 23
+  },
+  "row_csv": "data/derived/2019_2025_historical_values_v1.csv",
+  "versions_json": "data/derived/2019_2025_historical_versions_v1.json",
+  "source_policy": "data/historical_source_policy_v1.json",
+  "qualifying_selection_version": "2019_2025_qualifying_podium_v3",
+  "prediction_examples": 147,
+  "historical_values_verified": true,
+  "qualifying_selection_modified": false,
+  "model_performance_used_for_admission": false,
+  "provisional_value_routes": [
+    "1019",
+    "1023",
+    "1025",
+    "1140"
+  ],
+  "dated_FIA_report_route": [
+    "1061"
+  ],
+  "native_final_PDF_publication_not_claimed_for_these_five": true,
+  "known_indexed_notices_reviewed": 127,
+  "cross_event_inspection_sources_reviewed": 26,
+  "unresolved_value_availability_events": 0,
+  "scope_limit": "Official indexed sources, dated complete reports and explicitly reviewed revisions in the retained corpus. No universal claim about every unindexed communication; provisional source labels retained.",
+  "generator": "src/65_freeze_verified_history.py",
+  "pinned_files": 855
+}

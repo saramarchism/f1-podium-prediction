@@ -1,0 +1,22 @@
+{
+  "feature_version": "momentum_v1",
+  "feature_csv": "data/derived/2019_2025_momentum_features_v1.csv",
+  "summary": "results/momentum_features_v1_summary.json",
+  "source_sha256": {
+    "data/freezes/2019_2025_historical_values_v1.json": "88422232a09d3acf3a45143a98c9a8a73f5dba840ac5f439ed0ea7ff79f1fc75",
+    "data/freezes/2019_2025_qualifying_podium_v3.json": "6492b49f434f4acf4e21b8d74e28e2548300c0c63cf04ce738cee19075d5d992",
+    "data/derived/2019_2025_verified_inputs_v3.csv": "ef4ef45987ce7383023ebe0ffa266f173e758ee96987646e93e780886c1f936f",
+    "data/raw/races.csv": "15a272a3cba1a68ab509f71db277d923852ec2c97591c148a8bda425ff19d9a3",
+    "data/derived/2019_2025_historical_versions_v1.json": "ff737d1874d80ca6119376f9c041bc4ec182416f650576f8995937db82afce59",
+    "src/momentum.py": "1825bc3ad214d5ceb6e377e7be43f90784ddc33afd7f317483cd6a58329958f2",
+    "src/verified_momentum.py": "b65a3897038bfb68efc613fff2c48a800dc142947b3e49a391ef9e6e47e79698",
+    "src/66_build_verified_momentum.py": "068ca853f1a7eba1ef3259656439fc4965207b35ff42ef7182c8cbc5c66b61a5",
+    "data/derived/2019_2025_momentum_features_v1.csv": "4a2fb739a5b6d4c37e0f18b474a41878bc1925028e77ca5cc7af06422f04110d",
+    "results/momentum_features_v1_spot_checks.csv": "cbbb651949271912256b2df654ec54d3bc0c53974070e66be7ad7903d480fa62",
+    "results/momentum_features_v1_summary.json": "7d045b63945ef1d5e3befeafabba2215a855b030efc34bc648bd6b2687becb77",
+    "results/momentum_features_v1_report.md": "7fdbf056132dda23668f6e13d51ad37bedeb4f971b2dc5f93a4439d04a340e79"
+  },
+  "test_labels_used": false,
+  "source_history_version": "2019_2025_historical_values_v1",
+  "source_selection_version": "2019_2025_qualifying_podium_v3"
+}

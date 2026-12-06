@@ -1,0 +1,44 @@
+[
+  {
+    "key": "season-2019.html",
+    "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2019-971",
+    "access_utc": "2026-12-02T11:13:36+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  },
+  {
+    "key": "season-2020.html",
+    "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2020-1059",
+    "access_utc": "2026-12-02T11:13:36+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  },
+  {
+    "key": "season-2021.html",
+    "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2021-1108",
+    "access_utc": "2026-12-02T11:13:36+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  },
+  {
+    "key": "season-2022.html",
+    "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2022-2005",
+    "access_utc": "2026-12-02T11:13:37+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  },
+  {
+    "key": "season-2023.html",
+    "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2023-2042",
+    "access_utc": "2026-12-02T11:13:37+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  },
+  {
+    "key": "season-2024.html",
+    "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2024-2043",
+    "access_utc": "2026-12-02T11:13:37+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  },
+  {
+    "key": "season-2025.html",
+    "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2025-2071",
+    "access_utc": "2026-12-02T11:13:38+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  }
+]

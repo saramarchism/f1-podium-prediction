@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "method": "Reconstruct from unchanged saved predictions and display lookups; verify exact frozen SHA-256 before writing",
+  "test_rerun": false,
+  "model_refit": false,
+  "records": [
+    {
+      "original_file": "results/final_test_v2/driver_error_details.csv",
+      "preserved_sara_csv": "data/manual_checks/sara_2026_12_02/driver_error_details.csv",
+      "sara_csv_sha256": "d92f15b84c85c9af417ff85f6ecb434e9ee2438d9e4078df38b26fe746972989",
+      "restored_sha256": "f4f0c9d9cdc6a2aed30b8cc485d49905fc73508d189836e98db29678ff180301",
+      "restored_matches_frozen_original": true
+    },
+    {
+      "original_file": "results/final_test_v2/reference_predictions.csv",
+      "preserved_sara_csv": "data/manual_checks/sara_2026_12_02/reference_predictions.csv",
+      "sara_csv_sha256": "299af1377d7174007276fbf290cb617ea9ecfe8911398190a868f9ad38e77983",
+      "restored_sha256": "9812892a609bfee8b59d7da711a8ce9661e340ae59a8346ae12a2ad1ef0442dc",
+      "restored_matches_frozen_original": true
+    }
+  ],
+  "provided_xlsm_files": [
+    "/Users/macbook/Desktop/driver_error_details.xlsm",
+    "/Users/macbook/Desktop/reference_predictions.xlsm"
+  ],
+  "xlsm_formulas_reviewed": false
+}
